@@ -35,7 +35,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "keepF6": [
     "F6 Oslo S 08:02",
     "F6 Oslo S 18:02",
@@ -66,7 +66,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "prioDrop": 20,
    "keepF6": [
     "F6 Oslo S 08:02",
@@ -98,7 +98,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Hamar",
@@ -135,7 +135,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Moelv",
@@ -172,7 +172,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Hamar",
@@ -231,7 +231,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "ertms": true,
    "keepF6": [
     "F6 Oslo S 08:02",
@@ -260,7 +260,7 @@
  "noGodsPlan": {
   "opts": {
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "keepF6": [
     "F6 Oslo S 08:02",
     "F6 Oslo S 18:02",
@@ -318,7 +318,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Melhus",
@@ -386,7 +386,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Hamar",
@@ -454,7 +454,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Heimdal",
@@ -522,7 +522,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Hamar",
@@ -590,7 +590,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Melhus",
@@ -658,7 +658,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Hamar",
@@ -737,7 +737,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "simEntry": [
     "Støren",
     "Hovin",
@@ -823,7 +823,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "simEntry": [
     "Støren",
     "Hovin",
@@ -915,7 +915,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "simEntry": [
     "Støren",
     "Hovin",
@@ -1011,7 +1011,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "simEntry": [
     "Støren",
     "Hovin",
@@ -1090,7 +1090,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 323.4,
+   "expTime": 326.56,
    "dbl": [
     [
      "Hamar",
@@ -1127,7 +1127,7 @@
     "Drivstua–Oppdal"
    ],
    "planLoops": false,
-   "expTime": 330,
+   "expTime": 332.96,
    "keepF6": [
     "F6 Oslo S 08:02",
     "F6 Oslo S 18:02",

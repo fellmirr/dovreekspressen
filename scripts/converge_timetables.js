@@ -32,6 +32,7 @@ function optimize(v, sc, round, extra) {
     args[args.indexOf('--restarts') + 1] = '1'; args.push('--start', st);
   }
   else if (round > 0) args.push('--cold');   // runde 0 starter fra beste kjente ruteplan
+  else if (process.env.COLD === '1') args.push('--cold');
   else if (VARIANTS[v].start) args.push('--start', VARIANTS[v].start);
   // Målet i optimeringen følger sluttmålingen (OBJ_PAX, standard på): hvert togslag vektes med reisende om bord
   // (site/data/pax_weights.json, delt på 100), forsinkelse veier 3 ganger planlagt reisetid, og godstogene veier som 17 000 kr per
@@ -54,9 +55,9 @@ const OBJ_PAX = process.env.OBJ_PAX !== '0';
 function wCatFor(sc) {
   const PW = JSON.parse(fs.readFileSync(path.join(ROOT, 'site/data/pax_weights.json'))), c = PW.cat;
   // F6: snitt over avgangene i scenariet (planen har færre avganger med flere reisende hver)
-  const day = o => Object.keys(o).filter(id => !/22:50|23:17/.test(id) && o[id] > 0).map(id => o[id]);
+  const day = o => Object.keys(o).filter(id => id.startsWith("F6 ") && !/22:50|23:17/.test(id) && o[id] > 0).map(id => o[id]);
   const f6 = day(sc === 'plan' ? PW.plan : PW.ref), f6avg = f6.length ? f6.reduce((a, v) => a + v, 0) / f6.length : c.f6;
-  return { exp: c.exp / 100, f6: f6avg / 100, night: c.night / 100, re: c.re / 100, R70: c.R70 / 100, R60: c.R60 / 100 };
+  return { ...Object.fromEntries(Object.entries(PW.plan).filter(([id]) => id.startsWith("Ekspress ")).map(([id,n]) => [id,n/100])), exp: c.exp / 100, f6: f6avg / 100, night: c.night / 100, re: c.re / 100, R70: c.R70 / 100, R60: c.R60 / 100 };
 }
 let BEST = {};
 // arbeidsenheter (fra «arbeid:»-linja til railsim optimize) og veggtid; skrives til work.json

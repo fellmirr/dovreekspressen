@@ -195,7 +195,7 @@
     $('rp-note').textContent = today ? 'Dagens ruteplan fra Entur. Velg referansen eller planen for to tog i timen.' : 'RE10 til Lillehammer og R70 til Støren går hver time, med et ekstra tog til Hamar og Melhus en halvtime senere. Minuttet er avgang fra Oslo S og Lillehammer (RE10) og fra Støren og Trondheim S (R70), valgt av optimeringen. Endrer du sporene på Trønderbanen, settes minuttene tilbake til optimert ruteplan for de nye sporene.';
   }
   function fillTrainSelect() {
-    var keep = D.trains.filter(function (t) { return t.cat === 'exp' ? st.scenario === 'plan' && !t.opt4 : t.cat === 'f6' ? st.scenario !== 'plan' || t.keepInPlan : t.cat !== 'freight'; });
+    var keep = D.trains.filter(function (t) { return t.cat === 'exp' ? st.scenario === 'plan' && !t.opt4 : t.cat === 'f6' ? st.scenario !== 'plan' || TUNED.plan.opts.keepF6.includes(t.id) : t.cat !== 'freight'; });
     var cats = ['exp', 'f6', 'night', 'freight'];
     var list = D.trains.filter(function (t) { return cats.indexOf(t.cat) >= 0 && (keep.indexOf(t) >= 0 || (t.cat === 'freight' && t.rank < st.freightPairs)); }).sort(function (a, b) { return a.calls[0].dep - b.calls[0].dep; });
     $('ev-train').innerHTML = list.map(function (t) { return '<option value="' + t.id + '">' + t.id + '</option>'; }).join('');
@@ -214,7 +214,7 @@
 
   // ------------------------------------------------------------ kjøring
   function run() {
-    // fordelingen over mange dager: behold den hvis oppsettet er det samme; vis rapportens 500 dager for standardoppsettet; ellers marker den som utdatert
+    // fordelingen over mange dager: behold den hvis oppsettet er det samme; vis de forhåndsberegnede dagene; ellers marker den som utdatert
     if (!$('mc').disabled) {
       var mk = mcKey();
       var note = $('mc-out').querySelector('.stalenote'); if (note) note.remove();
@@ -239,7 +239,7 @@
       var k = ck(t), x = c[k] || (c[k] = { n: 0, nd: 0, punct: 0, delay: 0, wait: 0, run: 0, sched: 0 });   // R60 og R70 hver for seg
       x.n++;   // alle tog teller i nevneren; tog som ikke kom fram, er ikke i rute
       if (t.state !== 'done') return;
-      x.nd++; x.run += t.arr - t.dep0; x.sched += t.arrSched - t.dep0; x.delay += Math.max(0, t.arrDelay); x.wait += t.waitMin; if (t.arrDelay < t.T.punct) x.punct++;
+      x.nd++; x.run += t.arr - t.dep0; x.sched += (S.opt.scenario === 'today' && t.arrPub !== undefined ? t.arrPub : t.arrSched) - t.dep0; x.delay += Math.max(0, t.arrDelay); x.wait += t.waitMin; if (t.arrDelay < t.T.punct) x.punct++;
     });
     return c;
   }
@@ -282,7 +282,7 @@
         return { id: t.id, r0: u ? u.arrSched - u.dep0 : null, r1: t.arrSched - t.dep0, w0: u ? u.waitMin : 0, w1: t.waitMin };
       });
       var dr = rows.reduce(function (q, r) { return q + (r.r0 === null ? 0 : r.r1 - r.r0); }, 0) / Math.max(1, rows.length);
-      $('pen-note').textContent = 'F6-avgangene som beholdes (tre i hver retning): kjøretid i ruten og tid stående i kryssingsspor, i referansen og med planen. I snitt ' + (Math.abs(dr) < 0.5 ? 'omtrent samme kjøretid' : nf(Math.abs(dr)) + ' min ' + (dr > 0 ? 'lengre' : 'kortere') + ' kjøretid') + ' med planen.';
+      $('pen-note').textContent = 'F6-avgangene som beholdes (to i hver retning): kjøretid i ruten og tid stående i kryssingsspor, i referansen og med planen. I snitt ' + (Math.abs(dr) < 0.5 ? 'omtrent samme kjøretid' : nf(Math.abs(dr)) + ' min ' + (dr > 0 ? 'lengre' : 'kortere') + ' kjøretid') + ' med planen.';
       var hm = function (m) { return Math.floor(m / 60) + ':' + String(Math.round(m % 60)).padStart(2, '0'); };
       $('pen').innerHTML = '<table class="t"><thead><tr><th>Tog</th><th>Ref.</th><th>Planen</th><th>Står ref./plan</th></tr></thead><tbody>' + rows.map(function (r) {
         return '<tr><td>' + r.id.replace('F6 ', '') + '</td><td>' + (r.r0 === null ? '–' : hm(r.r0)) + '</td><td class="' + (r.r0 !== null && r.r1 - r.r0 >= 5 ? 'late' : '') + '">' + hm(r.r1) + '</td><td>' + nf(r.w0) + ' / ' + nf(r.w1) + '</td></tr>';

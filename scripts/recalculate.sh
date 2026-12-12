@@ -2,7 +2,7 @@
 # Bruk lagrede kandidater. Kjør fra en ren arbeidskopi med den bygde Rust-motoren.
 set -eu
 cd "$(dirname "$0")/.."
-node scripts/assemble_R10.js
+node scripts/assemble_routes.js
 node scripts/select_ref.js
 node scripts/select_main.js
 node scripts/f6_penalty.js

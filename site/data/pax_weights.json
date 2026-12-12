@@ -25,17 +25,23 @@
  "plan": {
   "F6 Trondheim S 05:55": 0,
   "F6 Trondheim S 08:17": 0,
-  "F6 Trondheim S 09:52": 321.77399457139666,
+  "F6 Trondheim S 09:52": 319.8454947351842,
   "F6 Trondheim S 13:06": 0,
-  "F6 Trondheim S 15:27": 210.33711333454934,
+  "F6 Trondheim S 15:27": 209.0764922294927,
   "F6 Trondheim S 23:17": 132,
-  "F6 Oslo S 08:02": 215.90895739639168,
+  "F6 Oslo S 08:02": 214.61494235477727,
   "F6 Oslo S 10:02": 0,
   "F6 Oslo S 14:02": 0,
   "F6 Oslo S 16:02": 0,
-  "F6 Oslo S 18:02": 206.15823028816754,
-  "F6 Oslo S 22:50": 104
+  "F6 Oslo S 18:02": 204.92265463552926,
+  "F6 Oslo S 22:50": 104,
+  "Ekspress Oslo S 06:08": 306,
+  "Ekspress Oslo S 11:31": 153,
+  "Ekspress Oslo S 16:59": 153,
+  "Ekspress Trondheim S 06:59": 153,
+  "Ekspress Trondheim S 12:21": 153,
+  "Ekspress Trondheim S 17:51": 306
  },
- "BEL_K": 1.3929610154605916,
- "ORD_FACTOR": 0.5499586718100895
+ "BEL_K": 1.3846125313211437,
+ "ORD_FACTOR": 0.5466625844120941
 }

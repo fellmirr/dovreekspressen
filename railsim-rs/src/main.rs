@@ -44,7 +44,7 @@ fn cost1(s: &mut SimResult, stops: bool, wr60: f64, wcat: &HashMap<String, f64>)
         let d = &s.dy[t]; if d.st != St::Done { continue; }
         let tr = &s.trains[t];
         // wCat: vekter per togslag (og R60/R70 per linje), f.eks. etter reisende om bord; ellers standardvektene
-        let w = |c: Cat| { if !wcat.is_empty() && c != Cat::Freight { let k = if c == Cat::Reg { tr.line.as_str() } else { c.name() }; if let Some(x) = wcat.get(k) { return *x; } } if tr.line == "R60" { wr60 } else { w(c) } };
+        let w = |c: Cat| { if !wcat.is_empty() && c != Cat::Freight { let k = if c == Cat::Reg { tr.line.as_str() } else { c.name() }; if let Some(x) = wcat.get(&tr.id).or_else(|| wcat.get(k)) { return *x; } } if tr.line == "R60" { wr60 } else { w(c) } };
         c += w(tr.cat) * (d.wait_min + wdelay() * d.arr_delay.max(0.0));
         // planlagt reisetid for persontog: et opphold som er bakt inn i ruteplanen, er like ille for de reisende som venting
         if tr.cat != Cat::Freight { if let Some(ra) = tr.arr_ref { c += w(tr.cat) * (ra - tr.dep0 - js_sched(tr)).max(0.0); } }
@@ -218,13 +218,15 @@ fn tune1(d: &Data, sc: &str, extra: &Value, freight: bool, robust: bool, stops: 
     let t0 = Instant::now();
     if takt { for id in &exp_ids { shift.remove(id); } }
     let mut best = eval_many(vec![mk(&reg, &shift, &tk)], f64::INFINITY, None)[0].unwrap();
-    for round in 0..(if wide { 6 } else { 3 }) {
+    // Tilleggsanalysene kan finjustere en ferdig optimert ruteplan lokalt.
+    let local = extra["localSearch"].as_bool().unwrap_or(false);
+    for round in 0..(if local { 2 } else if wide { 6 } else { 3 }) {
         let before = best;
         for k in ["reN", "reS", "regN", "regS"] {
             if sc == "today" { break; }
             // --reg-win W: fra andre runde prøves bare minuttene innenfor ±W av dagens (første runde: alle 60)
             let win = reg_win(); let cur = reg[k] as i64;
-            let vals: Vec<f64> = if round > 0 && win > 0 && win < 30 { let mut v: Vec<i64> = (-win..=win).map(|d| (cur + d).rem_euclid(60)).collect(); v.sort(); v.into_iter().map(|x| x as f64).collect() } else { (0..60).map(|v| v as f64).collect() };
+            let vals: Vec<f64> = if (local || round > 0) && win > 0 && win < 30 { let mut v: Vec<i64> = (-win..=win).map(|d| (cur + d).rem_euclid(60)).collect(); v.sort(); v.into_iter().map(|x| x as f64).collect() } else { (0..60).map(|v| v as f64).collect() };
             let cs = eval_many(vals.iter().map(|&v| { let mut r2 = reg.clone(); r2.insert(k.into(), v); mk(&r2, &shift, &tk) }).collect(), best, Some(&mk(&reg, &shift, &tk)));
             for (ix, c) in cs.iter().enumerate() { if let Some(c) = c { if *c < best - 1e-9 { best = *c; reg.insert(k.into(), vals[ix]); } } }
         }
@@ -495,9 +497,9 @@ fn calib(d: &Data, args: &[String]) {
     let base = delay_with(if ov["random"].is_object() { &ov["random"] } else { &Value::Null });
     let mut o0 = o.clone(); o0.timetable = Some(tt.clone()); o0.random = Some(base.clone());
     let trs = Rc::new(build_trains(d, &i, &o0));   // togene avhenger ikke av forsinkelsene eller frøet
-    // tog som er sene allerede uten tilfeldige forsinkelser (simulert kjøretid eller faste konflikter i dagens rute) er en
-    // systematisk feil i simuleringen, ikke tilfeldig forsinkelse: de telles ikke i kalibreringen (--struct, standard 2 min)
-    let struct_lim: f64 = arg(args, "--struct").map(|x| x.parse().unwrap()).unwrap_or(2.0);
+    // tog som er sene allerede uten tilfeldige forsinkelser (simulert kjøretid eller faste konflikter i dagens rute) tas med
+    // med mindre --struct angir en eksplisitt grense for en følsomhetstest.
+    let struct_lim: f64 = arg(args, "--struct").map(|x| x.parse().unwrap()).unwrap_or(f64::INFINITY);
     let mut od = o0.clone(); od.random = None; let mut rd = simulate_with(&i, trs.clone(), &od); summarize(&mut rd);
     let excluded: Vec<(String, f64)> = (0..rd.trains.len()).filter_map(|t| { if rd.trains[t].cat == Cat::Freight { return None; } arr_delay_pub(&rd, t).filter(|&x| x > struct_lim).map(|x| (rd.trains[t].id.clone(), x)) }).collect();
     let excl: std::collections::HashSet<String> = excluded.iter().map(|x| x.0.clone()).collect();

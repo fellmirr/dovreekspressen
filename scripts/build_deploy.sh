@@ -3,7 +3,8 @@
 # Publiser: npx wrangler deploy  (wrangler.jsonc peker på dist/)
 set -e
 cd "$(dirname "$0")/.."
-node scripts/make_report.js > /dev/null && python3 scripts/build_report.py
+node scripts/make_report.js > /dev/null
+python3 scripts/build_report.py
 rm -rf dist && mkdir dist
 cp -R site/img site/data dist/
 cp site/*.js site/*.css site/*.wasm dist/   # railsim.wasm: Rust-motoren for /sim (scripts/build_wasm.sh)

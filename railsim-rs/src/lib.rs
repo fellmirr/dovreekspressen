@@ -39,7 +39,7 @@ pub fn ty_new_f6() -> Ty { Ty { len: 220.0, vmax: 200.0, acc: 0.6, brk: 0.7, til
 pub fn ty(c: Cat) -> Ty {
     // tilt: 0 ingen, 1 OSM (dagens krenging), 2 planens krenging
     match c {
-        Cat::Exp => Ty { len: 108.0, vmax: 210.0, acc: 0.40, brk: 0.6, tilt: 2, prio: 3, sup: 0.03, punct: 6.0, power: 0.0, mass: 0.0 },
+        Cat::Exp => Ty { len: 108.0, vmax: 210.0, acc: 0.40, brk: 0.6, tilt: 2, prio: 3, sup: 0.04, punct: 6.0, power: 0.0, mass: 0.0 },
         Cat::F6 => Ty { len: 108.0, vmax: 200.0, acc: 0.40, brk: 0.6, tilt: 1, prio: 2, sup: 0.05, punct: 6.0, power: 0.0, mass: 0.0 },
         Cat::Night => Ty { len: 250.0, vmax: 160.0, acc: 0.3, brk: 0.5, tilt: 0, prio: 2, sup: 0.06, punct: 6.0, power: 0.0, mass: 0.0 },
         Cat::Re => Ty { len: 108.0, vmax: 200.0, acc: 0.6, brk: 0.7, tilt: 0, prio: 2, sup: 0.05, punct: 4.0, power: 0.0, mass: 0.0 },
@@ -59,8 +59,8 @@ pub fn ty_label(key: &str) -> &'static str {
 #[derive(Clone, Debug)]
 pub struct Delay { pub p_pax: f64, pub m_pax: f64, pub reg_f: f64, pub p_oslo: f64, pub m_oslo: f64, pub p_fr: f64, pub m_fr: f64, pub p_dwell: f64, pub m_dwell: f64, pub p_link_km: f64, pub m_link: f64, pub oslo_link: f64 }
 pub fn delay_default() -> Delay {
-    // kalibrert 2026-11-26 mot Bane NORs punktlighet (F6 og R70 mot publisert ankomst, scripts/recalibrate.js)
-    Delay { p_pax: 0.143, m_pax: 5.76, reg_f: 0.3, p_oslo: 0.283, m_oslo: 16.1, p_fr: 0.5, m_fr: 15.0, p_dwell: 0.114, m_dwell: 2.88, p_link_km: 0.000862, m_link: 11.5, oslo_link: 1.0 }
+    // kalibrert 2026-12-12 mot Bane NORs punktlighet (F6 og R70 mot publisert ankomst, scripts/recalibrate.js)
+    Delay { p_pax: 0.2, m_pax: 1.61, reg_f: 0.3, p_oslo: 0.396, m_oslo: 4.51, p_fr: 0.5, m_fr: 15.0, p_dwell: 0.16, m_dwell: 0.806, p_link_km: 0.00121, m_link: 3.22, oslo_link: 1.0 }
 }
 const TX: f64 = 3.0;
 /// Minste vendetid for ekspressens togsett på Oslo S og Trondheim S (klargjøring, minutter) [A]
@@ -128,7 +128,7 @@ pub struct DNode { pub name: String, pub km: f64, pub len: f64, pub tracks: i32,
 pub struct DCall { pub node: String, pub arr: Option<f64>, pub dep: Option<f64>, pub dwell: Option<f64>, pub rel_arr: Option<f64>, pub rel_dep: Option<f64> }
 #[derive(Clone, Debug)]
 /// dwell_add: ekstra opphold (addDwell) som er lagt inn i tidene, i minutter; trekkes fra når grunnrutetiden (planned_min) regnes ut
-pub struct DTrain { pub rng_key: Option<String>, pub id: String, pub line: String, pub cat: Cat, pub calls: Vec<DCall>, pub keep_in_plan: bool, pub rank: f64, pub synth: bool, pub dwell_add: f64,
+pub struct DTrain { pub sets: u8, pub rng_key: Option<String>, pub id: String, pub line: String, pub cat: Cat, pub calls: Vec<DCall>, pub keep_in_plan: bool, pub rank: f64, pub synth: bool, pub dwell_add: f64,
     /// sovende tog (det fjerde ekspressparet): kjører bare med opt.exp4
     pub opt4: bool }
 #[derive(Clone, Debug)]
@@ -144,7 +144,7 @@ impl Data {
         let nodes = v["nodes"].as_array().unwrap().iter().map(|n| DNode { name: n["name"].as_str().unwrap().into(), km: n["km"].as_f64().unwrap(), len: n["len"].as_f64().unwrap_or(0.0), tracks: n["tracks"].as_i64().unwrap_or(1) as i32, short_tracks: n["shortTracks"].as_i64().unwrap_or(0) as i32, short_len: n["shortLen"].as_f64().unwrap_or(0.0), tracks_real: n["tracksReal"].as_i64().unwrap_or(0) as i32, kind: n["kind"].as_str().unwrap().into(), dbl: n["dbl"].as_bool().unwrap_or(false) }).collect();
         let speeds = v["speeds"].as_array().unwrap().iter().map(|q| [q[0].as_f64().unwrap(), q[1].as_f64().unwrap()]).collect();
         let elev = v["elev"].as_array().unwrap().iter().map(|q| [q[0].as_f64().unwrap(), q[1].as_f64().unwrap()]).collect();
-        let trains = v["trains"].as_array().unwrap().iter().map(|t| DTrain { rng_key: None, id: t["id"].as_str().unwrap().into(), line: t["line"].as_str().unwrap().into(), cat: Cat::from(t["cat"].as_str().unwrap()), calls: calls_of(&t["calls"]), keep_in_plan: t["keepInPlan"].as_bool().unwrap_or(false), rank: t["rank"].as_f64().unwrap_or(-1.0), synth: false, dwell_add: 0.0, opt4: t["opt4"].as_bool().unwrap_or(false) }).collect();
+        let trains = v["trains"].as_array().unwrap().iter().map(|t| DTrain { sets: t["sets"].as_u64().unwrap_or(1) as u8, rng_key: None, id: t["id"].as_str().unwrap().into(), line: t["line"].as_str().unwrap().into(), cat: Cat::from(t["cat"].as_str().unwrap()), calls: calls_of(&t["calls"]), keep_in_plan: t["keepInPlan"].as_bool().unwrap_or(false), rank: t["rank"].as_f64().unwrap_or(-1.0), synth: false, dwell_add: 0.0, opt4: t["opt4"].as_bool().unwrap_or(false) }).collect();
         let mut patterns = vec![];
         for key in ["re", "reg"] {
             let p = &v["patterns"][key];
@@ -385,7 +385,7 @@ pub fn build_trains_base(d: &Data, i: &Infra, opt: &Opt) -> (Vec<Train>, Vec<Vec
                     // addDwell virker også på mønstertogene: ekstra opphold forskyver resten av turen
                     let adp = opt.add_dwell.get(pt.cat.name()); let mut acc = 0.0; let ns = stops.len();
                     let cl: Vec<DCall> = stops.iter().enumerate().map(|(ix, c)| { let ra = c.rel_arr.map(|x| x + acc); if let Some(m) = adp { if let Some(x) = m.get(&c.node) { if ix > 0 && ix < ns - 1 { acc += x; } } } DCall { node: c.node.clone(), dwell: c.dwell, rel_arr: ra, rel_dep: c.rel_dep.map(|x| x + acc), arr: if ix == 0 { Some(t0) } else { None }, dep: if ix == 0 { Some(t0) } else { None } } }).collect();
-                    list.push(std::borrow::Cow::Owned(DTrain { rng_key: Some(key), id: id0, line: pt.line.clone(), cat: pt.cat, calls: cl, keep_in_plan: false, rank: -1.0, synth: true, dwell_add: acc, opt4: false }));
+                    list.push(std::borrow::Cow::Owned(DTrain { sets: 1, rng_key: Some(key), id: id0, line: pt.line.clone(), cat: pt.cat, calls: cl, keep_in_plan: false, rank: -1.0, synth: true, dwell_add: acc, opt4: false }));
                 };
                 let n_dep = ((pt.last[di] - pt.first[di]) / 60.0).floor() as i64 + 1;
                 let mut t0 = pt.first[di] + off;
@@ -403,7 +403,7 @@ pub fn build_trains_base(d: &Data, i: &Infra, opt: &Opt) -> (Vec<Train>, Vec<Vec
     let tt = opt.timetable.clone(); let sig = speed_sig(i);
     let mut trains: Vec<Train> = list.iter().map(|src| {
         let nf = (src.cat == Cat::F6 || src.cat == Cat::Night) && future && opt.f6new;   // F6 og nattoget kjører nye fjerntog i 2033
-        let t_ = if nf { ty_new_f6() } else { ty(src.cat) }; let len = if src.cat == Cat::Freight { opt.freight_len.unwrap_or(t_.len) } else { t_.len };
+        let t_ = if nf { ty_new_f6() } else { ty(src.cat) }; let len = if src.cat == Cat::Exp { t_.len * f64::from(src.sets) } else if src.cat == Cat::Freight { opt.freight_len.unwrap_or(t_.len) } else { t_.len };
         // nye fjerntog: åtte vogner, 220 m, på alle F6 og nattog (ty_new_f6) [K: Norske tog, nye fjerntog; Global Railway Review 2023]
         let mut calls: Vec<Call> = src.calls.iter().map(|c| Call { node: i.by_name[&c.node], arr: c.arr, dep: c.dep, dwell: c.dwell, rel_arr: c.rel_arr, rel_dep: c.rel_dep }).collect();
         let o = calls[0].node; let dn = calls.last().unwrap().node; let (okm, dkm) = (i.nodes[o].km, i.nodes[dn].km);
@@ -538,7 +538,7 @@ impl Eq for E {}
 impl PartialOrd for E { fn partial_cmp(&self, o: &Self) -> Option<std::cmp::Ordering> { Some(self.cmp(o)) } }
 impl Ord for E { fn cmp(&self, o: &Self) -> std::cmp::Ordering { o.t.partial_cmp(&self.t).unwrap().then(o.s.cmp(&self.s)) } }
 
-pub struct SimResult { pub trains: std::sync::Arc<Vec<Train>>, pub dy: Vec<Dyn>, pub stuck: Vec<usize>, pub node_wait_pax: Vec<f64>, pub node_wait_fr: Vec<f64> }
+pub struct SimResult { today: bool, pub trains: std::sync::Arc<Vec<Train>>, pub dy: Vec<Dyn>, pub stuck: Vec<usize>, pub node_wait_pax: Vec<f64>, pub node_wait_fr: Vec<f64> }
 
 /// Én simulert dag. trains er bygd med build_trains for de samme valgene. Togene endres ikke under simuleringen, så
 /// samme Arc<Vec<Train>> kan brukes for mange dager som bare skiller seg i random/seed/events/blocks/t_end
@@ -795,7 +795,7 @@ pub fn simulate_with(i: &Infra, trains: impl Into<std::sync::Arc<Vec<Train>>>, o
     }
     if now.is_nan() { now = 0.0; }
     let stuck = (0..nt).filter(|&t| dy[t].st != St::Done && (dy[t].st != St::Pending || trains[t].dep0 + dy[t].entry_delay < now)).collect();
-    SimResult { trains, dy, stuck, node_wait_pax: nwp, node_wait_fr: nwf }
+    SimResult { today: opt.scenario == "today", trains, dy, stuck, node_wait_pax: nwp, node_wait_fr: nwf }
 }
 
 pub fn simulate(d: &Data, opt: &Opt) -> SimResult { let i = build_infra(d, opt); let tr = build_trains(d, &i, opt); simulate_with(&i, tr, opt) }
@@ -805,7 +805,10 @@ pub fn summarize(s: &mut SimResult) {
     for t in 0..s.trains.len() {
         let tr = &s.trains[t]; let d = &mut s.dy[t];
         if d.st != St::Done { if s.stuck.contains(&t) { d.arr_delay = f64::INFINITY; d.wait_min = 0.0; } continue; }
-        let sched = tr.arr_ref.or(tr.arr_sched).unwrap_or(*tr.planned_arr.last().unwrap());
+        // Entur er sammenligningsgrunnlaget for dagens persontog, også når de
+        // allerede er forsinket i en kjøring uten tilfeldige forstyrrelser.
+        let reference = if s.today && tr.cat != Cat::Freight { tr.arr_pub } else { tr.arr_ref };
+        let sched = reference.or(tr.arr_sched).unwrap_or(*tr.planned_arr.last().unwrap());
         d.arr_delay = d.arr.unwrap() - sched; d.wait_min = d.waits.iter().map(|w| w.t1 - w.t0).sum();
     }
 }

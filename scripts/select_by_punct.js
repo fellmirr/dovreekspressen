@@ -11,8 +11,10 @@ module.exports = (groups, N = 300) => new Promise(res => {
   jobs.forEach(j => {
     const R = r[j.id].F, m = { id: j.id, T: R.T, J: R.J, sched: R.sched, mean: R.mean, w: R.punct, gap: r[j.id].gap, stuck: r[j.id].stuck };
     all.push(Object.assign({}, j, m));
+    if (m.stuck || r[j.id].shortTurns.length || r[j.id].ttMissing.length) return;
     // valgt etter samlet tid per reisende (planlagt kjøretid + vektet forsinkelse, lavest er best)
     if (!out[j.key] || m.T < out[j.key].T) out[j.key] = { file: j.f, T: m.T, J: m.J, sched: m.sched, mean: m.mean, w: m.w, gap: m.gap, stuck: m.stuck };
   });
+  for (const g of groups) if (!out[g.key]) throw Error('Ingen gyldig ruteplan for ' + g.key);
   res(Object.assign(out, { __all: all }));
 });

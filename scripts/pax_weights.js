@@ -23,6 +23,9 @@ const sum = DAY.reduce((a, t) => a + t.solgt_travleste_strekning.snitt, 0), kept
 const BEL_K = ORD_FACTOR * sum / kept;
 const ref = {}, pl = {};
 BEL.per_tog.forEach(t => { const id = 'F6 ' + t.fra + ' ' + t.avgangstid, v = t.solgt_travleste_strekning.snitt; ref[id] = v; pl[id] = /^40[56]$/.test(t.tog) ? v : isKept(t) ? v * BEL_K : 0; });
+for (const t of require('../site/data/sim.json').trains) {
+  if (t.cat === 'exp' && !t.opt4) pl[t.id] = E.load * M.MARKET.seatsPerSet * t.sets;
+}
 const out = { note: 'Generert av scripts/pax_weights.js. Reisende om bord per avgang (travleste strekning). Kategorier brukes når toget ikke har eget tall.',
   cat: { exp: E.load * M.MARKET.seatsPerSet * M.setsPerTrain(plan), re: 300, R70: 25, R60: 60, f6: sum / DAY.length, night: 120 }, ref, plan: pl, BEL_K, ORD_FACTOR };
 fs.writeFileSync(path.join(ROOT, 'site/data/pax_weights.json'), JSON.stringify(out, null, 1));

@@ -133,11 +133,12 @@ const expCalls = (dep, dir) => {
   return out;
 };
 const clk = m => String(Math.floor(m / 60 % 24)).padStart(2, '0') + ':' + String(Math.round(m % 60)).padStart(2, '0');
-TTP.expN.forEach(d => trains.push({ id: 'Ekspress Oslo S ' + clk(d), line: 'F6X', cat: 'exp', dir: 'N', calls: expCalls(d, 'N'), src: 'plan', plan: true }));
-TTP.expS.forEach(d => trains.push({ id: 'Ekspress Trondheim S ' + clk(d), line: 'F6X', cat: 'exp', dir: 'S', calls: expCalls(d, 'S'), src: 'plan', plan: true }));
+const doubles = M.nDouble(M.preset('lean'));
+TTP.expN.forEach((d, i) => trains.push({ sets: i < doubles ? 2 : 1, id: 'Ekspress Oslo S ' + clk(d), line: 'F6X', cat: 'exp', dir: 'N', calls: expCalls(d, 'N'), src: 'plan', plan: true }));
+TTP.expS.forEach((d, i) => trains.push({ sets: i >= TTP.expS.length - doubles ? 2 : 1, id: 'Ekspress Trondheim S ' + clk(d), line: 'F6X', cat: 'exp', dir: 'S', calls: expCalls(d, 'S'), src: 'plan', plan: true }));
 // Ordinære F6 som beholdes i planen
-const keep = new Set([...TTP.ordN.map(t => 'Oslo S ' + t), ...TTP.ordS.map(t => 'Trondheim S ' + t)]);
-trains.forEach(t => { if (t.cat === 'f6') t.keepInPlan = keep.has(t.calls[0].node + ' ' + clk(t.calls[0].dep)); });
+const keep = new Set(require('../data/experiments/spec_R9.json').mainPlan.opts.keepF6);
+trains.forEach(t => { if (t.cat === 'f6') t.keepInPlan = keep.has(t.id); });
 
 // ---------------------------------------------------------------- godstog [K/A]
 // 6–7 togpar i døgnet forbi Heimdal (Heggstadmoen-studien 2020). 75 % av godset sendes fra Alnabru kl. 17–22 (godsstrategien).

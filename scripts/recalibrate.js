@@ -17,7 +17,7 @@ const TARGET = { f6: 0.778, R70: 0.848 };
 const TD = JSON.parse(fs.readFileSync(ROOT + '/site/data/sim_tuned_today.json')).today;
 const O = { scenario: 'today', freightPairs: 7, freightLen: 600, shift: TD.shift };
 const outF = path.join(os.tmpdir(), 'calib_' + process.pid + '_' + Date.now() + '.json');
-cp.execFileSync(BIN, ['calib', '--opts', JSON.stringify(O), '--out', outF, '--n', String(N), '--seed0', '500', '--a', A.join(','), '--b', B.join(',')], { cwd: RS, stdio: ['ignore', 'inherit', 'inherit'] });
+cp.execFileSync(BIN, ['calib', '--struct', 'inf', '--opts', JSON.stringify(O), '--out', outF, '--n', String(N), '--seed0', '500', '--a', A.join(','), '--b', B.join(',')], { cwd: RS, stdio: ['ignore', 'inherit', 'inherit'] });
 const res = JSON.parse(fs.readFileSync(outF)); fs.unlinkSync(outF);
 if (res.ttMissing) console.log('ADVARSEL:', res.ttMissing, 'tog mangler i den konstruerte ruteplanen (gap', res.gap + ')');
 let best = null;

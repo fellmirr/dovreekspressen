@@ -31,8 +31,8 @@ if (!re.test(t)) { console.error('Fant ikke ordPenalty-linjen i ' + MODEL); proc
 t = t.replace(re, line);
 // Rutetidene i økonomien skal være de samme som i den simulerte ruteplanen: ekspressens planlagte kjøretid (snitt av avgangene)
 // og F6-dagavgangenes i referansen (snitt av alle dagavgangene), som tillegg til modellens egne rutetider.
-// Simulatoren har 3 % rutetillegg for ekspressen. Tillegget sammenlignes med modellen ved 3 %, så modellens eget tillegg (slack) kommer i tillegg.
-const Mo = require(MODEL), lean = Mo.preset('lean'), tm = Mo.run(Object.assign(Mo.preset('lean'), { slack: 3 })), refS = Mo.preset('today'); refS.icHamar = lean.icHamar;
+// Modell og simulator har samme rutetillegg. Bare differansen etter ruteoptimering legges til.
+const Mo = require(MODEL), lean = Mo.preset('lean'), tm = Mo.run(lean), refS = Mo.preset('today'); refS.icHamar = lean.icHamar;
 const exps = Object.keys(R.plan.sched).filter(id => /^Ekspress/.test(id)), expT = exps.reduce((a, id) => a + R.plan.sched[id], 0) / exps.length;
 const refDay = Object.keys(R.ref.sched).filter(id => /^F6 /.test(id) && !NIGHT.includes(id)), refT = refDay.reduce((a, id) => a + R.ref.sched[id], 0) / refDay.length;
 const expAdj = Math.round((expT - tm.time.total) * 100) / 100, refAdj = Math.round((refT - Mo.travelTime(refS).total) * 100) / 100;

@@ -44,11 +44,12 @@ python3 scripts/build_report.py
 
 [Rust-motoren](railsim-rs/src/lib.rs) bygger infrastrukturen og ruteplanene og simulerer trafikken. [Kommandolinjeverktøyet](railsim-rs/src/main.rs) bruker motoren direkte til optimering og analyse. I nettleseren kjører samme motor som [WebAssembly](railsim-wasm/src/lib.rs). [JavaScript-adapteren](site/railsim_wasm.js) laster modulen og gjør resultatene tilgjengelige for visningen.
 
-Bruk en Rust-verktøykjede som støtter 2024-utgaven. Testen sammenligner Rust-motoren og WebAssembly-modulen med lagrede ankomsttider i 37 tilfeller.
+Bruk en Rust-verktøykjede som støtter 2024-utgaven. Testen sammenligner Rust-motoren og WebAssembly-modulen med lagrede ankomsttider i 37 tilfeller. Den neste testen kontrollerer togsett, rutetillegg og passasjervekter og sammenligner WebAssembly med rapporten over 500 dager per hovedscenario.
 
 ```sh
 cargo build --locked --release --manifest-path railsim-rs/Cargo.toml
 node scripts/verify_rust.js
+node scripts/verify_report.js
 ```
 
 Ved endringer i motoren bygger du også nettleserversjonen med rustup og zsh før du kjører testen igjen.
@@ -69,7 +70,7 @@ zsh scripts/recalculate.sh
 
 Skriptet velger referansen og planen fra lagrede ruteforslag i `data/conv_*`. Det simulerer 500 dager for rapporten og 200 dager for fordelingene i nettleseren. Begge bruker [samme passasjertall](site/data/pax_weights.json).
 
-[Supplerende analyser](data/experiments/) av kryssingsspor, forsinkelser og rutetillegg er lagret separat. Se `scripts/explore_gods.js`, `scripts/explore_weight.js` og `scripts/explore_f6slack.js` for å gjenta dem. [Utvalget av F6-avganger](scripts/select_ord2.js) bruker også tidligere ruteforslag.
+[Supplerende analyser](data/experiments/) av kryssingsspor, forsinkelser og rutetillegg er lagret separat. Kjør `node scripts/sensitivity.js` for å gjenta dem og bygg rapporten på nytt. Skriptet finjusterer to ruteplaner per oppsett og beregner nåverdien separat for hver av dem. [Utvalget av F6-avganger](scripts/select_ord2.js) bruker også tidligere ruteforslag.
 
 ## Lisens
 

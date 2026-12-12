@@ -20,3 +20,4 @@ __pycache__/
 /data/conv_*/select.json
 /data/conv_*/work.json
 /data/experiments/select_ord2.json
+/data/sensitivity/

@@ -32,14 +32,14 @@ const R = RM.measure(jobs.map(j => {
   return { id: j.key, opts: j.sc === 'today' ? { scenario: 'today', freightPairs: 7, freightLen: 600, shift: t.today.shift } : RM.opts(j.sc, t[j.sc]) };
 }), { n: N });
 jobs.forEach(j => { const x = R[j.key];
-  res[j.key] = { key: j.key, gap: x.gap, R: x.F, freight: x.freight, sched: x.sched, lines: Object.fromEntries(Object.entries(x.lines).map(([k, v]) => [k, { pax: v.w / N, trips: v.n / N, mean: v.d / v.w, punct: v.ok / v.w, hist: v.hist }])) }; });
+  res[j.key] = { key: j.key, stuck: x.stuck, stuckDays: x.stuckDays.filter(Boolean).length, gap: x.gap, R: x.F, freight: x.freight, sched: x.sched, lines: Object.fromEntries(Object.entries(x.lines).map(([k, v]) => [k, { pax: v.w / N, trips: v.n / N, publishedPunct: v.nPub ? v.okPub / v.nPub : null, mean: v.d / v.w, punct: v.ok / v.w, hist: v.hist }])) }; });
 finish();
 function finish() {
   const M = require('./delay_metric'), ref = res.ref.R;
   const out = { N, note: 'Generert av scripts/sim_weighted.js. Forsinkelse per reisende ved ankomst (min), vektet etter reisende om bord (site/data/pax_weights.json). J er vektet forsinkelse d + d²/60. exceed[m] er andel reisende forsinket minst m min. Forskjeller er mot referansen (eller egen referanse for Trønderbane-variantene), parvise dager, 95 % intervall.', rows: {} };
   const own = { hmPlan: 'hmRef', maPlan: 'maRef', memaPlan: 'memaRef', cheapPlan: 'cheapRef', ertmsPlan: 'ertmsRef', noGodsPlan: 'noGodsRef' };
   jobs.forEach(j => { const r = res[j.key].R, base = res[own[j.key] || 'ref'].R;
-    const row = { label: j.label, sc: j.sc, mean: r.mean, J: r.J, punct: r.punct, p50: r.p50, p90: r.p90, p99: r.p99, over15: r.over15, exceed: r.exceed, gap: res[j.key].gap, lines: res[j.key].lines, freight: res[j.key].freight, sched: res[j.key].sched };
+    const row = { label: j.label, sc: j.sc, mean: r.mean, J: r.J, punct: r.punct, p50: r.p50, p90: r.p90, p99: r.p99, over15: r.over15, exceed: r.exceed, stuck: res[j.key].stuck, stuckDays: res[j.key].stuckDays, gap: res[j.key].gap, lines: res[j.key].lines, freight: res[j.key].freight, sched: res[j.key].sched };
     if (j.key !== 'today' && j.key !== 'ref' && !/Ref$/.test(j.key)) { row.dMean = M.pairDiff(base, r, 'd'); row.dJ = M.pairDiff(base, r, 'j'); row.dPunct = M.pairDiff(base, r, 'ok'); row.vsRef = own[j.key] ? { dMean: M.pairDiff(ref, r, 'd').mean, dPunct: M.pairDiff(ref, r, 'ok').mean } : null; }
     out.rows[j.key] = row;
     console.log(j.key.padEnd(10), 'snitt', r.mean.toFixed(2), 'J', r.J.toFixed(2), 'p90', r.p90, '>15', (r.over15 * 100).toFixed(1) + '%', 'i rute', (r.punct * 100).toFixed(1), row.dMean ? 'Δsnitt ' + row.dMean.mean.toFixed(2) + ' ΔJ ' + row.dJ.mean.toFixed(2) : '');

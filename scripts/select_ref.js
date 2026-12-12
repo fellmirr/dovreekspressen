@@ -1,11 +1,11 @@
 // Velger referanseruteplanen på samme måte som planen (scripts/select_main.js): blant alle kandidatene fra optimeringene
-// (data/conv_R10, conv_R9, conv_R4 og conv_WARM, referansen) velges den med lavest samfunnsøkonomisk kostnad etter samme mål som
+// velges referansen med lavest samfunnsøkonomisk kostnad etter samme mål som
 // hovedtallet (scripts/npv_sum.js), målt på egne frø (SELECT_SEED0, 300 dager). Skriver referansen i site/data/sim_tuned.json
 // og variantene som deler hovedreferansen. Kjør før scripts/select_main.js.
 const fs = require('fs'), path = require('path'); const ROOT = path.join(__dirname, '..');
 const RM = require('./rs_measure');
 const cands = [];
-[['conv_R10', /^mainRef_ref_\d+\.json$/], ['conv_R9', /^mainRef_ref_\d+\.json$/], ['conv_R4', /^mainRef_ref_\d+\.json$/], ['conv_WARM', /^ref_ref_\d+\.json$/]].forEach(([d, re]) => {
+['conv_R11','conv_R11warm'].forEach(d => { const re = /^mainRef_ref_\d+\.json$/;
   const D = path.join(ROOT, 'data', d); if (!fs.existsSync(D)) return;
   fs.readdirSync(D).filter(f => re.test(f)).forEach(f => { const t = JSON.parse(fs.readFileSync(path.join(D, f))).ref; if (t) cands.push({ id: d + '/' + f, t }); });
 });
@@ -24,7 +24,7 @@ const cost = m => {
     else if (k === 'Godstog') c += x * NS.FREIGHT_HOUR * 300 * fv; }
   return (c + m.freight * NS.FREIGHT_TRAINS / 60 * NS.FREIGHT_HOUR * 300 * fv) / 1e9;
 };
-const rows = cands.map(c => ({ c, T: cost(R[c.id]), h: R[c.id].hours, stuck: R[c.id].stuck })).filter(r => !r.stuck).sort((a, b) => a.T - b.T);
+const rows = cands.map(c => ({ c, T: cost(R[c.id]), h: R[c.id].hours, stuck: R[c.id].stuck })).filter(r => !r.stuck && !R[r.c.id].ttMissing.length).sort((a, b) => a.T - b.T);
 rows.slice(0, 6).forEach(r => console.log(r.c.id.padEnd(30), 'kostnad', r.T.toFixed(3), 'mrd. kr, forsinkelse t/dag', r.h.toFixed(0)));
 const best = rows[0]; console.log('valgt referanse', best.c.id, 'av', cands.length);
 const W = (f, refT) => { const p = path.join(ROOT, f); if (!fs.existsSync(p)) return; const o = JSON.parse(fs.readFileSync(p)); o.ref = refT; o.refSource = best.c.id; fs.writeFileSync(p, JSON.stringify(o, null, 1)); };

@@ -61,11 +61,11 @@
     double: false,         // to togsett koblet sammen (408 seter); ellers ett sett (204 seter)
     doubleDeps: 1,         // antall avganger per retning med doble sett (morgen og kveld), når double er av
     slack: 4,             // % rutetillegg: Bane NORs ruteplankontor bruker minst 4 % grunntillegg [K: Jernbanedirektoratet 2017, standard for kapasitetsplanlegging, s. 176]; 8 % er følsomhet
-    meetAllow: 0,         // min til møter med andre tog lagt inn i ruteplanen. 0 gir høyest sum også når forsinkelse veier tungt [M, simulering 25.11.2026, scripts/explore_weight.js]
-    ordPenalty: -1.5,    // min endring i ruteplanen for ordinære F6 med planen, negativ = raskere [M, scripts/f6_penalty.js 9.12.2026, site/data/sim_tuned.json: snitt −1,5 for de 4 beholdte dagavgangene, −6,1 til 0,0 min]
-    simExpAdj: 3.15,     // min: ekspressens planlagte kjøretid i den simulerte ruteplanen (326,6) minus modellens rutetid [M, scripts/f6_penalty.js 9.12.2026]
+    meetAllow: 0,         // min til møter med andre tog lagt inn i ruteplanen. [M, scripts/sensitivity.js]
+    ordPenalty: 0.1,     // min endring i ruteplanen for ordinære F6 med planen, negativ = raskere [M, scripts/f6_penalty.js 12.12.2026, site/data/sim_tuned.json: snitt 0,1 for de 4 beholdte dagavgangene, 0,0 til 0,4 min]
+    simExpAdj: 0.77,     // min: ekspressens planlagte kjøretid i den simulerte ruteplanen (327,3) minus modellens rutetid [M, scripts/f6_penalty.js 12.12.2026]
     refTime: 394,         // min: F6 i referansen, Jernbanedirektoratets referanse for fjerntogstrategien (6 t 34 min) [K]; erstatter simRefAdj når satt
-    simRefAdj: 11.83,    // min: snittet av planlagt kjøretid for de 10 F6-dagavgangene i den simulerte referansen (404,7) minus modellens referansetid [M, scripts/f6_penalty.js 9.12.2026]
+    simRefAdj: 12.38,    // min: snittet av planlagt kjøretid for de 10 F6-dagavgangene i den simulerte referansen (405,3) minus modellens referansetid [M, scripts/f6_penalty.js 12.12.2026]
     horizon: 20,          // analyseperiode i år fra oppstart: så lenge de oppgraderte krengetogene varer. Lenger fram er dobbeltspor, nye tog og elfly for usikre til å si noe fornuftig om [A]; 75 år er følsomhet
     invLead: 2,           // år fra investeringen i snitt betales til oppstart (ombygging 2029–2031, oppstart desember 2033) [A]
     realization: 70,      // % av anslått kurvegevinst som realiseres
