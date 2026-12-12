@@ -1,0 +1,233 @@
+[
+ {
+  "round": 0,
+  "v": "w_ref",
+  "sc": "ref",
+  "cost": 6592,
+  "best": 6592
+ },
+ {
+  "round": 0,
+  "v": "w_m0_ingen",
+  "sc": "plan",
+  "cost": 7219,
+  "best": 7219
+ },
+ {
+  "round": 0,
+  "v": "w_m3_2_ingen",
+  "sc": "plan",
+  "cost": 7438,
+  "best": 7438
+ },
+ {
+  "round": 0,
+  "v": "w_m6_4_ingen",
+  "sc": "plan",
+  "cost": 7087,
+  "best": 7087
+ },
+ {
+  "round": 0,
+  "v": "w_m9_6_ingen",
+  "sc": "plan",
+  "cost": 7420,
+  "best": 7420
+ },
+ {
+  "round": 0,
+  "v": "w_m0_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7139,
+  "best": 7139
+ },
+ {
+  "round": 0,
+  "v": "w_m0_Dovre-Dombås_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7795,
+  "best": 7795
+ },
+ {
+  "round": 0,
+  "v": "w_m6_4_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7675,
+  "best": 7675
+ },
+ {
+  "round": 0,
+  "v": "w_m6_4_Dovre-Dombås_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7436,
+  "best": 7436
+ },
+ {
+  "round": 1,
+  "v": "w_ref",
+  "sc": "ref",
+  "cost": 6669,
+  "best": 6592
+ },
+ {
+  "round": 1,
+  "v": "w_m0_ingen",
+  "sc": "plan",
+  "cost": 7153,
+  "best": 7153
+ },
+ {
+  "round": 1,
+  "v": "w_m3_2_ingen",
+  "sc": "plan",
+  "cost": 7540,
+  "best": 7438
+ },
+ {
+  "round": 1,
+  "v": "w_m6_4_ingen",
+  "sc": "plan",
+  "cost": 7351,
+  "best": 7087
+ },
+ {
+  "round": 1,
+  "v": "w_m9_6_ingen",
+  "sc": "plan",
+  "cost": 7514,
+  "best": 7420
+ },
+ {
+  "round": 1,
+  "v": "w_m0_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7320,
+  "best": 7139
+ },
+ {
+  "round": 1,
+  "v": "w_m0_Dovre-Dombås_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7755,
+  "best": 7755
+ },
+ {
+  "round": 1,
+  "v": "w_m6_4_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7437,
+  "best": 7437
+ },
+ {
+  "round": 1,
+  "v": "w_m6_4_Dovre-Dombås_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7342,
+  "best": 7342
+ },
+ {
+  "round": 2,
+  "v": "w_ref",
+  "sc": "ref",
+  "cost": 6525,
+  "best": 6525
+ },
+ {
+  "round": 2,
+  "v": "w_m0_ingen",
+  "sc": "plan",
+  "cost": 7848,
+  "best": 7153
+ },
+ {
+  "round": 2,
+  "v": "w_m3_2_ingen",
+  "sc": "plan",
+  "cost": 7249,
+  "best": 7249
+ },
+ {
+  "round": 2,
+  "v": "w_m6_4_ingen",
+  "sc": "plan",
+  "cost": 7417,
+  "best": 7087
+ },
+ {
+  "round": 2,
+  "v": "w_m9_6_ingen",
+  "sc": "plan",
+  "cost": 7625,
+  "best": 7420
+ },
+ {
+  "round": 2,
+  "v": "w_m0_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7215,
+  "best": 7139
+ },
+ {
+  "round": 2,
+  "v": "w_m0_Dovre-Dombås_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7465,
+  "best": 7465
+ },
+ {
+  "round": 2,
+  "v": "w_m6_4_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7803,
+  "best": 7437
+ },
+ {
+  "round": 2,
+  "v": "w_m6_4_Dovre-Dombås_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7465,
+  "best": 7342
+ },
+ {
+  "round": 3,
+  "v": "w_ref",
+  "sc": "ref",
+  "cost": 6583,
+  "best": 6525
+ },
+ {
+  "round": 3,
+  "v": "w_m0_ingen",
+  "sc": "plan",
+  "cost": 7420,
+  "best": 7153
+ },
+ {
+  "round": 3,
+  "v": "w_m3_2_ingen",
+  "sc": "plan",
+  "cost": 7325,
+  "best": 7249
+ },
+ {
+  "round": 3,
+  "v": "w_m0_Dovre-Dombås_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7553,
+  "best": 7465
+ },
+ {
+  "round": 3,
+  "v": "w_m6_4_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7686,
+  "best": 7437
+ },
+ {
+  "round": 3,
+  "v": "w_m6_4_Dovre-Dombås_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 7337,
+  "best": 7337
+ }
+]

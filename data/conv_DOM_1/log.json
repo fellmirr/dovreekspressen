@@ -1,0 +1,51 @@
+[
+ {
+  "round": 0,
+  "v": "dom",
+  "sc": "plan",
+  "cost": 3876,
+  "best": 3876
+ },
+ {
+  "round": 0,
+  "v": "noDom",
+  "sc": "plan",
+  "cost": 4054,
+  "best": 4054
+ },
+ {
+  "round": 1,
+  "v": "dom",
+  "sc": "plan",
+  "cost": 3895,
+  "best": 3876
+ },
+ {
+  "round": 1,
+  "v": "noDom",
+  "sc": "plan",
+  "cost": 3988,
+  "best": 3988
+ },
+ {
+  "round": 2,
+  "v": "dom",
+  "sc": "plan",
+  "cost": 4001,
+  "best": 3876
+ },
+ {
+  "round": 2,
+  "v": "noDom",
+  "sc": "plan",
+  "cost": 3884,
+  "best": 3884
+ },
+ {
+  "round": 3,
+  "v": "noDom",
+  "sc": "plan",
+  "cost": 3942,
+  "best": 3884
+ }
+]

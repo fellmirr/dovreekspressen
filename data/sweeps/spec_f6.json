@@ -1,0 +1,35 @@
+[
+ {
+  "name": "F6 som i dag (6 t 44 min)",
+  "infra": {},
+  "plan": {}
+ },
+ {
+  "name": "F6 6 t 50 min",
+  "infra": {},
+  "plan": {
+   "f6Time": 410
+  }
+ },
+ {
+  "name": "F6 6 t 55 min",
+  "infra": {},
+  "plan": {
+   "f6Time": 415
+  }
+ },
+ {
+  "name": "F6 7 t 00 min",
+  "infra": {},
+  "plan": {
+   "f6Time": 420
+  }
+ },
+ {
+  "name": "F6 7 t 10 min",
+  "infra": {},
+  "plan": {
+   "f6Time": 430
+  }
+ }
+]

@@ -1,0 +1,77 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "plan": {
+    "opts": {
+      "dbl": [
+        [
+          "Hamar",
+          "Lillehammer"
+        ]
+      ],
+      "expTime": 323.4,
+      "extend": [
+        "Øyer",
+        "Vinstra",
+        "Fokstua",
+        "Kongsvoll",
+        "Ulsberg",
+        "Berkåk",
+        "Soknedal",
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "newLoops": [
+        "Drivstua–Oppdal"
+      ],
+      "planLoops": false,
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "reg": {
+      "reN": 58.0,
+      "reS": 37.0,
+      "regN": 10.0,
+      "regS": 12.0
+    },
+    "shift": {
+      "Ekspress Oslo S 06:08": 15.0,
+      "Ekspress Oslo S 11:31": 9.0,
+      "Ekspress Oslo S 16:59": -4.0,
+      "Ekspress Trondheim S 06:59": 17.0,
+      "Ekspress Trondheim S 12:21": 5.0,
+      "Ekspress Trondheim S 17:51": 24.0,
+      "F6 Oslo S 08:02": -25.0,
+      "F6 Oslo S 14:02": 15.0,
+      "F6 Oslo S 18:02": 14.0,
+      "F6 Oslo S 22:50": 31.0,
+      "F6 Trondheim S 09:52": 12.0,
+      "F6 Trondheim S 13:06": 2.0,
+      "F6 Trondheim S 15:27": -3.0,
+      "F6 Trondheim S 23:17": 22.0,
+      "Godstog Alnabru 04:40": -80.0,
+      "Godstog Alnabru 11:10": 50.0,
+      "Godstog Alnabru 17:15": 70.0,
+      "Godstog Alnabru 18:25": 85.0,
+      "Godstog Alnabru 19:35": 30.0,
+      "Godstog Alnabru 20:45": -5.0,
+      "Godstog Alnabru 21:55": 60.0,
+      "Godstog Heggstadmoen 06:20": -67.0,
+      "Godstog Heggstadmoen 12:40": 51.0,
+      "Godstog Heggstadmoen 16:35": 18.0,
+      "Godstog Heggstadmoen 17:45": 60.0,
+      "Godstog Heggstadmoen 18:55": 20.0,
+      "Godstog Heggstadmoen 20:05": -30.0,
+      "Godstog Heggstadmoen 21:15": 80.0
+    }
+  }
+}

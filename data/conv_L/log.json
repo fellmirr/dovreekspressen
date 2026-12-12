@@ -1,0 +1,30 @@
+[
+ {
+  "round": 0,
+  "v": "sup45",
+  "sc": "plan",
+  "cost": 6290,
+  "best": 6290
+ },
+ {
+  "round": 0,
+  "v": "bufH5",
+  "sc": "plan",
+  "cost": 6288,
+  "best": 6288
+ },
+ {
+  "round": 1,
+  "v": "sup45",
+  "sc": "plan",
+  "cost": 6436,
+  "best": 6290
+ },
+ {
+  "round": 1,
+  "v": "bufH5",
+  "sc": "plan",
+  "cost": 6316,
+  "best": 6288
+ }
+]

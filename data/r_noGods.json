@@ -1,0 +1,107 @@
+{
+ "note": "Godsstrategiens grunnalternativ i referansen og planen, møtetid 0, ingen ekstra kryssingsspor, forkjørsrett (ekspressen slipper RE10 når den er forsinket), to ordinære F6-dagavganger per retning. data/conv_R10 (mål vektet etter reisende); hovedplanen valgt med scripts/select_main.js.",
+ "ref": {
+  "opts": {
+   "planLoops": false,
+   "wCat": {
+    "R60": 0.6,
+    "R70": 0.25,
+    "exp": 2.04,
+    "f6": 1.735,
+    "night": 1.2,
+    "re": 3
+   }
+  },
+  "reg": {
+   "reN": 15,
+   "reS": 31,
+   "regN": 52,
+   "regS": 56
+  },
+  "shift": {
+   "F6 Oslo S 08:02": 12,
+   "F6 Oslo S 10:02": 7,
+   "F6 Oslo S 14:02": 4,
+   "F6 Oslo S 16:02": -14,
+   "F6 Oslo S 18:02": 3,
+   "F6 Oslo S 22:50": 21,
+   "F6 Trondheim S 05:55": 17,
+   "F6 Trondheim S 08:17": 4,
+   "F6 Trondheim S 09:52": 24,
+   "F6 Trondheim S 13:06": 16,
+   "F6 Trondheim S 15:27": -4,
+   "F6 Trondheim S 23:17": 2,
+   "Godstog Alnabru 04:40": -62,
+   "Godstog Alnabru 11:10": 9,
+   "Godstog Alnabru 17:15": 75,
+   "Godstog Alnabru 18:25": 60,
+   "Godstog Alnabru 19:35": -20,
+   "Godstog Alnabru 20:45": -20,
+   "Godstog Alnabru 21:55": -30,
+   "Godstog Heggstadmoen 06:20": -85,
+   "Godstog Heggstadmoen 12:40": -40,
+   "Godstog Heggstadmoen 16:35": 20,
+   "Godstog Heggstadmoen 17:45": 41,
+   "Godstog Heggstadmoen 20:05": -19,
+   "Godstog Heggstadmoen 21:15": -50
+  }
+ },
+ "plan": {
+  "opts": {
+   "expTime": 323.4,
+   "expYield": {
+    "re": 0
+   },
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "planLoops": false,
+   "wCat": {
+    "R60": 0.6,
+    "R70": 0.25,
+    "exp": 2.04,
+    "f6": 2.384877005834476,
+    "night": 1.2,
+    "re": 3
+   }
+  },
+  "reg": {
+   "reN": 6,
+   "reS": 24,
+   "regN": 8,
+   "regS": 16
+  },
+  "shift": {
+   "Ekspress Oslo S 06:08": 19,
+   "Ekspress Oslo S 16:59": 6,
+   "Ekspress Trondheim S 06:59": 13,
+   "Ekspress Trondheim S 12:21": 9,
+   "Ekspress Trondheim S 17:51": 19,
+   "F6 Oslo S 08:02": -18,
+   "F6 Oslo S 14:02": 15,
+   "F6 Oslo S 18:02": 28,
+   "F6 Oslo S 22:50": 40,
+   "F6 Trondheim S 09:52": 21,
+   "F6 Trondheim S 13:06": 4,
+   "F6 Trondheim S 15:27": -5,
+   "F6 Trondheim S 23:17": 29,
+   "Godstog Alnabru 04:40": -60,
+   "Godstog Alnabru 11:10": 50,
+   "Godstog Alnabru 17:15": 82,
+   "Godstog Alnabru 18:25": 51,
+   "Godstog Alnabru 19:35": 40,
+   "Godstog Alnabru 20:45": 23,
+   "Godstog Alnabru 21:55": 20,
+   "Godstog Heggstadmoen 06:20": -81,
+   "Godstog Heggstadmoen 12:40": 56,
+   "Godstog Heggstadmoen 16:35": 73,
+   "Godstog Heggstadmoen 17:45": 15,
+   "Godstog Heggstadmoen 18:55": -30,
+   "Godstog Heggstadmoen 20:05": -30,
+   "Godstog Heggstadmoen 21:15": 75
+  }
+ }
+}

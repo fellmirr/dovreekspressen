@@ -1,0 +1,21 @@
+[package]
+name = "railsim-wasm"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Rust-motoren (railsim-rs) kompilert til WebAssembly for trafikksimulatoren i nettleseren"
+
+[lib]
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+railsim = { path = "../railsim-rs" }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

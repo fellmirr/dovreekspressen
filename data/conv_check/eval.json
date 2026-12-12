@@ -1,0 +1,84 @@
+{
+ "N": 500,
+ "ref": {
+  "wpax": 0.852212626419523,
+  "key": "base|ref",
+  "pax": 0.844358024691358,
+  "cats": {
+   "night": 94,
+   "f6": 77.1,
+   "reg": 83.6,
+   "freight": 61.6,
+   "re": 86.1
+  },
+  "gap": 1.4772699315826685
+ },
+ "plans": {
+  "base|plan": {
+   "wpax": 0.8297705570746197,
+   "wdiff": -0.022442069344909957,
+   "r60south": {
+    "delay": 4.094926341137451,
+    "punct": 0.7393333333333333
+   },
+   "pax": 0.8210487804878048,
+   "diff": -0.02330924420355315,
+   "ci95": 0.002773330277143392,
+   "cats": {
+    "night": 94.4,
+    "f6": 70.1,
+    "reg": 80.9,
+    "exp": 81,
+    "freight": 50.8,
+    "re": 84.1
+   },
+   "gap": 2.640658043498547,
+   "expShift": {
+    "Ekspress Oslo S 06:08": 12,
+    "Ekspress Oslo S 11:31": 1,
+    "Ekspress Oslo S 16:59": 14,
+    "Ekspress Trondheim S 06:59": 8,
+    "Ekspress Trondheim S 12:21": 2
+   },
+   "reg": {
+    "reN": 4,
+    "reS": 21,
+    "regN": 8,
+    "regS": 44
+   }
+  },
+  "d20long|plan": {
+   "wpax": 0.8367846628580602,
+   "wdiff": -0.015427963561469034,
+   "r60south": {
+    "delay": 3.891488411584093,
+    "punct": 0.7486666666666667
+   },
+   "pax": 0.8284390243902439,
+   "diff": -0.01591900030111412,
+   "ci95": 0.002603321424270913,
+   "cats": {
+    "night": 94.2,
+    "f6": 70.8,
+    "reg": 81.9,
+    "exp": 79,
+    "freight": 55.8,
+    "re": 84.9
+   },
+   "gap": 2.640658043498547,
+   "expShift": {
+    "Ekspress Oslo S 06:08": 12,
+    "Ekspress Oslo S 11:31": 1,
+    "Ekspress Oslo S 16:59": 14,
+    "Ekspress Trondheim S 06:59": 8,
+    "Ekspress Trondheim S 12:21": 2
+   },
+   "reg": {
+    "reN": 4,
+    "reS": 21,
+    "regN": 8,
+    "regS": 44
+   }
+  }
+ }
+}

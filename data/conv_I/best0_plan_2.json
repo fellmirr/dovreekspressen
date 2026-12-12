@@ -1,0 +1,61 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "plan": {
+    "opts": {
+      "moveRE": true,
+      "prioDrop": 20
+    },
+    "reg": {
+      "reN": 48.0,
+      "reS": 5.0,
+      "regN": 25.0,
+      "regS": 25.0
+    },
+    "shift": {
+      "Ekspress Trondheim S 06:59": 1.0,
+      "Ekspress Trondheim S 17:51": 1.0,
+      "F6 Oslo S 08:02": 10.0,
+      "F6 Oslo S 14:02": 10.0,
+      "F6 Oslo S 18:02": 15.0,
+      "F6 Oslo S 22:50": -2.0,
+      "F6 Trondheim S 09:52": 2.0,
+      "F6 Trondheim S 13:06": -2.0,
+      "F6 Trondheim S 15:27": 7.0,
+      "F6 Trondheim S 23:17": 8.0,
+      "Godstog Alnabru 11:10": -5.0,
+      "Godstog Alnabru 17:15": 40.0,
+      "Godstog Alnabru 18:25": 25.0,
+      "Godstog Alnabru 20:45": 10.0,
+      "Godstog Heggstadmoen 06:20": 20.0,
+      "Godstog Heggstadmoen 20:05": 25.0,
+      "Godstog Heggstadmoen 21:15": 80.0,
+      "RE10 Lillehammer 05:05": 4.0,
+      "RE10 Lillehammer 06:05": -4.0,
+      "RE10 Lillehammer 07:05": -1.0,
+      "RE10 Lillehammer 09:05": -1.0,
+      "RE10 Lillehammer 10:05": 2.0,
+      "RE10 Lillehammer 11:05": 9.0,
+      "RE10 Lillehammer 13:05": 9.0,
+      "RE10 Lillehammer 14:05": 1.0,
+      "RE10 Lillehammer 15:05": 2.0,
+      "RE10 Lillehammer 16:05": 10.0,
+      "RE10 Lillehammer 18:05": 5.0,
+      "RE10 Lillehammer 19:05": -1.0,
+      "RE10 Lillehammer 20:05": -3.0,
+      "RE10 Lillehammer 21:05": -2.0,
+      "RE10 Oslo S 05:48": 7.0,
+      "RE10 Oslo S 07:48": 1.0,
+      "RE10 Oslo S 08:48": 1.0,
+      "RE10 Oslo S 09:48": 2.0,
+      "RE10 Oslo S 11:48": 8.0,
+      "RE10 Oslo S 12:48": 2.0,
+      "RE10 Oslo S 13:48": -6.0,
+      "RE10 Oslo S 14:48": -1.0,
+      "RE10 Oslo S 15:48": 2.0,
+      "RE10 Oslo S 19:48": 6.0,
+      "RE10 Oslo S 20:48": 2.0,
+      "RE10 Oslo S 21:48": -2.0,
+      "RE10 Oslo S 22:48": -1.0
+    }
+  }
+}

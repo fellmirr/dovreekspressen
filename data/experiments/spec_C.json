@@ -1,0 +1,5 @@
+{
+ "loopsOHO": { "opts": { "planLoopsAt": ["Otta", "Hjerkinn", "Oppdal"] }, "max": 2, "sc": ["plan"] },
+ "loopsDKB": { "opts": { "planLoopsAt": ["Dombås", "Kongsvoll", "Berkåk"] }, "max": 2, "sc": ["plan"] },
+ "loopsDUH": { "opts": { "planLoopsAt": ["Dombås", "Ulsberg", "Hovin"] }, "max": 2, "sc": ["plan"] }
+}

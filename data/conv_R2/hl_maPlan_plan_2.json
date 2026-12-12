@@ -1,0 +1,55 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "plan": {
+    "opts": {
+      "dbl": [
+        [
+          "Heimdal",
+          "Marienborg"
+        ],
+        [
+          "Hamar",
+          "Lillehammer"
+        ]
+      ],
+      "perturb": 7002,
+      "perturbSmall": true
+    },
+    "reg": {
+      "reN": 35.0,
+      "reS": 44.0,
+      "regN": 5.0,
+      "regS": 47.0
+    },
+    "shift": {
+      "Ekspress Oslo S 06:08": 4.0,
+      "Ekspress Oslo S 11:31": 3.0,
+      "Ekspress Oslo S 16:59": 13.0,
+      "Ekspress Trondheim S 06:59": 4.0,
+      "Ekspress Trondheim S 12:21": 4.0,
+      "Ekspress Trondheim S 17:51": 10.0,
+      "F6 Oslo S 08:02": -7.0,
+      "F6 Oslo S 14:02": -10.0,
+      "F6 Oslo S 18:02": -30.0,
+      "F6 Oslo S 22:50": 40.0,
+      "F6 Trondheim S 09:52": 5.0,
+      "F6 Trondheim S 13:06": -15.0,
+      "F6 Trondheim S 15:27": -4.0,
+      "F6 Trondheim S 23:17": 39.0,
+      "Godstog Alnabru 04:40": -90.0,
+      "Godstog Alnabru 11:10": 25.0,
+      "Godstog Alnabru 17:15": 70.0,
+      "Godstog Alnabru 18:25": 60.0,
+      "Godstog Alnabru 19:35": 65.0,
+      "Godstog Alnabru 20:45": 30.0,
+      "Godstog Alnabru 21:55": 60.0,
+      "Godstog Heggstadmoen 06:20": -74.0,
+      "Godstog Heggstadmoen 12:40": 60.0,
+      "Godstog Heggstadmoen 16:35": -60.0,
+      "Godstog Heggstadmoen 17:45": -10.0,
+      "Godstog Heggstadmoen 18:55": -30.0,
+      "Godstog Heggstadmoen 20:05": -50.0,
+      "Godstog Heggstadmoen 21:15": 80.0
+    }
+  }
+}

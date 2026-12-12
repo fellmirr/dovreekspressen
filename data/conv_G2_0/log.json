@@ -1,0 +1,261 @@
+[
+ {
+  "round": 0,
+  "v": "g_ref",
+  "sc": "ref",
+  "cost": 3380,
+  "best": 3380
+ },
+ {
+  "round": 0,
+  "v": "g_ingen",
+  "sc": "plan",
+  "cost": 3876,
+  "best": 3876
+ },
+ {
+  "round": 0,
+  "v": "g_Dombås",
+  "sc": "plan",
+  "cost": 3797,
+  "best": 3797
+ },
+ {
+  "round": 0,
+  "v": "g_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 3825,
+  "best": 3825
+ },
+ {
+  "round": 0,
+  "v": "g_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3813,
+  "best": 3813
+ },
+ {
+  "round": 0,
+  "v": "g_Lundamo",
+  "sc": "plan",
+  "cost": 3856,
+  "best": 3856
+ },
+ {
+  "round": 0,
+  "v": "g_Dombås_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 3777,
+  "best": 3777
+ },
+ {
+  "round": 0,
+  "v": "g_Dombås_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3612,
+  "best": 3612
+ },
+ {
+  "round": 0,
+  "v": "g_Dombås_Lundamo",
+  "sc": "plan",
+  "cost": 3810,
+  "best": 3810
+ },
+ {
+  "round": 0,
+  "v": "g_Dovre-Dombås_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3889,
+  "best": 3889
+ },
+ {
+  "round": 0,
+  "v": "g_Dovre-Dombås_Lundamo",
+  "sc": "plan",
+  "cost": 3670,
+  "best": 3670
+ },
+ {
+  "round": 0,
+  "v": "g_Tretten-Losna_Lundamo",
+  "sc": "plan",
+  "cost": 3719,
+  "best": 3719
+ },
+ {
+  "round": 1,
+  "v": "g_ref",
+  "sc": "ref",
+  "cost": 3421,
+  "best": 3380
+ },
+ {
+  "round": 1,
+  "v": "g_ingen",
+  "sc": "plan",
+  "cost": 3961,
+  "best": 3876
+ },
+ {
+  "round": 1,
+  "v": "g_Dombås",
+  "sc": "plan",
+  "cost": 3962,
+  "best": 3797
+ },
+ {
+  "round": 1,
+  "v": "g_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 4151,
+  "best": 3825
+ },
+ {
+  "round": 1,
+  "v": "g_Tretten-Losna",
+  "sc": "plan",
+  "cost": 4102,
+  "best": 3813
+ },
+ {
+  "round": 1,
+  "v": "g_Lundamo",
+  "sc": "plan",
+  "cost": 3807,
+  "best": 3807
+ },
+ {
+  "round": 1,
+  "v": "g_Dombås_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 3857,
+  "best": 3777
+ },
+ {
+  "round": 1,
+  "v": "g_Dombås_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3705,
+  "best": 3612
+ },
+ {
+  "round": 1,
+  "v": "g_Dombås_Lundamo",
+  "sc": "plan",
+  "cost": 3831,
+  "best": 3810
+ },
+ {
+  "round": 1,
+  "v": "g_Dovre-Dombås_Tretten-Losna",
+  "sc": "plan",
+  "cost": 4120,
+  "best": 3889
+ },
+ {
+  "round": 1,
+  "v": "g_Dovre-Dombås_Lundamo",
+  "sc": "plan",
+  "cost": 3735,
+  "best": 3670
+ },
+ {
+  "round": 1,
+  "v": "g_Tretten-Losna_Lundamo",
+  "sc": "plan",
+  "cost": 3709,
+  "best": 3709
+ },
+ {
+  "round": 2,
+  "v": "g_ref",
+  "sc": "ref",
+  "cost": 3380,
+  "best": 3380
+ },
+ {
+  "round": 2,
+  "v": "g_ingen",
+  "sc": "plan",
+  "cost": 3876,
+  "best": 3876
+ },
+ {
+  "round": 2,
+  "v": "g_Dombås",
+  "sc": "plan",
+  "cost": 3787,
+  "best": 3787
+ },
+ {
+  "round": 2,
+  "v": "g_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 3825,
+  "best": 3825
+ },
+ {
+  "round": 2,
+  "v": "g_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3812,
+  "best": 3812
+ },
+ {
+  "round": 2,
+  "v": "g_Lundamo",
+  "sc": "plan",
+  "cost": 3807,
+  "best": 3807
+ },
+ {
+  "round": 2,
+  "v": "g_Dombås_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 3776,
+  "best": 3776
+ },
+ {
+  "round": 2,
+  "v": "g_Dombås_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3612,
+  "best": 3612
+ },
+ {
+  "round": 2,
+  "v": "g_Dombås_Lundamo",
+  "sc": "plan",
+  "cost": 3810,
+  "best": 3810
+ },
+ {
+  "round": 2,
+  "v": "g_Dovre-Dombås_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3964,
+  "best": 3889
+ },
+ {
+  "round": 2,
+  "v": "g_Dovre-Dombås_Lundamo",
+  "sc": "plan",
+  "cost": 3657,
+  "best": 3657
+ },
+ {
+  "round": 2,
+  "v": "g_Tretten-Losna_Lundamo",
+  "sc": "plan",
+  "cost": 3713,
+  "best": 3709
+ },
+ {
+  "round": 3,
+  "v": "g_Lundamo",
+  "sc": "plan",
+  "cost": 3803,
+  "best": 3803
+ }
+]

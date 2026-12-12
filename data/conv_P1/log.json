@@ -1,0 +1,44 @@
+[
+ {
+  "round": 0,
+  "v": "d20",
+  "sc": "plan",
+  "cost": 6279,
+  "best": 6279
+ },
+ {
+  "round": 0,
+  "v": "reH2",
+  "sc": "plan",
+  "cost": 6047,
+  "best": 6047
+ },
+ {
+  "round": 1,
+  "v": "d20",
+  "sc": "plan",
+  "cost": 6607,
+  "best": 6279
+ },
+ {
+  "round": 1,
+  "v": "reH2",
+  "sc": "plan",
+  "cost": 6321,
+  "best": 6047
+ },
+ {
+  "round": 2,
+  "v": "d20",
+  "sc": "plan",
+  "cost": 6552,
+  "best": 6279
+ },
+ {
+  "round": 2,
+  "v": "reH2",
+  "sc": "plan",
+  "cost": 6674,
+  "best": 6047
+ }
+]

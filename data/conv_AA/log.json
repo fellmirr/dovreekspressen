@@ -1,0 +1,58 @@
+[
+ {
+  "round": 0,
+  "v": "uten",
+  "sc": "plan",
+  "cost": 6081,
+  "best": 6081
+ },
+ {
+  "round": 0,
+  "v": "d20",
+  "sc": "plan",
+  "cost": 6235,
+  "best": 6235
+ },
+ {
+  "round": 0,
+  "v": "dHMo",
+  "sc": "plan",
+  "cost": 5402,
+  "best": 5402
+ },
+ {
+  "round": 0,
+  "v": "dHL",
+  "sc": "plan",
+  "cost": 4813,
+  "best": 4813
+ },
+ {
+  "round": 1,
+  "v": "uten",
+  "sc": "plan",
+  "cost": 6390,
+  "best": 6081
+ },
+ {
+  "round": 1,
+  "v": "d20",
+  "sc": "plan",
+  "cost": 6422,
+  "best": 6235
+ },
+ {
+  "round": 1,
+  "v": "dHMo",
+  "sc": "plan",
+  "cost": 5677,
+  "best": 5402
+ },
+ {
+  "round": 1,
+  "v": "dHL",
+  "sc": "plan",
+  "cost": 4969,
+  "best": 4813
+ }
+]

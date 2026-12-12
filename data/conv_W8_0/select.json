@@ -1,0 +1,250 @@
+[
+ {
+  "key": "w_ref|ref",
+  "file": "w_ref_ref_0.json",
+  "J": 3.427828126142974,
+  "mean": 2.372348667981856,
+  "w": 0.8798747295739251,
+  "gap": 1.715301700430473
+ },
+ {
+  "key": "w_ref|ref",
+  "file": "w_ref_ref_1.json",
+  "J": 3.1759138596121805,
+  "mean": 2.187547360872572,
+  "w": 0.8847148057466351,
+  "gap": 1.682236271230181
+ },
+ {
+  "key": "w_ref|ref",
+  "file": "w_ref_ref_2.json",
+  "J": 3.210775088394104,
+  "mean": 2.2073370639350873,
+  "w": 0.8866183462231031,
+  "gap": 1.4037097696049727
+ },
+ {
+  "key": "w_m0_ingen|plan",
+  "file": "w_m0_ingen_plan_0.json",
+  "J": 3.498122753034522,
+  "mean": 2.366039184141443,
+  "w": 0.8803284887862403,
+  "gap": 1.6511281400914868
+ },
+ {
+  "key": "w_m0_ingen|plan",
+  "file": "w_m0_ingen_plan_1.json",
+  "J": 3.498122753034522,
+  "mean": 2.366039184141443,
+  "w": 0.8803284887862403,
+  "gap": 1.6511281400914868
+ },
+ {
+  "key": "w_m0_ingen|plan",
+  "file": "w_m0_ingen_plan_2.json",
+  "J": 3.7473702524643526,
+  "mean": 2.5593944264593453,
+  "w": 0.8581116208773594,
+  "gap": 1.715841291584411
+ },
+ {
+  "key": "w_m3_2_ingen|plan",
+  "file": "w_m3_2_ingen_plan_0.json",
+  "J": 3.42782737046003,
+  "mean": 2.3340199133157387,
+  "w": 0.8836591937470349,
+  "gap": 2.5794549537913554
+ },
+ {
+  "key": "w_m3_2_ingen|plan",
+  "file": "w_m3_2_ingen_plan_1.json",
+  "J": 3.42782737046003,
+  "mean": 2.3340199133157387,
+  "w": 0.8836591937470349,
+  "gap": 2.5794549537913554
+ },
+ {
+  "key": "w_m3_2_ingen|plan",
+  "file": "w_m3_2_ingen_plan_2.json",
+  "J": 3.397875478885224,
+  "mean": 2.3098123152303818,
+  "w": 0.884037373206516,
+  "gap": 4.137409326168836
+ },
+ {
+  "key": "w_m6_4_ingen|plan",
+  "file": "w_m6_4_ingen_plan_0.json",
+  "J": 3.261744583413643,
+  "mean": 2.230704030361216,
+  "w": 0.8878940596924986,
+  "gap": 1.4602087341139622
+ },
+ {
+  "key": "w_m6_4_ingen|plan",
+  "file": "w_m6_4_ingen_plan_1.json",
+  "J": 3.261744583413643,
+  "mean": 2.230704030361216,
+  "w": 0.8878940596924986,
+  "gap": 1.4602087341139622
+ },
+ {
+  "key": "w_m6_4_ingen|plan",
+  "file": "w_m6_4_ingen_plan_2.json",
+  "J": 3.3144159191413416,
+  "mean": 2.271876525893811,
+  "w": 0.8795377639053166,
+  "gap": 1.460208734114076
+ },
+ {
+  "key": "w_m9_6_ingen|plan",
+  "file": "w_m9_6_ingen_plan_0.json",
+  "J": 3.4059273910860273,
+  "mean": 2.338190160127443,
+  "w": 0.8816272292846996,
+  "gap": 2.518043846755859
+ },
+ {
+  "key": "w_m9_6_ingen|plan",
+  "file": "w_m9_6_ingen_plan_1.json",
+  "J": 3.448556442338164,
+  "mean": 2.3594761134653166,
+  "w": 0.8827840425472159,
+  "gap": 1.530639608049455
+ },
+ {
+  "key": "w_m9_6_ingen|plan",
+  "file": "w_m9_6_ingen_plan_2.json",
+  "J": 3.204500935333683,
+  "mean": 2.185352983737414,
+  "w": 0.8861811706673892,
+  "gap": 2.5640260663340086
+ },
+ {
+  "key": "w_m9_6_ingen|plan",
+  "file": "w_m9_6_ingen_plan_3.json",
+  "J": 3.584741636396705,
+  "mean": 2.484370123428584,
+  "w": 0.8664279365716712,
+  "gap": 2.727870783595108
+ },
+ {
+  "key": "w_m0_Soknedal-Støren|plan",
+  "file": "w_m0_Soknedal-Støren_plan_0.json",
+  "J": 3.534095763648916,
+  "mean": 2.41041593720101,
+  "w": 0.8766535996995822,
+  "gap": 1.2763594124512565
+ },
+ {
+  "key": "w_m0_Soknedal-Støren|plan",
+  "file": "w_m0_Soknedal-Støren_plan_1.json",
+  "J": 3.5423303792807364,
+  "mean": 2.4127988680829078,
+  "w": 0.8770059483986423,
+  "gap": 1.2606423192597163
+ },
+ {
+  "key": "w_m0_Soknedal-Støren|plan",
+  "file": "w_m0_Soknedal-Støren_plan_2.json",
+  "J": 3.4523709939222478,
+  "mean": 2.345286719022028,
+  "w": 0.881608977057323,
+  "gap": 1.5936764108857915
+ },
+ {
+  "key": "w_m0_Dovre-Dombås_Soknedal-Støren|plan",
+  "file": "w_m0_Dovre-Dombås_Soknedal-Støren_plan_0.json",
+  "J": 3.5289072930523404,
+  "mean": 2.4018567519176437,
+  "w": 0.8804975784299167,
+  "gap": 1.489907413907531
+ },
+ {
+  "key": "w_m0_Dovre-Dombås_Soknedal-Støren|plan",
+  "file": "w_m0_Dovre-Dombås_Soknedal-Støren_plan_1.json",
+  "J": 3.5392235939156698,
+  "mean": 2.4096218604913644,
+  "w": 0.8784359525252894,
+  "gap": 1.9547825447593823
+ },
+ {
+  "key": "w_m0_Dovre-Dombås_Soknedal-Støren|plan",
+  "file": "w_m0_Dovre-Dombås_Soknedal-Støren_plan_2.json",
+  "J": 3.456172438336778,
+  "mean": 2.3484754065596,
+  "w": 0.883090753045681,
+  "gap": 1.586372114902133
+ },
+ {
+  "key": "w_m0_Dovre-Dombås_Soknedal-Støren|plan",
+  "file": "w_m0_Dovre-Dombås_Soknedal-Støren_plan_3.json",
+  "J": 3.3931385147207465,
+  "mean": 2.295469119596838,
+  "w": 0.8854773206494425,
+  "gap": 1.7058656125691414
+ },
+ {
+  "key": "w_m6_4_Soknedal-Støren|plan",
+  "file": "w_m6_4_Soknedal-Støren_plan_0.json",
+  "J": 3.3441446709408553,
+  "mean": 2.295558321714842,
+  "w": 0.8832673648806305,
+  "gap": 1.6550333501044179
+ },
+ {
+  "key": "w_m6_4_Soknedal-Støren|plan",
+  "file": "w_m6_4_Soknedal-Støren_plan_1.json",
+  "J": 3.457110646606351,
+  "mean": 2.3633589505311456,
+  "w": 0.8773786965931135,
+  "gap": 1.6480138188748015
+ },
+ {
+  "key": "w_m6_4_Soknedal-Støren|plan",
+  "file": "w_m6_4_Soknedal-Støren_plan_2.json",
+  "J": 3.3345357874337354,
+  "mean": 2.2707406970011994,
+  "w": 0.8844032983475901,
+  "gap": 1.2760481608386272
+ },
+ {
+  "key": "w_m6_4_Soknedal-Støren|plan",
+  "file": "w_m6_4_Soknedal-Støren_plan_3.json",
+  "J": 3.4773993651826616,
+  "mean": 2.3488143516647315,
+  "w": 0.8825809269608113,
+  "gap": 1.929600082230536
+ },
+ {
+  "key": "w_m6_4_Dovre-Dombås_Soknedal-Støren|plan",
+  "file": "w_m6_4_Dovre-Dombås_Soknedal-Støren_plan_0.json",
+  "J": 3.5216959315866236,
+  "mean": 2.4179384643435524,
+  "w": 0.8789392432029172,
+  "gap": 1.715841291584411
+ },
+ {
+  "key": "w_m6_4_Dovre-Dombås_Soknedal-Støren|plan",
+  "file": "w_m6_4_Dovre-Dombås_Soknedal-Støren_plan_1.json",
+  "J": 3.4504097454547256,
+  "mean": 2.3697197141707664,
+  "w": 0.8820585712886359,
+  "gap": 1.715841291584411
+ },
+ {
+  "key": "w_m6_4_Dovre-Dombås_Soknedal-Støren|plan",
+  "file": "w_m6_4_Dovre-Dombås_Soknedal-Støren_plan_2.json",
+  "J": 3.5582629218017527,
+  "mean": 2.4488914412914924,
+  "w": 0.8769770010874464,
+  "gap": 1.9547825447593823
+ },
+ {
+  "key": "w_m6_4_Dovre-Dombås_Soknedal-Støren|plan",
+  "file": "w_m6_4_Dovre-Dombås_Soknedal-Støren_plan_3.json",
+  "J": 3.3867005679567104,
+  "mean": 2.311974393571611,
+  "w": 0.8797447765035457,
+  "gap": 1.5871903905485851
+ }
+]

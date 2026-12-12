@@ -1,0 +1,35 @@
+{
+ "note": "Generert av scripts/optimize_regional.js. reg: minutt-forskyvning for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet.",
+ "ref": {
+  "reg": {
+   "reN": 8,
+   "reS": 5,
+   "regN": 2,
+   "regS": 44
+  },
+  "shift": {
+   "F6 Oslo S 08:02": -20,
+   "F6 Oslo S 10:02": -10,
+   "F6 Trondheim S 05:55": 5,
+   "F6 Trondheim S 08:17": -5,
+   "F6 Oslo S 14:02": 15,
+   "F6 Oslo S 16:02": 15,
+   "F6 Trondheim S 13:06": -20,
+   "F6 Oslo S 18:02": -5,
+   "F6 Trondheim S 15:27": 10,
+   "Godstog Alnabru 04:40": -40,
+   "Godstog Alnabru 17:15": 20,
+   "Godstog Alnabru 19:35": 40,
+   "Godstog Alnabru 21:55": 60,
+   "Godstog Heggstadmoen 21:15": 60,
+   "F6 Trondheim S 23:17": 20,
+   "Godstog Alnabru 20:45": -20,
+   "Godstog Heggstadmoen 06:20": 40,
+   "Godstog Heggstadmoen 12:40": -40,
+   "Godstog Heggstadmoen 16:35": 20,
+   "Godstog Heggstadmoen 17:45": -10,
+   "F6 Oslo S 22:50": 20,
+   "F6 Trondheim S 09:52": 5
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "plan": {
+    "opts": {
+      "expTime": 330
+    },
+    "reg": {
+      "reN": 34.0,
+      "reS": 54.0,
+      "regN": 13.0,
+      "regS": 0.0
+    },
+    "shift": {
+      "Ekspress Oslo S 16:59": 4.0,
+      "F6 Oslo S 14:02": -15.0,
+      "F6 Oslo S 18:02": 15.0,
+      "F6 Oslo S 22:50": 20.0,
+      "F6 Trondheim S 13:06": 5.0,
+      "F6 Trondheim S 23:17": 20.0,
+      "Godstog Alnabru 19:35": 10.0,
+      "Godstog Alnabru 20:45": -10.0,
+      "Godstog Alnabru 21:55": 20.0,
+      "Godstog Heggstadmoen 20:05": 60.0,
+      "Godstog Heggstadmoen 21:15": -10.0
+    }
+  }
+}

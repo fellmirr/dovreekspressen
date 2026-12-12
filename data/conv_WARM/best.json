@@ -1,0 +1,6 @@
+{
+ "ref|ref": "data/conv_WARM/ref_ref_7.json",
+ "none|plan": "data/conv_WARM/none_plan_0.json",
+ "re3|plan": "data/conv_WARM/re3_plan_1.json",
+ "re6|plan": "data/conv_WARM/re6_plan_1.json"
+}

@@ -1,0 +1,380 @@
+{
+ "g_ref": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "g_ingen": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Dombås": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Dombås"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Dovre-Dombås": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Dovre–Dombås"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Tretten-Losna": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Tretten–Losna"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Lundamo": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Dombås_Dovre-Dombås": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Dombås"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Dovre–Dombås"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Dombås_Tretten-Losna": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Dombås"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Tretten–Losna"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Dombås_Lundamo": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Dombås",
+    "Lundamo"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Dovre-Dombås_Tretten-Losna": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Dovre–Dombås",
+    "Tretten–Losna"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Dovre-Dombås_Lundamo": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Dovre–Dombås"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "g_Tretten-Losna_Lundamo": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Tretten–Losna"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ }
+}

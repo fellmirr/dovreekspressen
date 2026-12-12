@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dovreekspressen – kartsimulering</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.9.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><h1>Dovreekspressen</h1><span>Oslo S – Trondheim S</span></div>
+  <div class="chips" id="chips" role="group" aria-label="Scenario"></div>
+  <div class="kpis" id="kpis"></div>
+  <a class="replink" href="sim.html">Trafikksimulator</a>
+  <a class="replink" href="rapport.html">Rapport</a>
+</header>
+
+<div class="app">
+  <main class="main">
+    <div class="mapwrap">
+      <div id="map" aria-label="Kart over Dovrebanen fra Oslo S til Trondheim S"></div>
+      <div class="overlay views">
+        <div class="seg" id="viewseg" role="group" aria-label="Kartvisning">
+          <button type="button" data-v="route" aria-pressed="true">Reiserute</button>
+          <button type="button" data-v="flow" aria-pressed="false">Reisestrømmer</button>
+          <button type="button" data-v="diff" aria-pressed="false">Endring</button>
+        </div>
+        <div class="modes" id="modechips" hidden></div>
+      </div>
+      <div class="overlay legend" id="legend-route">
+        <h3>Skiltet hastighet</h3>
+        <ul id="legend-speed"></ul>
+        <ul class="mk-list"><li><span class="mk curve"></span>Kurveutretting</li><li><span class="mk loop"></span>Kryssingsspor</li></ul>
+      </div>
+      <div class="overlay legend" id="legend-flow" hidden>
+        <h3 id="flow-title">Reiser per år</h3>
+        <ul id="flow-keys"></ul>
+        <p id="flow-note"></p>
+      </div>
+      <div class="overlay player">
+        <button id="play" type="button" aria-label="Start begge togene 08:02">▶</button>
+        <div class="track">
+          <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Tid etter avgang">
+          <div class="where">
+            <span><i class="dot exp"></i><b id="pos-exp">Oslo S</b> <span id="spd-exp"></span></span>
+            <span><i class="dot old"></i>I dag: <b id="pos-old">Oslo S</b></span>
+          </div>
+        </div>
+        <div class="clock"><div class="t" id="clock">08:02</div><label class="follow"><input type="checkbox" id="follow" checked> Følg i 3D</label></div>
+      </div>
+    </div>
+
+    <div class="charts">
+      <section class="card">
+        <h2>Hvor minuttene kommer fra</h2>
+        <div class="wf" id="wf"></div>
+      </section>
+      <section class="card">
+        <h2>Markedsandeler Oslo–Trondheim</h2>
+        <div class="chartwrap"><svg id="shares" role="img" aria-label="Markedsandeler i dag og med tilbudet"></svg></div>
+      </section>
+      <section class="card">
+        <h2>Togets andel av tog og fly</h2>
+        <div class="chartwrap"><svg id="scurve" role="img" aria-label="Togets andel av tog og fly mot reisetid"></svg></div>
+      </section>
+    </div>
+  </main>
+
+  <aside class="panel" id="panel">
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" data-tab="tiltak" aria-selected="true">Tiltak</button>
+      <button type="button" role="tab" data-tab="forut" aria-selected="false">Forutsetninger</button>
+      <button type="button" role="tab" data-tab="modell" aria-selected="false">Modell</button>
+    </div>
+    <div class="pane" data-pane="tiltak"><div id="toggles"></div></div>
+    <div class="pane" data-pane="forut" hidden><div id="sliders"></div></div>
+    <div class="pane" data-pane="modell" hidden>
+      <div class="mini" id="mstats"></div>
+      <h3>Ekspressen</h3><div id="msl-exp"></div>
+      <h3>Resten av tilbudet</h3><div id="msl-ctx"></div>
+      <h3>Følsomhet</h3><div id="msl-model"></div>
+    </div>
+  </aside>
+</div>
+<script src="https://unpkg.com/maplibre-gl@5.9.0/dist/maplibre-gl.js"></script>
+<script src="ntm.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

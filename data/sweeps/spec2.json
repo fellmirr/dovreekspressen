@@ -1,0 +1,886 @@
+[
+ {
+  "name": "Trønder som i dag | ingen lange spor | 5:23 | 3 F6",
+  "infra": {},
+  "plan": {
+   "planLoops": false,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Trønder som i dag | ingen lange spor | 5:23 | 5 F6",
+  "infra": {},
+  "plan": {
+   "planLoops": false,
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Trønder som i dag | ingen lange spor | 5:30 | 3 F6",
+  "infra": {},
+  "plan": {
+   "planLoops": false,
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Trønder som i dag | ingen lange spor | 5:30 | 5 F6",
+  "infra": {},
+  "plan": {
+   "planLoops": false,
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Trønder som i dag | tre lange spor | 5:23 | 3 F6",
+  "infra": {},
+  "plan": {
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Trønder som i dag | tre lange spor | 5:23 | 5 F6",
+  "infra": {},
+  "plan": {
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Trønder som i dag | tre lange spor | 5:30 | 3 F6",
+  "infra": {},
+  "plan": {
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Trønder som i dag | tre lange spor | 5:30 | 5 F6",
+  "infra": {},
+  "plan": {
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Trønder som i dag | tre + Vinstra, Øyer | 5:23 | 3 F6",
+  "infra": {},
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Trønder som i dag | tre + Vinstra, Øyer | 5:23 | 5 F6",
+  "infra": {},
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Trønder som i dag | tre + Vinstra, Øyer | 5:30 | 3 F6",
+  "infra": {},
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Trønder som i dag | tre + Vinstra, Øyer | 5:30 | 5 F6",
+  "infra": {},
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Samtidig innkjør | ingen lange spor | 5:23 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Samtidig innkjør | ingen lange spor | 5:23 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Samtidig innkjør | ingen lange spor | 5:30 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Samtidig innkjør | ingen lange spor | 5:30 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Samtidig innkjør | tre lange spor | 5:23 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Samtidig innkjør | tre lange spor | 5:23 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Samtidig innkjør | tre lange spor | 5:30 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Samtidig innkjør | tre lange spor | 5:30 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Samtidig innkjør | tre + Vinstra, Øyer | 5:23 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Samtidig innkjør | tre + Vinstra, Øyer | 5:23 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Samtidig innkjør | tre + Vinstra, Øyer | 5:30 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Samtidig innkjør | tre + Vinstra, Øyer | 5:30 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Billig pakke | ingen lange spor | 5:23 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Billig pakke | ingen lange spor | 5:23 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Billig pakke | ingen lange spor | 5:30 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Billig pakke | ingen lange spor | 5:30 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Billig pakke | tre lange spor | 5:23 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Billig pakke | tre lange spor | 5:23 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Billig pakke | tre lange spor | 5:30 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Billig pakke | tre lange spor | 5:30 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Billig pakke | tre + Vinstra, Øyer | 5:23 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan",
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Billig pakke | tre + Vinstra, Øyer | 5:23 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan",
+    "Vinstra",
+    "Øyer"
+   ],
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Billig pakke | tre + Vinstra, Øyer | 5:30 | 3 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan",
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Billig pakke | tre + Vinstra, Øyer | 5:30 | 5 F6",
+  "infra": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan",
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | ingen lange spor | 5:23 | 3 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | ingen lange spor | 5:23 | 5 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | ingen lange spor | 5:30 | 3 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | ingen lange spor | 5:30 | 5 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "planLoops": false,
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | tre lange spor | 5:23 | 3 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | tre lange spor | 5:23 | 5 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | tre lange spor | 5:30 | 3 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | tre lange spor | 5:30 | 5 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "expTime": 330,
+   "allF6": true
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | tre + Vinstra, Øyer | 5:23 | 3 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | tre + Vinstra, Øyer | 5:23 | 5 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "allF6": true,
+   "expTime": 323
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | tre + Vinstra, Øyer | 5:30 | 3 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 330
+  }
+ },
+ {
+  "name": "Heimdal–Melhus | tre + Vinstra, Øyer | 5:30 | 5 F6",
+  "infra": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "plan": {
+   "extend": [
+    "Vinstra",
+    "Øyer"
+   ],
+   "expTime": 330,
+   "allF6": true
+  }
+ }
+]

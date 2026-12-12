@@ -1,0 +1,6 @@
+{
+ "loopsOHO|plan": "data/conv_C/loopsOHO_plan_0.json",
+ "loopsDKB|plan": "data/conv_C/loopsDKB_plan_0.json",
+ "loopsDUH|plan": "data/conv_C/loopsDUH_plan_0.json",
+ "base|ref": "data/r_base.json"
+}

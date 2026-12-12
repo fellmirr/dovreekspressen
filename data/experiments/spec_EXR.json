@@ -1,0 +1,50 @@
+{
+ "base": {
+  "opts": {
+   "expTime": 330
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "noLoops": {
+  "opts": {
+   "expTime": 330,
+   "planLoops": false
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "meet0": {
+  "opts": {
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "meet0_noLoops": {
+  "opts": {
+   "expTime": 323.4,
+   "planLoops": false
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "meet3_noLoops": {
+  "opts": {
+   "expTime": 326.7,
+   "planLoops": false
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ }
+}

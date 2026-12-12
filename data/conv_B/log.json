@@ -1,0 +1,44 @@
+[
+ {
+  "round": 0,
+  "v": "keepO10",
+  "sc": "plan",
+  "cost": 6351,
+  "best": 6351
+ },
+ {
+  "round": 0,
+  "v": "keepO16",
+  "sc": "plan",
+  "cost": 6460,
+  "best": 6460
+ },
+ {
+  "round": 0,
+  "v": "keepT08",
+  "sc": "plan",
+  "cost": 6261,
+  "best": 6261
+ },
+ {
+  "round": 1,
+  "v": "keepO10",
+  "sc": "plan",
+  "cost": 6836,
+  "best": 6351
+ },
+ {
+  "round": 1,
+  "v": "keepO16",
+  "sc": "plan",
+  "cost": 7098,
+  "best": 6460
+ },
+ {
+  "round": 1,
+  "v": "keepT08",
+  "sc": "plan",
+  "cost": 6631,
+  "best": 6261
+ }
+]

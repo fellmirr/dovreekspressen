@@ -1,0 +1,5 @@
+{
+ "r70|ref": "data/conv_r70/r70_ref_2.json",
+ "r70|plan": "data/conv_r70/r70_plan_0.json",
+ "r70takt|plan": "data/conv_r70/r70takt_plan_0.json"
+}

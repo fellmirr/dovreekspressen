@@ -1,0 +1,58 @@
+[
+ {
+  "round": 0,
+  "v": "dRM",
+  "sc": "plan",
+  "cost": 5834,
+  "best": 5834
+ },
+ {
+  "round": 0,
+  "v": "dBM",
+  "sc": "plan",
+  "cost": 5674,
+  "best": 5674
+ },
+ {
+  "round": 0,
+  "v": "dHL",
+  "sc": "plan",
+  "cost": 4634,
+  "best": 4634
+ },
+ {
+  "round": 0,
+  "v": "dST",
+  "sc": "plan",
+  "cost": 3845,
+  "best": 3845
+ },
+ {
+  "round": 1,
+  "v": "dRM",
+  "sc": "plan",
+  "cost": 6264,
+  "best": 5834
+ },
+ {
+  "round": 1,
+  "v": "dBM",
+  "sc": "plan",
+  "cost": 6179,
+  "best": 5674
+ },
+ {
+  "round": 1,
+  "v": "dHL",
+  "sc": "plan",
+  "cost": 4943,
+  "best": 4634
+ },
+ {
+  "round": 1,
+  "v": "dST",
+  "sc": "plan",
+  "cost": 3970,
+  "best": 3845
+ }
+]

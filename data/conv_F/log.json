@@ -1,0 +1,58 @@
+[
+ {
+  "round": 0,
+  "v": "d20moveRE",
+  "sc": "plan",
+  "cost": 5990,
+  "best": 5990
+ },
+ {
+  "round": 0,
+  "v": "d20moveREsi",
+  "sc": "plan",
+  "cost": 5630,
+  "best": 5630
+ },
+ {
+  "round": 0,
+  "v": "drop10",
+  "sc": "plan",
+  "cost": 6235,
+  "best": 6235
+ },
+ {
+  "round": 0,
+  "v": "drop30",
+  "sc": "plan",
+  "cost": 6239,
+  "best": 6239
+ },
+ {
+  "round": 1,
+  "v": "d20moveRE",
+  "sc": "plan",
+  "cost": 6558,
+  "best": 5990
+ },
+ {
+  "round": 1,
+  "v": "d20moveREsi",
+  "sc": "plan",
+  "cost": 6330,
+  "best": 5630
+ },
+ {
+  "round": 1,
+  "v": "drop10",
+  "sc": "plan",
+  "cost": 6767,
+  "best": 6235
+ },
+ {
+  "round": 1,
+  "v": "drop30",
+  "sc": "plan",
+  "cost": 6710,
+  "best": 6239
+ }
+]

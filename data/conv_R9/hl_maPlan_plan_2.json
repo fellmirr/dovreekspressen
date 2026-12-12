@@ -1,0 +1,78 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "plan": {
+    "opts": {
+      "dbl": [
+        [
+          "Hamar",
+          "Lillehammer"
+        ],
+        [
+          "Heimdal",
+          "Marienborg"
+        ]
+      ],
+      "expTime": 323.4,
+      "expYield": {
+        "re": 0
+      },
+      "extend": [
+        "Øyer",
+        "Vinstra",
+        "Fokstua",
+        "Kongsvoll",
+        "Ulsberg",
+        "Berkåk",
+        "Soknedal"
+      ],
+      "keepF6": [
+        "F6 Oslo S 08:02",
+        "F6 Oslo S 18:02",
+        "F6 Trondheim S 09:52",
+        "F6 Trondheim S 15:27"
+      ],
+      "newLoops": [
+        "Drivstua–Oppdal"
+      ],
+      "perturb": 7002,
+      "perturbSmall": true,
+      "planLoops": false
+    },
+    "reg": {
+      "reN": 25.0,
+      "reS": 40.0,
+      "regN": 8.0,
+      "regS": 16.0
+    },
+    "shift": {
+      "Ekspress Oslo S 06:08": 13.0,
+      "Ekspress Oslo S 11:31": 7.0,
+      "Ekspress Oslo S 16:59": 6.0,
+      "Ekspress Trondheim S 06:59": 24.0,
+      "Ekspress Trondheim S 12:21": -3.0,
+      "Ekspress Trondheim S 17:51": 28.0,
+      "F6 Oslo S 08:02": -15.0,
+      "F6 Oslo S 14:02": 15.0,
+      "F6 Oslo S 18:02": 18.0,
+      "F6 Oslo S 22:50": 39.0,
+      "F6 Trondheim S 09:52": -3.0,
+      "F6 Trondheim S 13:06": 2.0,
+      "F6 Trondheim S 15:27": -4.0,
+      "F6 Trondheim S 23:17": 27.0,
+      "Godstog Alnabru 04:40": -90.0,
+      "Godstog Alnabru 11:10": 55.0,
+      "Godstog Alnabru 17:15": 90.0,
+      "Godstog Alnabru 18:25": 50.0,
+      "Godstog Alnabru 19:35": 60.0,
+      "Godstog Alnabru 20:45": -70.0,
+      "Godstog Alnabru 21:55": 75.0,
+      "Godstog Heggstadmoen 06:20": -86.0,
+      "Godstog Heggstadmoen 12:40": 61.0,
+      "Godstog Heggstadmoen 16:35": 88.0,
+      "Godstog Heggstadmoen 17:45": 20.0,
+      "Godstog Heggstadmoen 18:55": 50.0,
+      "Godstog Heggstadmoen 20:05": -35.0,
+      "Godstog Heggstadmoen 21:15": 75.0
+    }
+  }
+}

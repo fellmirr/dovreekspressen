@@ -1,0 +1,5252 @@
+[
+  {
+    "cats": {
+      "exp": 0.802,
+      "f6": 0.748,
+      "freight": 0.4977142857142857,
+      "night": 0.924,
+      "re": 0.8592777777777778,
+      "reg": 0.7934871794871795
+    },
+    "ci95": 0.0031644987957694785,
+    "diff": -0.02009394760614272,
+    "expTime": 326.7862217480176,
+    "f6Time": 419.39487176312633,
+    "gap": 1.581144377468263,
+    "infra": {},
+    "name": "Trønder som i dag | ingen lange spor | 5:23 | 3 F6",
+    "pax": 0.8226097560975609,
+    "plan": {
+      "expTime": 323,
+      "planLoops": false
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323,
+        "planLoops": false
+      },
+      "reg": {
+        "reN": 7.0,
+        "reS": 21.0,
+        "regN": 51.0,
+        "regS": 7.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -2.0,
+        "Ekspress Oslo S 16:59": 2.0,
+        "Ekspress Trondheim S 06:59": -4.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": 5.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 18:55": 10.0,
+        "Godstog Heggstadmoen 21:15": 40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.7963333333333333,
+      "f6": 0.6152,
+      "freight": 0.5354285714285715,
+      "night": 0.94,
+      "re": 0.82075,
+      "reg": 0.738948717948718
+    },
+    "ci95": 0.003304406307092542,
+    "diff": -0.07162037037037039,
+    "expTime": 323.00578026805465,
+    "f6Time": 418.5806480154296,
+    "gap": 4.518438994422695,
+    "infra": {},
+    "name": "Trønder som i dag | ingen lange spor | 5:23 | 5 F6",
+    "pax": 0.7710833333333333,
+    "plan": {
+      "allF6": true,
+      "expTime": 323,
+      "planLoops": false
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323,
+        "planLoops": false
+      },
+      "reg": {
+        "reN": 19.0,
+        "reS": 24.0,
+        "regN": 40.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 16:59": -4.0,
+        "Ekspress Trondheim S 06:59": -2.0,
+        "F6 Oslo S 10:02": -10.0,
+        "F6 Oslo S 14:02": 15.0,
+        "F6 Oslo S 18:02": 10.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 13:06": 5.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": 10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 17:45": 20.0,
+        "Godstog Heggstadmoen 18:55": 40.0,
+        "Godstog Heggstadmoen 21:15": -20.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.863,
+      "f6": 0.7633333333333333,
+      "freight": 0.5132857142857142,
+      "night": 0.942,
+      "re": 0.8734722222222222,
+      "reg": 0.7944358974358975
+    },
+    "ci95": 0.0029505202556276895,
+    "diff": -0.010398825654923222,
+    "expTime": 333.40213506902734,
+    "f6Time": 417.0245183608149,
+    "gap": 3.006493882510995,
+    "infra": {},
+    "name": "Trønder som i dag | ingen lange spor | 5:30 | 3 F6",
+    "pax": 0.8323048780487805,
+    "plan": {
+      "expTime": 330,
+      "planLoops": false
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330,
+        "planLoops": false
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 21.0,
+        "regN": 54.0,
+        "regS": 6.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 2.0,
+        "Ekspress Oslo S 16:59": -4.0,
+        "F6 Oslo S 08:02": -15.0,
+        "F6 Oslo S 14:02": -5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 10.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -60.0,
+        "Godstog Alnabru 11:10": 10.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 40.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 18:55": -20.0,
+        "Godstog Heggstadmoen 20:05": 10.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8423333333333334,
+      "f6": 0.5088,
+      "freight": 0.5492857142857143,
+      "night": 0.921,
+      "re": 0.8435555555555555,
+      "reg": 0.7490769230769231
+    },
+    "ci95": 0.0031919363921356207,
+    "diff": -0.0620608465608466,
+    "expTime": 332.1405832243784,
+    "f6Time": 417.3737705737709,
+    "gap": 3.356069586494982,
+    "infra": {},
+    "name": "Trønder som i dag | ingen lange spor | 5:30 | 5 F6",
+    "pax": 0.7806428571428572,
+    "plan": {
+      "allF6": true,
+      "expTime": 330,
+      "planLoops": false
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330,
+        "planLoops": false
+      },
+      "reg": {
+        "reN": 20.0,
+        "reS": 35.0,
+        "regN": 10.0,
+        "regS": 20.0
+      },
+      "shift": {
+        "Ekspress Trondheim S 17:51": -4.0,
+        "F6 Oslo S 10:02": -15.0,
+        "F6 Oslo S 14:02": 15.0,
+        "F6 Oslo S 18:02": 20.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 10.0,
+        "F6 Trondheim S 09:52": 5.0,
+        "F6 Trondheim S 13:06": 10.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": 10.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 06:20": -20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.814,
+      "f6": 0.7703333333333333,
+      "freight": 0.4572857142857143,
+      "night": 0.963,
+      "re": 0.8637222222222222,
+      "reg": 0.779025641025641
+    },
+    "ci95": 0.003318324828236827,
+    "diff": -0.023289069557362242,
+    "expTime": 323.4252901648632,
+    "f6Time": 414.4969802959556,
+    "gap": 1.8570116478758791,
+    "infra": {},
+    "name": "Trønder som i dag | tre lange spor | 5:23 | 3 F6",
+    "pax": 0.8194146341463414,
+    "plan": {
+      "expTime": 323
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323
+      },
+      "reg": {
+        "reN": 33.0,
+        "reS": 0.0,
+        "regN": 2.0,
+        "regS": 20.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 2.0,
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": 15.0,
+        "F6 Trondheim S 13:06": -15.0,
+        "F6 Trondheim S 15:27": 5.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -20.0,
+        "Godstog Heggstadmoen 20:05": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8093333333333333,
+      "f6": 0.5842,
+      "freight": 0.568,
+      "night": 0.957,
+      "re": 0.8601111111111112,
+      "reg": 0.783974358974359
+    },
+    "ci95": 0.0032853628110538404,
+    "diff": -0.03502513227513228,
+    "expTime": 325.25396921232635,
+    "f6Time": 417.86302850038163,
+    "gap": 3.4100459002252137,
+    "infra": {},
+    "name": "Trønder som i dag | tre lange spor | 5:23 | 5 F6",
+    "pax": 0.8076785714285715,
+    "plan": {
+      "allF6": true,
+      "expTime": 323
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323
+      },
+      "reg": {
+        "reN": 36.0,
+        "reS": 0.0,
+        "regN": 58.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 16:59": 2.0,
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 08:17": 10.0,
+        "F6 Trondheim S 09:52": -10.0,
+        "F6 Trondheim S 15:27": -5.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": -60.0,
+        "Godstog Alnabru 17:15": -10.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 17:45": -40.0,
+        "Godstog Heggstadmoen 20:05": 10.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8716666666666667,
+      "f6": 0.7143333333333334,
+      "freight": 0.4685714285714286,
+      "night": 0.963,
+      "re": 0.8562222222222222,
+      "reg": 0.7797435897435897
+    },
+    "ci95": 0.0030712876944470765,
+    "diff": -0.02617931345980127,
+    "expTime": 332.99124796221037,
+    "f6Time": 413.8672549424166,
+    "gap": 3.0586553765660938,
+    "infra": {},
+    "name": "Trønder som i dag | tre lange spor | 5:30 | 3 F6",
+    "pax": 0.8165243902439024,
+    "plan": {
+      "expTime": 330
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330
+      },
+      "reg": {
+        "reN": 44.0,
+        "reS": 58.0,
+        "regN": 0.0,
+        "regS": 8.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -2.0,
+        "F6 Oslo S 08:02": 5.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 18:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": 10.0,
+        "Godstog Alnabru 11:10": 10.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 16:35": 10.0,
+        "Godstog Heggstadmoen 17:45": -40.0,
+        "Godstog Heggstadmoen 18:55": -20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.7813333333333333,
+      "f6": 0.681,
+      "freight": 0.4452857142857143,
+      "night": 0.963,
+      "re": 0.8309166666666666,
+      "reg": 0.7428461538461538
+    },
+    "ci95": 0.002933096532280525,
+    "diff": -0.0617989417989418,
+    "expTime": 331.6298814637344,
+    "f6Time": 420.7255884518281,
+    "gap": 6.395399187971066,
+    "infra": {},
+    "name": "Trønder som i dag | tre lange spor | 5:30 | 5 F6",
+    "pax": 0.7809047619047619,
+    "plan": {
+      "allF6": true,
+      "expTime": 330
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330
+      },
+      "reg": {
+        "reN": 27.0,
+        "reS": 13.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 2.0,
+        "Ekspress Oslo S 16:59": 6.0,
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": 10.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 08:17": 10.0,
+        "F6 Trondheim S 09:52": 5.0,
+        "F6 Trondheim S 13:06": 15.0,
+        "F6 Trondheim S 23:17": -5.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -20.0,
+        "Godstog Heggstadmoen 17:45": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.851,
+      "f6": 0.703,
+      "freight": 0.4817142857142857,
+      "night": 0.959,
+      "re": 0.8640833333333333,
+      "reg": 0.7694871794871795
+    },
+    "ci95": 0.0029625233623528165,
+    "diff": -0.02882565492321589,
+    "expTime": 327.10964543685776,
+    "f6Time": 410.17405932990124,
+    "gap": 2.3607289014767048,
+    "infra": {},
+    "name": "Trønder som i dag | tre + Vinstra, Øyer | 5:23 | 3 F6",
+    "pax": 0.8138780487804878,
+    "plan": {
+      "expTime": 323,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ]
+      },
+      "reg": {
+        "reN": 35.0,
+        "reS": 0.0,
+        "regN": 42.0,
+        "regS": 50.0
+      },
+      "shift": {
+        "Ekspress Oslo S 16:59": -4.0,
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 15.0,
+        "F6 Trondheim S 09:52": 5.0,
+        "F6 Trondheim S 13:06": 5.0,
+        "F6 Trondheim S 15:27": 15.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 10.0,
+        "Godstog Alnabru 20:45": 60.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 12:40": 20.0,
+        "Godstog Heggstadmoen 20:05": 40.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8536666666666667,
+      "f6": 0.631,
+      "freight": 0.5625714285714286,
+      "night": 0.964,
+      "re": 0.8532222222222222,
+      "reg": 0.7325641025641025
+    },
+    "ci95": 0.0035424251942673033,
+    "diff": -0.05739417989417987,
+    "expTime": 328.3126724348604,
+    "f6Time": 425.51322005300125,
+    "gap": 3.1163874790895534,
+    "infra": {},
+    "name": "Trønder som i dag | tre + Vinstra, Øyer | 5:23 | 5 F6",
+    "pax": 0.7853095238095238,
+    "plan": {
+      "allF6": true,
+      "expTime": 323,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ]
+      },
+      "reg": {
+        "reN": 36.0,
+        "reS": 0.0,
+        "regN": 50.0,
+        "regS": 51.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 15:27": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 60.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": 40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8683333333333333,
+      "f6": 0.729,
+      "freight": 0.5761428571428572,
+      "night": 0.962,
+      "re": 0.8646944444444444,
+      "reg": 0.799
+    },
+    "ci95": 0.0029550348884125675,
+    "diff": -0.012898825654923212,
+    "expTime": 331.0620611956258,
+    "f6Time": 412.03857712082555,
+    "gap": 1.6028912009065834,
+    "infra": {},
+    "name": "Trønder som i dag | tre + Vinstra, Øyer | 5:30 | 3 F6",
+    "pax": 0.8298048780487804,
+    "plan": {
+      "expTime": 330,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ]
+      },
+      "reg": {
+        "reN": 41.0,
+        "reS": 0.0,
+        "regN": 57.0,
+        "regS": 9.0
+      },
+      "shift": {
+        "Ekspress Oslo S 16:59": 4.0,
+        "Ekspress Trondheim S 06:59": 2.0,
+        "F6 Oslo S 08:02": 15.0,
+        "F6 Oslo S 18:02": 10.0,
+        "F6 Oslo S 22:50": 15.0,
+        "F6 Trondheim S 15:27": 5.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": -10.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 10.0,
+        "Godstog Alnabru 20:45": -60.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8073333333333333,
+      "f6": 0.6106,
+      "freight": 0.4817142857142857,
+      "night": 0.961,
+      "re": 0.8477222222222223,
+      "reg": 0.7429743589743589
+    },
+    "ci95": 0.0033412505568043266,
+    "diff": -0.05782275132275134,
+    "expTime": 330.1474886897581,
+    "f6Time": 421.70170282273995,
+    "gap": 1.74031969703492,
+    "infra": {},
+    "name": "Trønder som i dag | tre + Vinstra, Øyer | 5:30 | 5 F6",
+    "pax": 0.7848809523809523,
+    "plan": {
+      "allF6": true,
+      "expTime": 330,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8427037037037037,
+    "refTuned": {
+      "opts": {},
+      "reg": {
+        "reN": 56.0,
+        "reS": 10.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ]
+      },
+      "reg": {
+        "reN": 30.0,
+        "reS": 3.0,
+        "regN": 51.0,
+        "regS": 52.0
+      },
+      "shift": {
+        "Ekspress Oslo S 11:31": 2.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 22:50": -5.0,
+        "F6 Trondheim S 05:55": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 15:27": 5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": 10.0,
+        "Godstog Alnabru 17:15": 10.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": -20.0,
+        "Godstog Heggstadmoen 18:55": -60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8083333333333333,
+      "f6": 0.7356666666666667,
+      "freight": 0.6047142857142858,
+      "night": 0.942,
+      "re": 0.8595833333333334,
+      "reg": 0.8086923076923077
+    },
+    "ci95": 0.0029950761426747177,
+    "diff": -0.034221921108099976,
+    "expTime": 327.7150206960345,
+    "f6Time": 417.46631920751366,
+    "gap": 1.9028368898862027,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | ingen lange spor | 5:23 | 3 F6",
+    "pax": 0.8299756097560975,
+    "plan": {
+      "expTime": 323,
+      "planLoops": false
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323,
+        "planLoops": false,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 2.0,
+        "regN": 21.0,
+        "regS": 28.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -2.0,
+        "Ekspress Trondheim S 12:21": 2.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": -5.0,
+        "F6 Trondheim S 09:52": 5.0,
+        "F6 Trondheim S 15:27": 5.0,
+        "F6 Trondheim S 23:17": -20.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 10.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Heggstadmoen 06:20": 40.0,
+        "Godstog Heggstadmoen 16:35": -20.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.818,
+      "f6": 0.5672,
+      "freight": 0.474,
+      "night": 0.944,
+      "re": 0.8529722222222222,
+      "reg": 0.7652820512820513
+    },
+    "ci95": 0.003093948315430354,
+    "diff": -0.06911419753086422,
+    "expTime": 327.2508770901017,
+    "f6Time": 420.69090407677004,
+    "gap": 6.776074602461563,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | ingen lange spor | 5:23 | 5 F6",
+    "pax": 0.7950833333333334,
+    "plan": {
+      "allF6": true,
+      "expTime": 323,
+      "planLoops": false
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323,
+        "planLoops": false,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 1.0,
+        "reS": 15.0,
+        "regN": 42.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 4.0,
+        "Ekspress Oslo S 11:31": -2.0,
+        "Ekspress Trondheim S 06:59": 6.0,
+        "Ekspress Trondheim S 17:51": -2.0,
+        "F6 Oslo S 16:02": -5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": 5.0,
+        "F6 Trondheim S 13:06": 5.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": -10.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8173333333333334,
+      "f6": 0.7093333333333334,
+      "freight": 0.42528571428571427,
+      "night": 0.931,
+      "re": 0.8577777777777778,
+      "reg": 0.7994871794871795
+    },
+    "ci95": 0.0030701367437414736,
+    "diff": -0.04016094549834389,
+    "expTime": 334.6534503486315,
+    "f6Time": 417.05336580879924,
+    "gap": 2.516338436094429,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | ingen lange spor | 5:30 | 3 F6",
+    "pax": 0.8240365853658537,
+    "plan": {
+      "expTime": 330,
+      "planLoops": false
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330,
+        "planLoops": false,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 23.0,
+        "reS": 30.0,
+        "regN": 47.0,
+        "regS": 52.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -6.0,
+        "Ekspress Trondheim S 06:59": 2.0,
+        "Ekspress Trondheim S 17:51": -6.0,
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 14:02": 15.0,
+        "F6 Oslo S 18:02": 20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 15:27": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": -20.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 20:05": -10.0,
+        "Godstog Heggstadmoen 21:15": 40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.853,
+      "f6": 0.6216,
+      "freight": 0.5544285714285714,
+      "night": 0.95,
+      "re": 0.8426944444444444,
+      "reg": 0.7967692307692308
+    },
+    "ci95": 0.0030992223880140905,
+    "diff": -0.05434038800705466,
+    "expTime": 331.72367321897224,
+    "f6Time": 422.51016880616714,
+    "gap": 2.105061873351133,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | ingen lange spor | 5:30 | 5 F6",
+    "pax": 0.8098571428571428,
+    "plan": {
+      "allF6": true,
+      "expTime": 330,
+      "planLoops": false
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330,
+        "planLoops": false,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 27.0,
+        "reS": 55.0,
+        "regN": 50.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "Ekspress Oslo S 11:31": 6.0,
+        "Ekspress Trondheim S 17:51": 2.0,
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 10:02": 10.0,
+        "F6 Oslo S 18:02": 10.0,
+        "F6 Oslo S 22:50": 15.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": 5.0,
+        "F6 Trondheim S 13:06": 15.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": -40.0,
+        "Godstog Heggstadmoen 21:15": 40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.807,
+      "f6": 0.7346666666666667,
+      "freight": 0.524,
+      "night": 0.96,
+      "re": 0.852,
+      "reg": 0.7861282051282051
+    },
+    "ci95": 0.002838567598472925,
+    "diff": -0.04814875037639264,
+    "expTime": 323.9957123034819,
+    "f6Time": 410.71466409838195,
+    "gap": 2.377450114450994,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | tre lange spor | 5:23 | 3 F6",
+    "pax": 0.8160487804878048,
+    "plan": {
+      "expTime": 323
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 49.0,
+        "reS": 47.0,
+        "regN": 0.0,
+        "regS": 50.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -6.0,
+        "F6 Oslo S 08:02": 5.0,
+        "F6 Oslo S 14:02": 15.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -5.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": -20.0,
+        "Godstog Heggstadmoen 21:15": -40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.832,
+      "f6": 0.5938,
+      "freight": 0.5024285714285714,
+      "night": 0.961,
+      "re": 0.8422777777777778,
+      "reg": 0.7587948717948718
+    },
+    "ci95": 0.0031990439286820687,
+    "diff": -0.074423721340388,
+    "expTime": 324.08554829367966,
+    "f6Time": 419.8254664226386,
+    "gap": 4.936716405900711,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | tre lange spor | 5:23 | 5 F6",
+    "pax": 0.7897738095238095,
+    "plan": {
+      "allF6": true,
+      "expTime": 323
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 52.0,
+        "reS": 0.0,
+        "regN": 0.0,
+        "regS": 14.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -2.0,
+        "Ekspress Oslo S 11:31": 2.0,
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 10:02": 5.0,
+        "F6 Oslo S 14:02": -20.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 10.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 08:17": 20.0,
+        "F6 Trondheim S 13:06": 5.0,
+        "F6 Trondheim S 15:27": 5.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 17:15": -60.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8583333333333333,
+      "f6": 0.7033333333333334,
+      "freight": 0.5914285714285714,
+      "night": 0.925,
+      "re": 0.873,
+      "reg": 0.8182820512820513
+    },
+    "ci95": 0.0027665942922636623,
+    "diff": -0.023331677205660938,
+    "expTime": 330.70478553356594,
+    "f6Time": 413.397161006162,
+    "gap": 2.2149346386509023,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | tre lange spor | 5:30 | 3 F6",
+    "pax": 0.8408658536585366,
+    "plan": {
+      "expTime": 330
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 36.0,
+        "reS": 0.0,
+        "regN": 58.0,
+        "regS": 48.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 2.0,
+        "Ekspress Trondheim S 06:59": 2.0,
+        "F6 Oslo S 08:02": 5.0,
+        "F6 Oslo S 14:02": -5.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 10.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 20:05": 60.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8766666666666667,
+      "f6": 0.6842,
+      "freight": 0.568,
+      "night": 0.965,
+      "re": 0.8609444444444444,
+      "reg": 0.7968461538461539
+    },
+    "ci95": 0.00283676991195025,
+    "diff": -0.041733245149911835,
+    "expTime": 333.1761613423077,
+    "f6Time": 420.9933023497191,
+    "gap": 1.5476956656184484,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | tre lange spor | 5:30 | 5 F6",
+    "pax": 0.8224642857142858,
+    "plan": {
+      "allF6": true,
+      "expTime": 330
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 48.0,
+        "reS": 12.0,
+        "regN": 50.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 10:02": 10.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 16:02": 20.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 10.0,
+        "F6 Trondheim S 08:17": 10.0,
+        "F6 Trondheim S 09:52": -20.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 11:10": -10.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": -40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8403333333333334,
+      "f6": 0.8063333333333333,
+      "freight": 0.4825714285714286,
+      "night": 0.961,
+      "re": 0.8604166666666667,
+      "reg": 0.804
+    },
+    "ci95": 0.0030283282164966043,
+    "diff": -0.03209996988858777,
+    "expTime": 322.9583666944409,
+    "f6Time": 410.6032885582378,
+    "gap": 1.7774298260933392,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | tre + Vinstra, Øyer | 5:23 | 3 F6",
+    "pax": 0.8320975609756097,
+    "plan": {
+      "expTime": 323,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 37.0,
+        "reS": 47.0,
+        "regN": 16.0,
+        "regS": 18.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -4.0,
+        "Ekspress Oslo S 16:59": -2.0,
+        "Ekspress Trondheim S 06:59": 4.0,
+        "Ekspress Trondheim S 17:51": -2.0,
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 13:06": 5.0,
+        "F6 Trondheim S 15:27": 5.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 04:40": 10.0,
+        "Godstog Alnabru 11:10": 10.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": 40.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Alnabru 21:55": -20.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": -10.0,
+        "Godstog Heggstadmoen 16:35": 40.0,
+        "Godstog Heggstadmoen 17:45": 20.0,
+        "Godstog Heggstadmoen 20:05": 60.0,
+        "Godstog Heggstadmoen 21:15": 40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8363333333333334,
+      "f6": 0.6062,
+      "freight": 0.5695714285714286,
+      "night": 0.944,
+      "re": 0.8580833333333333,
+      "reg": 0.7803076923076923
+    },
+    "ci95": 0.0031595135898381398,
+    "diff": -0.05697134038800703,
+    "expTime": 325.47976626638524,
+    "f6Time": 419.7257619153523,
+    "gap": 2.5727922857249723,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | tre + Vinstra, Øyer | 5:23 | 5 F6",
+    "pax": 0.8072261904761905,
+    "plan": {
+      "allF6": true,
+      "expTime": 323,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 22.0,
+        "reS": 54.0,
+        "regN": 0.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 10:02": 15.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 10.0,
+        "F6 Trondheim S 08:17": -20.0,
+        "F6 Trondheim S 13:06": 10.0,
+        "F6 Trondheim S 15:27": 20.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 11:10": 10.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 16:35": -10.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 20.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8663333333333333,
+      "f6": 0.6756666666666666,
+      "freight": 0.5701428571428572,
+      "night": 0.966,
+      "re": 0.8698611111111111,
+      "reg": 0.793923076923077
+    },
+    "ci95": 0.0029760116369098788,
+    "diff": -0.03651460403492926,
+    "expTime": 331.21793652482387,
+    "f6Time": 409.2128215371365,
+    "gap": 2.2149346386509023,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | tre + Vinstra, Øyer | 5:30 | 3 F6",
+    "pax": 0.8276829268292683,
+    "plan": {
+      "expTime": 330,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 55.0,
+        "reS": 10.0,
+        "regN": 51.0,
+        "regS": 9.0
+      },
+      "shift": {
+        "Ekspress Trondheim S 06:59": 2.0,
+        "Ekspress Trondheim S 17:51": -4.0,
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 04:40": 10.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 10.0,
+        "Godstog Heggstadmoen 17:45": -40.0,
+        "Godstog Heggstadmoen 18:55": 40.0,
+        "Godstog Heggstadmoen 20:05": 60.0,
+        "Godstog Heggstadmoen 21:15": 40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8383333333333334,
+      "f6": 0.7242,
+      "freight": 0.4644285714285714,
+      "night": 0.923,
+      "re": 0.8449444444444445,
+      "reg": 0.7756153846153846
+    },
+    "ci95": 0.003433626533588496,
+    "diff": -0.057935626102292775,
+    "expTime": 330.16610665240125,
+    "f6Time": 420.9405389871704,
+    "gap": 3.1642011121630276,
+    "infra": {
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Samtidig innkjør | tre + Vinstra, Øyer | 5:30 | 5 F6",
+    "pax": 0.8062619047619047,
+    "plan": {
+      "allF6": true,
+      "expTime": 330,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8641975308641975,
+    "refTuned": {
+      "opts": {
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 0.0,
+        "regN": 18.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 16:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": -20.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": -60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 48.0,
+        "reS": 2.0,
+        "regN": 53.0,
+        "regS": 47.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 10:02": 5.0,
+        "F6 Oslo S 16:02": -5.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 09:52": 5.0,
+        "F6 Trondheim S 15:27": -10.0,
+        "F6 Trondheim S 23:17": -5.0,
+        "Godstog Alnabru 04:40": 10.0,
+        "Godstog Alnabru 11:10": 10.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 17:45": 20.0,
+        "Godstog Heggstadmoen 18:55": 40.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8183333333333334,
+      "f6": 0.6926666666666667,
+      "freight": 0.504,
+      "night": 0.949,
+      "re": 0.8658888888888889,
+      "reg": 0.8319487179487179
+    },
+    "ci95": 0.002481368991210669,
+    "diff": -0.04365040650406501,
+    "expTime": 328.2654385572347,
+    "f6Time": 415.20642450313517,
+    "gap": 2.4899889785981486,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | ingen lange spor | 5:23 | 3 F6",
+    "pax": 0.8426829268292683,
+    "plan": {
+      "expTime": 323,
+      "planLoops": false
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "planLoops": false,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 35.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -6.0,
+        "Ekspress Oslo S 16:59": 6.0,
+        "Ekspress Trondheim S 06:59": -2.0,
+        "F6 Oslo S 08:02": 5.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 15.0,
+        "F6 Trondheim S 13:06": 10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 11:10": 40.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 60.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": -10.0,
+        "Godstog Heggstadmoen 18:55": 10.0,
+        "Godstog Heggstadmoen 20:05": 20.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.791,
+      "f6": 0.606,
+      "freight": 0.44785714285714284,
+      "night": 0.954,
+      "re": 0.8475555555555555,
+      "reg": 0.7987692307692308
+    },
+    "ci95": 0.003083616564275272,
+    "diff": -0.0765595238095238,
+    "expTime": 324.7855011004904,
+    "f6Time": 419.9849344429419,
+    "gap": 2.377450114450994,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | ingen lange spor | 5:23 | 5 F6",
+    "pax": 0.8097738095238095,
+    "plan": {
+      "allF6": true,
+      "expTime": 323,
+      "planLoops": false
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "planLoops": false,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 30.0,
+        "reS": 12.0,
+        "regN": 48.0,
+        "regS": 57.0
+      },
+      "shift": {
+        "Ekspress Oslo S 11:31": 6.0,
+        "Ekspress Trondheim S 06:59": 4.0,
+        "F6 Oslo S 14:02": 15.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 5.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": -20.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 16:35": -10.0,
+        "Godstog Heggstadmoen 18:55": 10.0,
+        "Godstog Heggstadmoen 20:05": -40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8473333333333334,
+      "f6": 0.6903333333333334,
+      "freight": 0.499,
+      "night": 0.949,
+      "re": 0.8522777777777778,
+      "reg": 0.8313846153846154
+    },
+    "ci95": 0.002747314695492334,
+    "diff": -0.04891869918699187,
+    "expTime": 335.57917865690825,
+    "f6Time": 414.88832312169535,
+    "gap": 1.5306396080495688,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | ingen lange spor | 5:30 | 3 F6",
+    "pax": 0.8374146341463414,
+    "plan": {
+      "expTime": 330,
+      "planLoops": false
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "planLoops": false,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 39.0,
+        "reS": 2.0,
+        "regN": 59.0,
+        "regS": 14.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -6.0,
+        "Ekspress Oslo S 11:31": 2.0,
+        "Ekspress Trondheim S 06:59": 4.0,
+        "F6 Oslo S 14:02": 10.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 06:20": 60.0,
+        "Godstog Heggstadmoen 16:35": -40.0,
+        "Godstog Heggstadmoen 17:45": 10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.834,
+      "f6": 0.6122,
+      "freight": 0.5288571428571428,
+      "night": 0.927,
+      "re": 0.8478055555555556,
+      "reg": 0.8145897435897436
+    },
+    "ci95": 0.002689899054236602,
+    "diff": -0.06752380952380947,
+    "expTime": 332.1375513112326,
+    "f6Time": 419.45964556189756,
+    "gap": 2.655471713091856,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | ingen lange spor | 5:30 | 5 F6",
+    "pax": 0.8188095238095238,
+    "plan": {
+      "allF6": true,
+      "expTime": 330,
+      "planLoops": false
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "planLoops": false,
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 32.0,
+        "reS": 1.0,
+        "regN": 49.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "Ekspress Oslo S 11:31": 2.0,
+        "Ekspress Oslo S 16:59": 2.0,
+        "Ekspress Trondheim S 12:21": -2.0,
+        "Ekspress Trondheim S 17:51": -4.0,
+        "F6 Oslo S 08:02": 20.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 10.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 60.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": -10.0,
+        "Godstog Heggstadmoen 18:55": 60.0,
+        "Godstog Heggstadmoen 20:05": -40.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8366666666666667,
+      "f6": 0.793,
+      "freight": 0.578,
+      "night": 0.966,
+      "re": 0.8771388888888889,
+      "reg": 0.8407948717948718
+    },
+    "ci95": 0.002613260442099418,
+    "diff": -0.029955284552845508,
+    "expTime": 324.36779751657355,
+    "f6Time": 412.9012043857538,
+    "gap": 1.4602087341139622,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | tre lange spor | 5:23 | 3 F6",
+    "pax": 0.8563780487804878,
+    "plan": {
+      "expTime": 323
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 36.0,
+        "reS": 0.0,
+        "regN": 50.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 6.0,
+        "Ekspress Oslo S 11:31": 2.0,
+        "Ekspress Trondheim S 17:51": 2.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 60.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 20:05": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8223333333333334,
+      "f6": 0.6194,
+      "freight": 0.5085714285714286,
+      "night": 0.961,
+      "re": 0.8677777777777778,
+      "reg": 0.8163846153846154
+    },
+    "ci95": 0.0030637462734442694,
+    "diff": -0.05771428571428564,
+    "expTime": 323.5357036351879,
+    "f6Time": 418.57509890981044,
+    "gap": 2.0586553765660938,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | tre lange spor | 5:23 | 5 F6",
+    "pax": 0.8286190476190476,
+    "plan": {
+      "allF6": true,
+      "expTime": 323
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 37.0,
+        "reS": 0.0,
+        "regN": 37.0,
+        "regS": 49.0
+      },
+      "shift": {
+        "Ekspress Oslo S 16:59": -4.0,
+        "Ekspress Trondheim S 12:21": -4.0,
+        "F6 Oslo S 10:02": 20.0,
+        "F6 Oslo S 14:02": -5.0,
+        "F6 Oslo S 18:02": 10.0,
+        "F6 Oslo S 22:50": -10.0,
+        "F6 Trondheim S 09:52": 5.0,
+        "F6 Trondheim S 15:27": -20.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 12:40": 60.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": -20.0,
+        "Godstog Heggstadmoen 21:15": -40.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.86,
+      "f6": 0.8343333333333334,
+      "freight": 0.5635714285714286,
+      "night": 0.963,
+      "re": 0.8569722222222222,
+      "reg": 0.8377692307692308
+    },
+    "ci95": 0.002642852329382592,
+    "diff": -0.037918699186991846,
+    "expTime": 330.39575377086334,
+    "f6Time": 413.0056103239314,
+    "gap": 2.214934638651016,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | tre lange spor | 5:30 | 3 F6",
+    "pax": 0.8484146341463414,
+    "plan": {
+      "expTime": 330
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 53.0,
+        "reS": 3.0,
+        "regN": 51.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 18:02": -15.0,
+        "F6 Oslo S 22:50": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 04:40": 20.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Heggstadmoen 16:35": 10.0,
+        "Godstog Heggstadmoen 17:45": 10.0,
+        "Godstog Heggstadmoen 20:05": 40.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.847,
+      "f6": 0.695,
+      "freight": 0.5728571428571428,
+      "night": 0.966,
+      "re": 0.8593611111111111,
+      "reg": 0.8431794871794872
+    },
+    "ci95": 0.002706297928981297,
+    "diff": -0.04344047619047617,
+    "expTime": 332.33309216652765,
+    "f6Time": 416.66087311108515,
+    "gap": 2.0690003971762962,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | tre lange spor | 5:30 | 5 F6",
+    "pax": 0.8428928571428571,
+    "plan": {
+      "allF6": true,
+      "expTime": 330
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 35.0,
+        "reS": 15.0,
+        "regN": 53.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -4.0,
+        "Ekspress Oslo S 16:59": 2.0,
+        "Ekspress Trondheim S 06:59": 2.0,
+        "Ekspress Trondheim S 17:51": 6.0,
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 14:02": 20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": 10.0,
+        "F6 Trondheim S 05:55": 10.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 11:10": -10.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 60.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 17:45": 20.0,
+        "Godstog Heggstadmoen 18:55": -20.0,
+        "Godstog Heggstadmoen 21:15": -20.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.85,
+      "f6": 0.7073333333333334,
+      "freight": 0.5884285714285714,
+      "night": 0.962,
+      "re": 0.8511111111111112,
+      "reg": 0.8445128205128205
+    },
+    "ci95": 0.0024397506513762542,
+    "diff": -0.04230894308943086,
+    "expTime": 325.29109645677266,
+    "f6Time": 409.17933931770204,
+    "gap": 2.2149346386509023,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | tre + Vinstra, Øyer | 5:23 | 3 F6",
+    "pax": 0.8440243902439024,
+    "plan": {
+      "expTime": 323,
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan",
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 323,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan",
+          "Vinstra",
+          "Øyer"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 33.0,
+        "reS": 0.0,
+        "regN": 51.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 4.0,
+        "Ekspress Trondheim S 06:59": -2.0,
+        "Ekspress Trondheim S 17:51": -4.0,
+        "F6 Oslo S 14:02": 10.0,
+        "F6 Oslo S 18:02": 10.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 11:10": -60.0,
+        "Godstog Alnabru 17:15": 10.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 17:45": 20.0,
+        "Godstog Heggstadmoen 20:05": -20.0,
+        "Godstog Heggstadmoen 21:15": 20.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8333333333333334,
+      "f6": 0.6846,
+      "freight": 0.6034285714285714,
+      "night": 0.961,
+      "re": 0.8548055555555556,
+      "reg": 0.8371282051282052
+    },
+    "ci95": 0.0029631169264193054,
+    "diff": -0.04936904761904759,
+    "expTime": 324.27109698404433,
+    "f6Time": 427.6588800055214,
+    "gap": 2.3774501144508804,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | tre + Vinstra, Øyer | 5:23 | 5 F6",
+    "pax": 0.8369642857142857,
+    "plan": {
+      "allF6": true,
+      "expTime": 323,
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan",
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 323,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan",
+          "Vinstra",
+          "Øyer"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 49.0,
+        "reS": 0.0,
+        "regN": 51.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 16:59": 2.0,
+        "Ekspress Trondheim S 06:59": -2.0,
+        "Ekspress Trondheim S 17:51": -6.0,
+        "F6 Oslo S 08:02": 5.0,
+        "F6 Oslo S 10:02": 5.0,
+        "F6 Oslo S 16:02": 15.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": -5.0,
+        "F6 Trondheim S 05:55": -20.0,
+        "F6 Trondheim S 13:06": 5.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 18:25": 40.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": -20.0,
+        "Godstog Heggstadmoen 21:15": 20.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.86,
+      "f6": 0.7543333333333333,
+      "freight": 0.5294285714285715,
+      "night": 0.956,
+      "re": 0.8693333333333333,
+      "reg": 0.8208717948717948
+    },
+    "ci95": 0.002439116124812227,
+    "diff": -0.043540650406504094,
+    "expTime": 330.7487981365741,
+    "f6Time": 409.7935031032066,
+    "gap": 1.74031969703492,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | tre + Vinstra, Øyer | 5:30 | 3 F6",
+    "pax": 0.8427926829268293,
+    "plan": {
+      "expTime": 330,
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan",
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "expTime": 330,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan",
+          "Vinstra",
+          "Øyer"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 50.0,
+        "reS": 7.0,
+        "regN": 50.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -6.0,
+        "Ekspress Oslo S 16:59": 2.0,
+        "Ekspress Trondheim S 06:59": 2.0,
+        "Ekspress Trondheim S 17:51": 2.0,
+        "F6 Oslo S 18:02": 20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 23:17": -5.0,
+        "Godstog Alnabru 04:40": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": -20.0,
+        "Godstog Heggstadmoen 16:35": 60.0,
+        "Godstog Heggstadmoen 18:55": -10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8283333333333334,
+      "f6": 0.6768,
+      "freight": 0.6448571428571429,
+      "night": 0.963,
+      "re": 0.8610277777777777,
+      "reg": 0.813076923076923
+    },
+    "ci95": 0.002920451676580283,
+    "diff": -0.05848809523809526,
+    "expTime": 332.56146903186794,
+    "f6Time": 421.17765592233593,
+    "gap": 2.0690003971762962,
+    "infra": {
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan"
+      ],
+      "simEntry": [
+        "Støren",
+        "Hovin",
+        "Lundamo",
+        "Ler",
+        "Søberg",
+        "Melhus",
+        "Nypan",
+        "Heimdal",
+        "Selsbakk"
+      ]
+    },
+    "name": "Billig pakke | tre + Vinstra, Øyer | 5:30 | 5 F6",
+    "pax": 0.8278452380952381,
+    "plan": {
+      "allF6": true,
+      "expTime": 330,
+      "extend": [
+        "Lundamo",
+        "Hovin",
+        "Nypan",
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8863333333333333,
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 54.0,
+        "reS": 9.0,
+        "regN": 48.0,
+        "regS": 58.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": -10.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": 20.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "expTime": 330,
+        "extend": [
+          "Lundamo",
+          "Hovin",
+          "Nypan",
+          "Vinstra",
+          "Øyer"
+        ],
+        "simEntry": [
+          "Støren",
+          "Hovin",
+          "Lundamo",
+          "Ler",
+          "Søberg",
+          "Melhus",
+          "Nypan",
+          "Heimdal",
+          "Selsbakk"
+        ]
+      },
+      "reg": {
+        "reN": 32.0,
+        "reS": 19.0,
+        "regN": 48.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": 5.0,
+        "F6 Oslo S 10:02": 5.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 18:02": 10.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 13:06": 10.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 11:10": -10.0,
+        "Godstog Alnabru 17:15": -60.0,
+        "Godstog Alnabru 19:35": -10.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 12:40": -10.0,
+        "Godstog Heggstadmoen 18:55": -40.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -20.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.7963333333333333,
+      "f6": 0.676,
+      "freight": 0.5741428571428572,
+      "night": 0.951,
+      "re": 0.8651388888888889,
+      "reg": 0.8743589743589744
+    },
+    "ci95": 0.002390480576403792,
+    "diff": -0.022939927732610648,
+    "expTime": 324.6263781776358,
+    "f6Time": 419.2692534295129,
+    "gap": 1.894452933854609,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | ingen lange spor | 5:23 | 3 F6",
+    "pax": 0.8611341463414635,
+    "plan": {
+      "expTime": 323,
+      "planLoops": false
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 323,
+        "planLoops": false
+      },
+      "reg": {
+        "reN": 40.0,
+        "reS": 6.0,
+        "regN": 20.0,
+        "regS": 27.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -4.0,
+        "Ekspress Oslo S 11:31": -6.0,
+        "Ekspress Trondheim S 12:21": 4.0,
+        "Ekspress Trondheim S 17:51": -6.0,
+        "F6 Oslo S 14:02": -15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 15:27": 15.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 04:40": -40.0,
+        "Godstog Alnabru 11:10": 10.0,
+        "Godstog Alnabru 17:15": 10.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 10.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 06:20": 60.0,
+        "Godstog Heggstadmoen 12:40": -20.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 40.0,
+        "Godstog Heggstadmoen 20:05": -20.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.82,
+      "f6": 0.6188,
+      "freight": 0.44457142857142856,
+      "night": 0.928,
+      "re": 0.8209444444444445,
+      "reg": 0.8031025641025641
+    },
+    "ci95": 0.0030555116036675148,
+    "diff": -0.08220502645502645,
+    "expTime": 323.6889052864312,
+    "f6Time": 419.4141351517718,
+    "gap": 2.4539199778719194,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | ingen lange spor | 5:23 | 5 F6",
+    "pax": 0.8018690476190476,
+    "plan": {
+      "allF6": true,
+      "expTime": 323,
+      "planLoops": false
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 323,
+        "planLoops": false
+      },
+      "reg": {
+        "reN": 16.0,
+        "reS": 23.0,
+        "regN": 57.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 2.0,
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 16:02": -5.0,
+        "F6 Oslo S 18:02": 20.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": -5.0,
+        "F6 Trondheim S 09:52": 20.0,
+        "F6 Trondheim S 23:17": -5.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": 10.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 40.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": 60.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 16:35": -10.0,
+        "Godstog Heggstadmoen 17:45": -20.0,
+        "Godstog Heggstadmoen 18:55": 10.0,
+        "Godstog Heggstadmoen 20:05": 60.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8263333333333334,
+      "f6": 0.5996666666666667,
+      "freight": 0.6137142857142858,
+      "night": 0.943,
+      "re": 0.8553055555555555,
+      "reg": 0.8482564102564103
+    },
+    "ci95": 0.0025219337226094025,
+    "diff": -0.04146431797651317,
+    "expTime": 330.1255506850425,
+    "f6Time": 414.8486473439323,
+    "gap": 2.4539199778719194,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | ingen lange spor | 5:30 | 3 F6",
+    "pax": 0.842609756097561,
+    "plan": {
+      "expTime": 330,
+      "planLoops": false
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 330,
+        "planLoops": false
+      },
+      "reg": {
+        "reN": 47.0,
+        "reS": 2.0,
+        "regN": 24.0,
+        "regS": 33.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 2.0,
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 14:02": 5.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 10.0,
+        "F6 Trondheim S 09:52": -20.0,
+        "F6 Trondheim S 13:06": 20.0,
+        "F6 Trondheim S 15:27": 10.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 04:40": 40.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 10.0,
+        "Godstog Alnabru 21:55": 60.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 16:35": -10.0,
+        "Godstog Heggstadmoen 18:55": 10.0,
+        "Godstog Heggstadmoen 20:05": -10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8063333333333333,
+      "f6": 0.5414,
+      "freight": 0.4818571428571429,
+      "night": 0.954,
+      "re": 0.8511666666666666,
+      "reg": 0.8308717948717949
+    },
+    "ci95": 0.002810345026111163,
+    "diff": -0.061145502645502614,
+    "expTime": 330.8864453636189,
+    "f6Time": 415.6090538326451,
+    "gap": 2.277995405574984,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | ingen lange spor | 5:30 | 5 F6",
+    "pax": 0.8229285714285715,
+    "plan": {
+      "allF6": true,
+      "expTime": 330,
+      "planLoops": false
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 330,
+        "planLoops": false
+      },
+      "reg": {
+        "reN": 25.0,
+        "reS": 2.0,
+        "regN": 0.0,
+        "regS": 50.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -4.0,
+        "Ekspress Oslo S 11:31": 4.0,
+        "Ekspress Oslo S 16:59": 4.0,
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 10:02": -5.0,
+        "F6 Oslo S 22:50": 10.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 13:06": 10.0,
+        "F6 Trondheim S 23:17": -5.0,
+        "Godstog Alnabru 04:40": -40.0,
+        "Godstog Alnabru 11:10": 40.0,
+        "Godstog Alnabru 17:15": 10.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 06:20": 60.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 17:45": 20.0,
+        "Godstog Heggstadmoen 18:55": 10.0,
+        "Godstog Heggstadmoen 20:05": -10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8273333333333334,
+      "f6": 0.7326666666666667,
+      "freight": 0.5871428571428572,
+      "night": 0.965,
+      "re": 0.8719166666666667,
+      "reg": 0.8344615384615385
+    },
+    "ci95": 0.0023716757080259098,
+    "diff": -0.0355618789521229,
+    "expTime": 325.70171432371814,
+    "f6Time": 412.1671310601752,
+    "gap": 1.9869304779597314,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | tre lange spor | 5:23 | 3 F6",
+    "pax": 0.8485121951219512,
+    "plan": {
+      "expTime": 323
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 323
+      },
+      "reg": {
+        "reN": 40.0,
+        "reS": 1.0,
+        "regN": 51.0,
+        "regS": 5.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -2.0,
+        "Ekspress Oslo S 11:31": 2.0,
+        "Ekspress Trondheim S 17:51": -4.0,
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 18:02": 10.0,
+        "F6 Oslo S 22:50": 5.0,
+        "Godstog Alnabru 11:10": -10.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": -20.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Alnabru 21:55": -10.0,
+        "Godstog Heggstadmoen 12:40": -20.0,
+        "Godstog Heggstadmoen 17:45": 40.0,
+        "Godstog Heggstadmoen 18:55": 40.0,
+        "Godstog Heggstadmoen 20:05": -10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8083333333333333,
+      "f6": 0.6656,
+      "freight": 0.6447142857142857,
+      "night": 0.958,
+      "re": 0.8375833333333333,
+      "reg": 0.8307948717948718
+    },
+    "ci95": 0.0027445184532534314,
+    "diff": -0.05949074074074073,
+    "expTime": 327.31664109169543,
+    "f6Time": 421.28897644511545,
+    "gap": 2.4997141246435604,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | tre lange spor | 5:23 | 5 F6",
+    "pax": 0.8245833333333333,
+    "plan": {
+      "allF6": true,
+      "expTime": 323
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 323
+      },
+      "reg": {
+        "reN": 36.0,
+        "reS": 47.0,
+        "regN": 21.0,
+        "regS": 57.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -2.0,
+        "Ekspress Oslo S 11:31": 6.0,
+        "Ekspress Oslo S 16:59": 2.0,
+        "Ekspress Trondheim S 17:51": 2.0,
+        "F6 Oslo S 16:02": -20.0,
+        "F6 Oslo S 18:02": -10.0,
+        "F6 Oslo S 22:50": 10.0,
+        "F6 Trondheim S 08:17": 10.0,
+        "F6 Trondheim S 13:06": 20.0,
+        "F6 Trondheim S 15:27": 20.0,
+        "F6 Trondheim S 23:17": 10.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": 20.0,
+        "Godstog Heggstadmoen 17:45": 20.0,
+        "Godstog Heggstadmoen 18:55": 40.0,
+        "Godstog Heggstadmoen 20:05": 60.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8713333333333333,
+      "f6": 0.7976666666666666,
+      "freight": 0.6294285714285714,
+      "night": 0.962,
+      "re": 0.86125,
+      "reg": 0.8346410256410256
+    },
+    "ci95": 0.00250932440814918,
+    "diff": -0.036208220415537486,
+    "expTime": 331.54763166335107,
+    "f6Time": 412.37698787192033,
+    "gap": 1.260642319259773,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | tre lange spor | 5:30 | 3 F6",
+    "pax": 0.8478658536585366,
+    "plan": {
+      "expTime": 330
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 330
+      },
+      "reg": {
+        "reN": 35.0,
+        "reS": 51.0,
+        "regN": 50.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": 15.0,
+        "F6 Oslo S 18:02": 15.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 13:06": 20.0,
+        "Godstog Alnabru 04:40": -10.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 60.0,
+        "Godstog Alnabru 20:45": -10.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -20.0,
+        "Godstog Heggstadmoen 12:40": -10.0,
+        "Godstog Heggstadmoen 17:45": 10.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8516666666666667,
+      "f6": 0.6,
+      "freight": 0.6138571428571429,
+      "night": 0.961,
+      "re": 0.8444722222222222,
+      "reg": 0.8161794871794872
+    },
+    "ci95": 0.002573386300499893,
+    "diff": -0.06564550264550263,
+    "expTime": 331.5980093944525,
+    "f6Time": 411.1814272679027,
+    "gap": 2.2149346386509023,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | tre lange spor | 5:30 | 5 F6",
+    "pax": 0.8184285714285714,
+    "plan": {
+      "allF6": true,
+      "expTime": 330
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 330
+      },
+      "reg": {
+        "reN": 26.0,
+        "reS": 6.0,
+        "regN": 51.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": -2.0,
+        "Ekspress Oslo S 11:31": 2.0,
+        "Ekspress Oslo S 16:59": 2.0,
+        "F6 Oslo S 08:02": 10.0,
+        "F6 Oslo S 10:02": -5.0,
+        "F6 Oslo S 14:02": -15.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 20.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -20.0,
+        "F6 Trondheim S 15:27": 15.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 17:15": 10.0,
+        "Godstog Alnabru 18:25": 10.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -60.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -20.0,
+        "Godstog Heggstadmoen 17:45": 40.0,
+        "Godstog Heggstadmoen 18:55": -40.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 10.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8246666666666667,
+      "f6": 0.749,
+      "freight": 0.5105714285714286,
+      "night": 0.966,
+      "re": 0.8698611111111111,
+      "reg": 0.8441538461538461
+    },
+    "ci95": 0.0024342400264552224,
+    "diff": -0.03134236675700092,
+    "expTime": 324.09450185434815,
+    "f6Time": 414.891390425152,
+    "gap": 1.2757445159472809,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | tre + Vinstra, Øyer | 5:23 | 3 F6",
+    "pax": 0.8527317073170732,
+    "plan": {
+      "expTime": 323,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 323,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ]
+      },
+      "reg": {
+        "reN": 46.0,
+        "reS": 2.0,
+        "regN": 53.0,
+        "regS": 6.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 2.0,
+        "Ekspress Oslo S 16:59": -4.0,
+        "Ekspress Trondheim S 06:59": 6.0,
+        "F6 Oslo S 18:02": -5.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 15.0,
+        "F6 Trondheim S 23:17": 15.0,
+        "Godstog Alnabru 04:40": -60.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 19:35": 10.0,
+        "Godstog Heggstadmoen 06:20": 10.0,
+        "Godstog Heggstadmoen 12:40": -10.0,
+        "Godstog Heggstadmoen 18:55": 10.0,
+        "Godstog Heggstadmoen 20:05": 40.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.78,
+      "f6": 0.6636,
+      "freight": 0.6345714285714286,
+      "night": 0.965,
+      "re": 0.8368333333333333,
+      "reg": 0.8390512820512821
+    },
+    "ci95": 0.00270912607383577,
+    "diff": -0.05702645502645504,
+    "expTime": 325.27860357108267,
+    "f6Time": 427.9846156471911,
+    "gap": 2.0858042954407665,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | tre + Vinstra, Øyer | 5:23 | 5 F6",
+    "pax": 0.827047619047619,
+    "plan": {
+      "allF6": true,
+      "expTime": 323,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 323,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ]
+      },
+      "reg": {
+        "reN": 53.0,
+        "reS": 2.0,
+        "regN": 52.0,
+        "regS": 38.0
+      },
+      "shift": {
+        "Ekspress Oslo S 16:59": 2.0,
+        "F6 Oslo S 08:02": 5.0,
+        "F6 Oslo S 16:02": 10.0,
+        "F6 Oslo S 18:02": -20.0,
+        "F6 Oslo S 22:50": 10.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 15:27": 10.0,
+        "F6 Trondheim S 23:17": 20.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": -10.0,
+        "Godstog Alnabru 20:45": -20.0,
+        "Godstog Heggstadmoen 06:20": -10.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -10.0,
+        "Godstog Heggstadmoen 18:55": -10.0,
+        "Godstog Heggstadmoen 20:05": -10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8616666666666667,
+      "f6": 0.7316666666666667,
+      "freight": 0.5952857142857143,
+      "night": 0.964,
+      "re": 0.8712777777777778,
+      "reg": 0.857
+    },
+    "ci95": 0.0023530651030503513,
+    "diff": -0.023915537488708224,
+    "expTime": 333.5970352152658,
+    "f6Time": 413.58736587386903,
+    "gap": 1.3808197552814363,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | tre + Vinstra, Øyer | 5:30 | 3 F6",
+    "pax": 0.8601585365853659,
+    "plan": {
+      "expTime": 330,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 330,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ]
+      },
+      "reg": {
+        "reN": 35.0,
+        "reS": 55.0,
+        "regN": 50.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 16:59": -6.0,
+        "F6 Oslo S 08:02": 5.0,
+        "F6 Oslo S 18:02": 5.0,
+        "F6 Oslo S 22:50": 15.0,
+        "Godstog Alnabru 11:10": 10.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": 40.0,
+        "Godstog Alnabru 19:35": 10.0,
+        "Godstog Alnabru 20:45": -20.0,
+        "Godstog Heggstadmoen 17:45": 40.0,
+        "Godstog Heggstadmoen 20:05": -40.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8593333333333333,
+      "f6": 0.646,
+      "freight": 0.628,
+      "night": 0.955,
+      "re": 0.8589722222222222,
+      "reg": 0.8183846153846154
+    },
+    "ci95": 0.0027449727365722572,
+    "diff": -0.05546693121693117,
+    "expTime": 331.75689630347136,
+    "f6Time": 412.32126320346833,
+    "gap": 2.2149346386509023,
+    "infra": {
+      "dbl": [
+        [
+          "Melhus",
+          "Heimdal"
+        ]
+      ]
+    },
+    "name": "Heimdal–Melhus | tre + Vinstra, Øyer | 5:30 | 5 F6",
+    "pax": 0.8286071428571429,
+    "plan": {
+      "allF6": true,
+      "expTime": 330,
+      "extend": [
+        "Vinstra",
+        "Øyer"
+      ]
+    },
+    "ref": 0.8840740740740741,
+    "refTuned": {
+      "opts": {
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ]
+      },
+      "reg": {
+        "reN": 45.0,
+        "reS": 0.0,
+        "regN": 52.0,
+        "regS": 59.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 5.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 5.0,
+        "F6 Trondheim S 09:52": -5.0,
+        "F6 Trondheim S 23:17": -10.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Heggstadmoen 06:20": -40.0,
+        "Godstog Heggstadmoen 12:40": 10.0,
+        "Godstog Heggstadmoen 16:35": -60.0,
+        "Godstog Heggstadmoen 18:55": 20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": -10.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "allF6": true,
+        "dbl": [
+          [
+            "Melhus",
+            "Heimdal"
+          ]
+        ],
+        "expTime": 330,
+        "extend": [
+          "Vinstra",
+          "Øyer"
+        ]
+      },
+      "reg": {
+        "reN": 22.0,
+        "reS": 6.0,
+        "regN": 52.0,
+        "regS": 0.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 2.0,
+        "Ekspress Oslo S 11:31": 2.0,
+        "Ekspress Oslo S 16:59": 2.0,
+        "Ekspress Trondheim S 06:59": -6.0,
+        "F6 Oslo S 08:02": -15.0,
+        "F6 Oslo S 14:02": 20.0,
+        "F6 Oslo S 16:02": 5.0,
+        "F6 Oslo S 18:02": 20.0,
+        "F6 Oslo S 22:50": 10.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": 10.0,
+        "F6 Trondheim S 13:06": 10.0,
+        "F6 Trondheim S 15:27": 5.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": 20.0,
+        "Godstog Alnabru 18:25": -20.0,
+        "Godstog Alnabru 19:35": 40.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Alnabru 21:55": 40.0,
+        "Godstog Heggstadmoen 06:20": 40.0,
+        "Godstog Heggstadmoen 17:45": 60.0,
+        "Godstog Heggstadmoen 18:55": -40.0
+      }
+    }
+  }
+]

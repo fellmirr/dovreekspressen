@@ -1,0 +1,67 @@
+{
+ "dom": {
+  "opts": {
+   "expTime": 323.4,
+   "expYield": {
+    "re": 0
+   },
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "noDom": {
+  "opts": {
+   "expTime": 320.3,
+   "expYield": {
+    "re": 0
+   },
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expSkip": [
+    "Dombås"
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ }
+}

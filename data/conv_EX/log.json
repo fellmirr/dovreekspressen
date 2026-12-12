@@ -1,0 +1,408 @@
+[
+ {
+  "round": 0,
+  "v": "meet0",
+  "sc": "plan",
+  "cost": 4952,
+  "best": 4952
+ },
+ {
+  "round": 0,
+  "v": "meet3_2",
+  "sc": "plan",
+  "cost": 4853,
+  "best": 4853
+ },
+ {
+  "round": 0,
+  "v": "meet6_4",
+  "sc": "plan",
+  "cost": 4825,
+  "best": 4825
+ },
+ {
+  "round": 0,
+  "v": "meet9_6",
+  "sc": "plan",
+  "cost": 4932,
+  "best": 4932
+ },
+ {
+  "round": 0,
+  "v": "meet12_8",
+  "sc": "plan",
+  "cost": 5172,
+  "best": 5172
+ },
+ {
+  "round": 0,
+  "v": "loops_ingen",
+  "sc": "plan",
+  "cost": 5187,
+  "best": 5187
+ },
+ {
+  "round": 0,
+  "v": "loops_Dombås",
+  "sc": "plan",
+  "cost": 4845,
+  "best": 4845
+ },
+ {
+  "round": 0,
+  "v": "loops_Fokstua",
+  "sc": "plan",
+  "cost": 4970,
+  "best": 4970
+ },
+ {
+  "round": 0,
+  "v": "loops_Berkåk",
+  "sc": "plan",
+  "cost": 5195,
+  "best": 5195
+ },
+ {
+  "round": 0,
+  "v": "loops_Dombås_Fokstua",
+  "sc": "plan",
+  "cost": 4933,
+  "best": 4933
+ },
+ {
+  "round": 0,
+  "v": "loops_Dombås_Berkåk",
+  "sc": "plan",
+  "cost": 4820,
+  "best": 4820
+ },
+ {
+  "round": 0,
+  "v": "loops_Fokstua_Berkåk",
+  "sc": "plan",
+  "cost": 4986,
+  "best": 4986
+ },
+ {
+  "round": 0,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll",
+  "sc": "plan",
+  "cost": 4864,
+  "best": 4864
+ },
+ {
+  "round": 0,
+  "v": "loops_Dombås_Fokstua_Berkåk_Ulsberg",
+  "sc": "plan",
+  "cost": 4799,
+  "best": 4799
+ },
+ {
+  "round": 0,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll_Ulsberg",
+  "sc": "plan",
+  "cost": 4792,
+  "best": 4792
+ },
+ {
+  "round": 0,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll_Ulsberg_Vinstra",
+  "sc": "plan",
+  "cost": 4792,
+  "best": 4792
+ },
+ {
+  "round": 0,
+  "v": "loops_Otta_Oppdal_Støren",
+  "sc": "plan",
+  "cost": 5187,
+  "best": 5187
+ },
+ {
+  "round": 1,
+  "v": "meet0",
+  "sc": "plan",
+  "cost": 4927,
+  "best": 4927
+ },
+ {
+  "round": 1,
+  "v": "meet3_2",
+  "sc": "plan",
+  "cost": 4783,
+  "best": 4783
+ },
+ {
+  "round": 1,
+  "v": "meet6_4",
+  "sc": "plan",
+  "cost": 5218,
+  "best": 4825
+ },
+ {
+  "round": 1,
+  "v": "meet9_6",
+  "sc": "plan",
+  "cost": 4976,
+  "best": 4932
+ },
+ {
+  "round": 1,
+  "v": "meet12_8",
+  "sc": "plan",
+  "cost": 4973,
+  "best": 4973
+ },
+ {
+  "round": 1,
+  "v": "loops_ingen",
+  "sc": "plan",
+  "cost": 5426,
+  "best": 5187
+ },
+ {
+  "round": 1,
+  "v": "loops_Dombås",
+  "sc": "plan",
+  "cost": 4987,
+  "best": 4845
+ },
+ {
+  "round": 1,
+  "v": "loops_Fokstua",
+  "sc": "plan",
+  "cost": 4978,
+  "best": 4970
+ },
+ {
+  "round": 1,
+  "v": "loops_Berkåk",
+  "sc": "plan",
+  "cost": 5237,
+  "best": 5195
+ },
+ {
+  "round": 1,
+  "v": "loops_Dombås_Fokstua",
+  "sc": "plan",
+  "cost": 4930,
+  "best": 4930
+ },
+ {
+  "round": 1,
+  "v": "loops_Dombås_Berkåk",
+  "sc": "plan",
+  "cost": 5020,
+  "best": 4820
+ },
+ {
+  "round": 1,
+  "v": "loops_Fokstua_Berkåk",
+  "sc": "plan",
+  "cost": 4905,
+  "best": 4905
+ },
+ {
+  "round": 1,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll",
+  "sc": "plan",
+  "cost": 4955,
+  "best": 4864
+ },
+ {
+  "round": 1,
+  "v": "loops_Dombås_Fokstua_Berkåk_Ulsberg",
+  "sc": "plan",
+  "cost": 4967,
+  "best": 4799
+ },
+ {
+  "round": 1,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll_Ulsberg",
+  "sc": "plan",
+  "cost": 5140,
+  "best": 4792
+ },
+ {
+  "round": 1,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll_Ulsberg_Vinstra",
+  "sc": "plan",
+  "cost": 5140,
+  "best": 4792
+ },
+ {
+  "round": 1,
+  "v": "loops_Otta_Oppdal_Støren",
+  "sc": "plan",
+  "cost": 5426,
+  "best": 5187
+ },
+ {
+  "round": 2,
+  "v": "meet0",
+  "sc": "plan",
+  "cost": 4906,
+  "best": 4906
+ },
+ {
+  "round": 2,
+  "v": "meet3_2",
+  "sc": "plan",
+  "cost": 5119,
+  "best": 4783
+ },
+ {
+  "round": 2,
+  "v": "meet6_4",
+  "sc": "plan",
+  "cost": 4885,
+  "best": 4825
+ },
+ {
+  "round": 2,
+  "v": "meet9_6",
+  "sc": "plan",
+  "cost": 5181,
+  "best": 4932
+ },
+ {
+  "round": 2,
+  "v": "meet12_8",
+  "sc": "plan",
+  "cost": 4940,
+  "best": 4940
+ },
+ {
+  "round": 2,
+  "v": "loops_ingen",
+  "sc": "plan",
+  "cost": 5411,
+  "best": 5187
+ },
+ {
+  "round": 2,
+  "v": "loops_Dombås",
+  "sc": "plan",
+  "cost": 5150,
+  "best": 4845
+ },
+ {
+  "round": 2,
+  "v": "loops_Fokstua",
+  "sc": "plan",
+  "cost": 5504,
+  "best": 4970
+ },
+ {
+  "round": 2,
+  "v": "loops_Berkåk",
+  "sc": "plan",
+  "cost": 5062,
+  "best": 5062
+ },
+ {
+  "round": 2,
+  "v": "loops_Dombås_Fokstua",
+  "sc": "plan",
+  "cost": 5159,
+  "best": 4930
+ },
+ {
+  "round": 2,
+  "v": "loops_Dombås_Berkåk",
+  "sc": "plan",
+  "cost": 4941,
+  "best": 4820
+ },
+ {
+  "round": 2,
+  "v": "loops_Fokstua_Berkåk",
+  "sc": "plan",
+  "cost": 4868,
+  "best": 4868
+ },
+ {
+  "round": 2,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll",
+  "sc": "plan",
+  "cost": 4966,
+  "best": 4864
+ },
+ {
+  "round": 2,
+  "v": "loops_Dombås_Fokstua_Berkåk_Ulsberg",
+  "sc": "plan",
+  "cost": 4837,
+  "best": 4799
+ },
+ {
+  "round": 2,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll_Ulsberg",
+  "sc": "plan",
+  "cost": 4721,
+  "best": 4721
+ },
+ {
+  "round": 2,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll_Ulsberg_Vinstra",
+  "sc": "plan",
+  "cost": 4721,
+  "best": 4721
+ },
+ {
+  "round": 2,
+  "v": "loops_Otta_Oppdal_Støren",
+  "sc": "plan",
+  "cost": 5411,
+  "best": 5187
+ },
+ {
+  "round": 3,
+  "v": "meet0",
+  "sc": "plan",
+  "cost": 5058,
+  "best": 4906
+ },
+ {
+  "round": 3,
+  "v": "meet3_2",
+  "sc": "plan",
+  "cost": 4805,
+  "best": 4783
+ },
+ {
+  "round": 3,
+  "v": "meet12_8",
+  "sc": "plan",
+  "cost": 4867,
+  "best": 4867
+ },
+ {
+  "round": 3,
+  "v": "loops_Berkåk",
+  "sc": "plan",
+  "cost": 5094,
+  "best": 5062
+ },
+ {
+  "round": 3,
+  "v": "loops_Fokstua_Berkåk",
+  "sc": "plan",
+  "cost": 5133,
+  "best": 4868
+ },
+ {
+  "round": 3,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll_Ulsberg",
+  "sc": "plan",
+  "cost": 4920,
+  "best": 4721
+ },
+ {
+  "round": 3,
+  "v": "loops_Dombås_Fokstua_Berkåk_Kongsvoll_Ulsberg_Vinstra",
+  "sc": "plan",
+  "cost": 4920,
+  "best": 4721
+ }
+]

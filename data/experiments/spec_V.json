@@ -1,0 +1,5 @@
+{
+ "roros3": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } }, "rorosFreight": 3 }, "max": 2, "sc": ["plan"] },
+ "roros5": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } }, "rorosFreight": 5 }, "max": 2, "sc": ["plan"] },
+ "roros7": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } }, "rorosFreight": 7 }, "max": 2, "sc": ["plan"] }
+}

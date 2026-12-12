@@ -1,0 +1,74 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "plan": {
+    "opts": {
+      "dbl": [
+        [
+          "Hamar",
+          "Moelv"
+        ]
+      ],
+      "expTime": 323.4,
+      "expYield": {
+        "re": 0
+      },
+      "extend": [
+        "Øyer",
+        "Vinstra",
+        "Fokstua",
+        "Kongsvoll",
+        "Ulsberg",
+        "Berkåk",
+        "Soknedal"
+      ],
+      "keepF6": [
+        "F6 Oslo S 08:02",
+        "F6 Oslo S 18:02",
+        "F6 Trondheim S 09:52",
+        "F6 Trondheim S 15:27"
+      ],
+      "newLoops": [
+        "Drivstua–Oppdal"
+      ],
+      "perturb": 7002,
+      "perturbSmall": true,
+      "planLoops": false
+    },
+    "reg": {
+      "reN": 31.0,
+      "reS": 43.0,
+      "regN": 18.0,
+      "regS": 14.0
+    },
+    "shift": {
+      "Ekspress Oslo S 06:08": 16.0,
+      "Ekspress Oslo S 11:31": 3.0,
+      "Ekspress Oslo S 16:59": -7.0,
+      "Ekspress Trondheim S 06:59": 23.0,
+      "Ekspress Trondheim S 12:21": 2.0,
+      "Ekspress Trondheim S 17:51": 28.0,
+      "F6 Oslo S 08:02": -8.0,
+      "F6 Oslo S 14:02": 15.0,
+      "F6 Oslo S 18:02": 40.0,
+      "F6 Oslo S 22:50": 27.0,
+      "F6 Trondheim S 09:52": 15.0,
+      "F6 Trondheim S 13:06": 2.0,
+      "F6 Trondheim S 15:27": -16.0,
+      "F6 Trondheim S 23:17": 34.0,
+      "Godstog Alnabru 04:40": -30.0,
+      "Godstog Alnabru 11:10": 40.0,
+      "Godstog Alnabru 17:15": 85.0,
+      "Godstog Alnabru 18:25": 40.0,
+      "Godstog Alnabru 19:35": 60.0,
+      "Godstog Alnabru 20:45": 30.0,
+      "Godstog Alnabru 21:55": 45.0,
+      "Godstog Heggstadmoen 06:20": -69.0,
+      "Godstog Heggstadmoen 12:40": 34.0,
+      "Godstog Heggstadmoen 16:35": -22.0,
+      "Godstog Heggstadmoen 17:45": 10.0,
+      "Godstog Heggstadmoen 18:55": 10.0,
+      "Godstog Heggstadmoen 20:05": -55.0,
+      "Godstog Heggstadmoen 21:15": 75.0
+    }
+  }
+}

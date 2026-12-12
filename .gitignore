@@ -1,0 +1,16 @@
+.DS_Store
+.wrangler/
+.env
+.env.*
+.dev.vars*
+target/
+dist/
+node_modules/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.log
+*.err
+*.out
+*.bak*
+*.done

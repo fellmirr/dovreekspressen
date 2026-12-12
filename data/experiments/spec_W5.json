@@ -1,0 +1,277 @@
+{
+ "w_ref": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "w_m0_ingen": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "w_m3_2_ingen": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 326.7
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "w_m6_4_ingen": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 330
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "w_m9_6_ingen": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 333.3
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "w_m0_Soknedal-Støren": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Soknedal–Støren"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "w_m0_Dovre-Dombås_Soknedal-Støren": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Dovre–Dombås",
+    "Soknedal–Støren"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "w_m6_4_Soknedal-Støren": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Soknedal–Støren"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 330
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "w_m6_4_Dovre-Dombås_Soknedal-Støren": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal",
+    "Dovre–Dombås",
+    "Soknedal–Støren"
+   ],
+   "planLoops": false,
+   "keepF6": [
+    "F6 Oslo S 08:02",
+    "F6 Oslo S 18:02",
+    "F6 Trondheim S 09:52",
+    "F6 Trondheim S 15:27"
+   ],
+   "expYield": {
+    "re": 0
+   },
+   "expTime": 330
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ }
+}

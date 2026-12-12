@@ -1,0 +1,44 @@
+[
+ {
+  "round": 0,
+  "v": "dbl",
+  "sc": "ref",
+  "cost": 1457,
+  "best": 1457
+ },
+ {
+  "round": 0,
+  "v": "dbl",
+  "sc": "plan",
+  "cost": 1596,
+  "best": 1596
+ },
+ {
+  "round": 1,
+  "v": "dbl",
+  "sc": "ref",
+  "cost": 1498,
+  "best": 1457
+ },
+ {
+  "round": 1,
+  "v": "dbl",
+  "sc": "plan",
+  "cost": 1594,
+  "best": 1594
+ },
+ {
+  "round": 2,
+  "v": "dbl",
+  "sc": "ref",
+  "cost": 1533,
+  "best": 1457
+ },
+ {
+  "round": 2,
+  "v": "dbl",
+  "sc": "plan",
+  "cost": 1634,
+  "best": 1594
+ }
+]

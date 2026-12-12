@@ -1,0 +1,72 @@
+[
+ {
+  "round": 0,
+  "v": "e4",
+  "sc": "plan",
+  "cost": 6154,
+  "best": 6154
+ },
+ {
+  "round": 0,
+  "v": "e4re0",
+  "sc": "plan",
+  "cost": 5451,
+  "best": 5451
+ },
+ {
+  "round": 0,
+  "v": "e4re3",
+  "sc": "plan",
+  "cost": 6001,
+  "best": 6001
+ },
+ {
+  "round": 1,
+  "v": "e4",
+  "sc": "plan",
+  "cost": 6002,
+  "best": 6002
+ },
+ {
+  "round": 1,
+  "v": "e4re0",
+  "sc": "plan",
+  "cost": 5442,
+  "best": 5442
+ },
+ {
+  "round": 1,
+  "v": "e4re3",
+  "sc": "plan",
+  "cost": 6003,
+  "best": 6001
+ },
+ {
+  "round": 2,
+  "v": "e4",
+  "sc": "plan",
+  "cost": 5870,
+  "best": 5870
+ },
+ {
+  "round": 2,
+  "v": "e4re0",
+  "sc": "plan",
+  "cost": 5979,
+  "best": 5442
+ },
+ {
+  "round": 2,
+  "v": "e4re3",
+  "sc": "plan",
+  "cost": 6007,
+  "best": 6001
+ },
+ {
+  "round": 3,
+  "v": "e4",
+  "sc": "plan",
+  "cost": 6320,
+  "best": 5870
+ }
+]

@@ -1,0 +1,9 @@
+{
+ "d20moveRE|plan": "data/conv_F/d20moveRE_plan_0.json",
+ "d20moveREsi|plan": "data/conv_F/d20moveREsi_plan_0.json",
+ "drop10|plan": "data/conv_F/drop10_plan_0.json",
+ "drop30|plan": "data/conv_F/drop30_plan_0.json",
+ "base|ref": "data/r_base.json",
+ "d20moveRE|ref": "data/conv_E/moveRE_ref_0.json",
+ "d20moveREsi|ref": "data/conv_E/moveRE_ref_0.json"
+}

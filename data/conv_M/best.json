@@ -1,0 +1,7 @@
+{
+ "wpax|ref": "data/conv_M/wpax_ref_0.json",
+ "wpax|plan": "data/conv_M/wpax_plan_0.json",
+ "wpaxD20|plan": "data/conv_M/wpaxD20_plan_0.json",
+ "base|ref": "data/r_base.json",
+ "wpaxD20|ref": "data/conv_M/wpax_ref_0.json"
+}

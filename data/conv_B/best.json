@@ -1,0 +1,6 @@
+{
+ "keepO10|plan": "data/conv_B/keepO10_plan_0.json",
+ "keepO16|plan": "data/conv_B/keepO16_plan_0.json",
+ "keepT08|plan": "data/conv_B/keepT08_plan_0.json",
+ "base|ref": "data/r_base.json"
+}

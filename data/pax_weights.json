@@ -1,0 +1,41 @@
+{
+ "note": "Generert av scripts/pax_weights.js. Reisende om bord per avgang (travleste strekning). Kategorier brukes når toget ikke har eget tall.",
+ "cat": {
+  "exp": 204,
+  "re": 300,
+  "R70": 25,
+  "R60": 60,
+  "f6": 173.5,
+  "night": 120
+ },
+ "ref": {
+  "F6 Trondheim S 05:55": 142,
+  "F6 Trondheim S 08:17": 180,
+  "F6 Trondheim S 09:52": 231,
+  "F6 Trondheim S 13:06": 154,
+  "F6 Trondheim S 15:27": 151,
+  "F6 Trondheim S 23:17": 132,
+  "F6 Oslo S 08:02": 155,
+  "F6 Oslo S 10:02": 159,
+  "F6 Oslo S 14:02": 258,
+  "F6 Oslo S 16:02": 157,
+  "F6 Oslo S 18:02": 148,
+  "F6 Oslo S 22:50": 104
+ },
+ "plan": {
+  "F6 Trondheim S 05:55": 0,
+  "F6 Trondheim S 08:17": 0,
+  "F6 Trondheim S 09:52": 321.77399457139666,
+  "F6 Trondheim S 13:06": 0,
+  "F6 Trondheim S 15:27": 210.33711333454934,
+  "F6 Trondheim S 23:17": 132,
+  "F6 Oslo S 08:02": 215.90895739639168,
+  "F6 Oslo S 10:02": 0,
+  "F6 Oslo S 14:02": 0,
+  "F6 Oslo S 16:02": 0,
+  "F6 Oslo S 18:02": 206.15823028816754,
+  "F6 Oslo S 22:50": 104
+ },
+ "BEL_K": 1.3929610154605916,
+ "ORD_FACTOR": 0.5499586718100895
+}

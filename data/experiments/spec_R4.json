@@ -1,0 +1,975 @@
+{
+ "mainRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false
+  },
+  "max": 2,
+  "sc": [
+   "ref"
+  ]
+ },
+ "mainPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4
+  },
+  "max": 2,
+  "sc": [
+   "plan"
+  ]
+ },
+ "d20Plan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "prioDrop": 20
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "dHMPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Hamar",
+     "Moelv"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "dMLPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Moelv",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "dHLPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "ertmsRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "ertms": true
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "ertmsPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "ertms": true
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "noGodsRef": {
+  "opts": {
+   "planLoops": false
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "noGodsPlan": {
+  "opts": {
+   "planLoops": false,
+   "expTime": 323.4
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hmRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hmPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_hmRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ],
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_hmPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ],
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "maRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "dbl": [
+    [
+     "Heimdal",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "maPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Heimdal",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_maRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ],
+    [
+     "Heimdal",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_maPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ],
+    [
+     "Heimdal",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "memaRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "dbl": [
+    [
+     "Melhus",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "memaPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Melhus",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_memaRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ],
+    [
+     "Melhus",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_memaPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ],
+    [
+     "Melhus",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "cheapRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "cheapPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_cheapRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_cheapPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "cheaphmRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "cheaphmPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_cheaphmRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ],
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_cheaphmPlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal",
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ],
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_noneRef": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_nonePlan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 323.4,
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "meet64Plan": {
+  "opts": {
+   "extend": [
+    "Øyer",
+    "Vinstra",
+    "Fokstua",
+    "Kongsvoll",
+    "Ulsberg",
+    "Berkåk",
+    "Soknedal"
+   ],
+   "newLoops": [
+    "Drivstua–Oppdal"
+   ],
+   "planLoops": false,
+   "expTime": 330
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ }
+}

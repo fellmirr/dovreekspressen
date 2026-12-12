@@ -1,0 +1,44 @@
+[
+ {
+  "round": 0,
+  "v": "drop15",
+  "sc": "plan",
+  "cost": 6305,
+  "best": 6305
+ },
+ {
+  "round": 0,
+  "v": "drop20",
+  "sc": "plan",
+  "cost": 6279,
+  "best": 6279
+ },
+ {
+  "round": 0,
+  "v": "bufHamar",
+  "sc": "plan",
+  "cost": 6136,
+  "best": 6136
+ },
+ {
+  "round": 1,
+  "v": "drop15",
+  "sc": "plan",
+  "cost": 6909,
+  "best": 6305
+ },
+ {
+  "round": 1,
+  "v": "drop20",
+  "sc": "plan",
+  "cost": 6711,
+  "best": 6279
+ },
+ {
+  "round": 1,
+  "v": "bufHamar",
+  "sc": "plan",
+  "cost": 6726,
+  "best": 6136
+ }
+]

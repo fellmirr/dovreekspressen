@@ -1,0 +1,11 @@
+{
+ "w_ref|ref": "data/conv_W8_1/w_ref_ref_0.json",
+ "w_m0_ingen|plan": "data/conv_W8_1/w_m0_ingen_plan_3.json",
+ "w_m3_2_ingen|plan": "data/conv_W8_1/w_m3_2_ingen_plan_2.json",
+ "w_m6_4_ingen|plan": "data/conv_W8_1/w_m6_4_ingen_plan_1.json",
+ "w_m9_6_ingen|plan": "data/conv_W8_1/w_m9_6_ingen_plan_1.json",
+ "w_m0_Soknedal-Støren|plan": "data/conv_W8_1/w_m0_Soknedal-Støren_plan_2.json",
+ "w_m0_Dovre-Dombås_Soknedal-Støren|plan": "data/conv_W8_1/w_m0_Dovre-Dombås_Soknedal-Støren_plan_0.json",
+ "w_m6_4_Soknedal-Støren|plan": "data/conv_W8_1/w_m6_4_Soknedal-Støren_plan_0.json",
+ "w_m6_4_Dovre-Dombås_Soknedal-Støren|plan": "data/conv_W8_1/w_m6_4_Dovre-Dombås_Soknedal-Støren_plan_0.json"
+}

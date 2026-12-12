@@ -1,0 +1,509 @@
+{
+ "mainRef": {
+  "opts": {},
+  "max": 2,
+  "sc": [
+   "ref"
+  ]
+ },
+ "mainPlan": {
+  "opts": {},
+  "max": 2,
+  "sc": [
+   "plan"
+  ]
+ },
+ "d20Plan": {
+  "opts": {
+   "prioDrop": 20
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "reBufPlan": {
+  "opts": {
+   "prioDrop": 20,
+   "addDwell": {
+    "re": {
+     "Hamar": 2
+    }
+   }
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "dHMoPlan": {
+  "opts": {
+   "dbl": [
+    [
+     "Hamar",
+     "Moelv"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hmRef": {
+  "opts": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hmPlan": {
+  "opts": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "maRef": {
+  "opts": {
+   "dbl": [
+    [
+     "Heimdal",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "maPlan": {
+  "opts": {
+   "dbl": [
+    [
+     "Heimdal",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "memaRef": {
+  "opts": {
+   "dbl": [
+    [
+     "Melhus",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "memaPlan": {
+  "opts": {
+   "dbl": [
+    [
+     "Melhus",
+     "Marienborg"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "cheapRef": {
+  "opts": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "cheapPlan": {
+  "opts": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "cheaphmRef": {
+  "opts": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "cheaphmPlan": {
+  "opts": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_noneRef": {
+  "opts": {
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_nonePlan": {
+  "opts": {
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_hmRef": {
+  "opts": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ],
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_hmPlan": {
+  "opts": {
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ],
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_maRef": {
+  "opts": {
+   "dbl": [
+    [
+     "Heimdal",
+     "Marienborg"
+    ],
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_maPlan": {
+  "opts": {
+   "dbl": [
+    [
+     "Heimdal",
+     "Marienborg"
+    ],
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_memaRef": {
+  "opts": {
+   "dbl": [
+    [
+     "Melhus",
+     "Marienborg"
+    ],
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_memaPlan": {
+  "opts": {
+   "dbl": [
+    [
+     "Melhus",
+     "Marienborg"
+    ],
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_cheapRef": {
+  "opts": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_cheapPlan": {
+  "opts": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "dbl": [
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ },
+ "hl_cheaphmRef": {
+  "opts": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ],
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "ref"
+  ]
+ },
+ "hl_cheaphmPlan": {
+  "opts": {
+   "simEntry": [
+    "Støren",
+    "Hovin",
+    "Lundamo",
+    "Ler",
+    "Søberg",
+    "Melhus",
+    "Nypan",
+    "Heimdal",
+    "Selsbakk"
+   ],
+   "extend": [
+    "Lundamo",
+    "Hovin",
+    "Nypan"
+   ],
+   "dbl": [
+    [
+     "Melhus",
+     "Heimdal"
+    ],
+    [
+     "Hamar",
+     "Lillehammer"
+    ]
+   ]
+  },
+  "max": 1,
+  "sc": [
+   "plan"
+  ]
+ }
+}

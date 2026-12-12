@@ -1,0 +1,6 @@
+{
+ "drop15|plan": "data/conv_D/drop15_plan_0.json",
+ "drop20|plan": "data/conv_D/drop20_plan_0.json",
+ "bufHamar|plan": "data/conv_D/bufHamar_plan_0.json",
+ "base|ref": "data/r_base.json"
+}

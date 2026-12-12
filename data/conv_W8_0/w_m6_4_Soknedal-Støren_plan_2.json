@@ -1,0 +1,76 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "plan": {
+    "opts": {
+      "expTime": 330,
+      "expYield": {
+        "re": 0
+      },
+      "extend": [
+        "Øyer",
+        "Vinstra",
+        "Fokstua",
+        "Kongsvoll",
+        "Ulsberg",
+        "Berkåk",
+        "Soknedal"
+      ],
+      "keepF6": [
+        "F6 Oslo S 08:02",
+        "F6 Oslo S 18:02",
+        "F6 Trondheim S 09:52",
+        "F6 Trondheim S 15:27"
+      ],
+      "newLoops": [
+        "Drivstua–Oppdal",
+        "Soknedal–Støren"
+      ],
+      "perturb": 9002,
+      "perturbSmall": true,
+      "planLoops": false,
+      "wCat": {
+        "R60": 0.6,
+        "R70": 0.25,
+        "exp": 2.04,
+        "f6": 2.384877005834476,
+        "night": 1.2,
+        "re": 3
+      }
+    },
+    "reg": {
+      "reN": 6.0,
+      "reS": 31.0,
+      "regN": 8.0,
+      "regS": 47.0
+    },
+    "shift": {
+      "Ekspress Oslo S 06:08": 16.0,
+      "Ekspress Oslo S 16:59": 17.0,
+      "Ekspress Trondheim S 06:59": 12.0,
+      "Ekspress Trondheim S 12:21": 8.0,
+      "Ekspress Trondheim S 17:51": 30.0,
+      "F6 Oslo S 08:02": -18.0,
+      "F6 Oslo S 14:02": 15.0,
+      "F6 Oslo S 18:02": 30.0,
+      "F6 Oslo S 22:50": 39.0,
+      "F6 Trondheim S 09:52": 21.0,
+      "F6 Trondheim S 13:06": 4.0,
+      "F6 Trondheim S 15:27": -16.0,
+      "F6 Trondheim S 23:17": 30.0,
+      "Godstog Alnabru 04:40": -85.0,
+      "Godstog Alnabru 11:10": 75.0,
+      "Godstog Alnabru 17:15": 72.0,
+      "Godstog Alnabru 18:25": 61.0,
+      "Godstog Alnabru 19:35": 40.0,
+      "Godstog Alnabru 20:45": 3.0,
+      "Godstog Alnabru 21:55": 55.0,
+      "Godstog Heggstadmoen 06:20": -88.0,
+      "Godstog Heggstadmoen 12:40": 56.0,
+      "Godstog Heggstadmoen 16:35": 63.0,
+      "Godstog Heggstadmoen 17:45": 15.0,
+      "Godstog Heggstadmoen 18:55": -30.0,
+      "Godstog Heggstadmoen 20:05": 5.0,
+      "Godstog Heggstadmoen 21:15": 40.0
+    }
+  }
+}

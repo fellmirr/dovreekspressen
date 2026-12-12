@@ -1,0 +1,64 @@
+# Dovreekspressen
+
+Kan et krengetog kjøre Oslo S–Trondheim S på 5 timer og 30 minutter på Dovrebanen? Dette er Håkon Harnes’ forslag, med rutetabeller, trafikksimulering og en samfunnsøkonomisk analyse.
+
+[Les rapporten](https://dovreekspressen.org/) · [Prøv trafikksimulatoren](https://dovreekspressen.org/sim) · [Se hvordan animasjonen er laget](scripts/dovre/README.md)
+
+![Illustrasjon av et krengetog av type 73A ved Vålåsjø](site/img/vaalasjoe.jpg)
+
+*Vålåsjø på Dovrefjell. Terreng © Kartverket via Mapzen Terrain Tiles. Sportrasé © OpenStreetMap-bidragsytere. [Kilder og vilkår](KILDER.md).*
+
+## Kjør lokalt
+
+Last ned prosjektet eller klon det med Git. Rapporten, videoene og WebAssembly-modulen er ferdig bygd og følger med.
+
+```sh
+git clone https://github.com/fellmirr/dovreekspressen.git
+cd dovreekspressen
+python3 -m http.server 8765 --bind 127.0.0.1 --directory site
+```
+
+Åpne [rapporten](http://127.0.0.1:8765/rapport.html) eller [simulatoren](http://127.0.0.1:8765/sim.html). Enkelte kart, skrifter og nettleserbiblioteker hentes over nettet.
+
+## Finn fram i prosjektet
+
+| Del | Filer |
+| --- | --- |
+| Rapport, tekst, figurer og kilder | [scripts/make_report.js](scripts/make_report.js), [scripts/build_report.py](scripts/build_report.py) og [report/](report/) |
+| Regnemodell og transportanalyse | [site/model.js](site/model.js) og [site/ntm.js](site/ntm.js) |
+| Simulator i nettleseren | [site/sim.html](site/sim.html), [site/sim.js](site/sim.js) og [site/sim.css](site/sim.css) |
+| Simuleringsmotor og WebAssembly | [railsim-rs/](railsim-rs/), [railsim-wasm/](railsim-wasm/) og [site/railsim_wasm.js](site/railsim_wasm.js) |
+| Grunnlagsdata, forsøk og resultater | [data/](data/), [beleggsdata](data/belegg/README.md) og [site/data/](site/data/) |
+| Modell, terreng, lys og snø | [Blender-filen](scripts/dovre/Type73.blend), [Python og C++](scripts/dovre/) og [lokal prøvevisning](preview/los-sno/) |
+
+## Bygg rapporten
+
+Kjør fra prosjektroten med Node.js og Python 3. Endre teksten i `scripts/make_report.js`. Skriptene overskriver de genererte HTML-filene. De bruker lagrede beregningsresultater, slik at du kan bygge rapporten uten å kjøre simuleringene på nytt.
+
+```sh
+node scripts/make_report.js
+python3 scripts/build_report.py
+```
+
+## Bygg og test simulatoren
+
+Bruk en Rust-verktøykjede som støtter 2024-utgaven. Testen sammenligner Rust-motoren og WebAssembly-modulen med lagrede ankomsttider i 37 tilfeller.
+
+```sh
+cargo build --locked --release --manifest-path railsim-rs/Cargo.toml
+node scripts/verify_rust.js
+```
+
+Ved endringer i motoren bygger du også nettleserversjonen med rustup og zsh før du kjører testen igjen.
+
+```sh
+rustup target add wasm32-unknown-unknown
+zsh scripts/build_wasm.sh
+node scripts/verify_rust.js
+```
+
+[Historiske forsøk](data/experiments/) inneholder skript som kan overskrive tidligere resultater. Bruk en egen arbeidskopi til slike kjøringer. [Kartarkivet](archive_kart/) og [tidligere simulatorkode](archive_pre_wasm/) dokumenterer eldre versjoner.
+
+## Lisens
+
+Prosjektets egen kode, rapporttekst, modell og egenproduserte deler av animasjonen deles under [MIT-lisensen](LICENSE). **Enkelte bilder har uavklarte rettigheter og er ikke omfattet av MIT.** Se [bilder, data og tredjepartsvilkår](KILDER.md) før viderebruk.

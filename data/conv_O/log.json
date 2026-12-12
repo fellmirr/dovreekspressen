@@ -1,0 +1,58 @@
+[
+ {
+  "round": 0,
+  "v": "reH3",
+  "sc": "plan",
+  "cost": 6031,
+  "best": 6031
+ },
+ {
+  "round": 0,
+  "v": "reH4",
+  "sc": "plan",
+  "cost": 6080,
+  "best": 6080
+ },
+ {
+  "round": 0,
+  "v": "reH2M1",
+  "sc": "plan",
+  "cost": 5975,
+  "best": 5975
+ },
+ {
+  "round": 0,
+  "v": "reH2si",
+  "sc": "plan",
+  "cost": 5761,
+  "best": 5761
+ },
+ {
+  "round": 1,
+  "v": "reH3",
+  "sc": "plan",
+  "cost": 6488,
+  "best": 6031
+ },
+ {
+  "round": 1,
+  "v": "reH4",
+  "sc": "plan",
+  "cost": 6476,
+  "best": 6080
+ },
+ {
+  "round": 1,
+  "v": "reH2M1",
+  "sc": "plan",
+  "cost": 6700,
+  "best": 5975
+ },
+ {
+  "round": 1,
+  "v": "reH2si",
+  "sc": "plan",
+  "cost": 6080,
+  "best": 5761
+ }
+]

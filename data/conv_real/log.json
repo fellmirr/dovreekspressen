@@ -1,0 +1,23 @@
+[
+ {
+  "round": 0,
+  "v": "real",
+  "sc": "ref",
+  "cost": 4074,
+  "best": 4074
+ },
+ {
+  "round": 0,
+  "v": "real",
+  "sc": "plan",
+  "cost": 5106,
+  "best": 5106
+ },
+ {
+  "round": 0,
+  "v": "realpair",
+  "sc": "plan",
+  "cost": 4824,
+  "best": 4824
+ }
+]

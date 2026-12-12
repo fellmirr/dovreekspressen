@@ -1,0 +1,5 @@
+{
+ "reH1": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 1 } } }, "max": 2, "sc": ["plan"] },
+ "reH2B1": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2, "Brumunddal": 1 } } }, "max": 2, "sc": ["plan"] },
+ "reH2expH2": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 }, "exp": { "Hamar": 2 } } }, "max": 2, "sc": ["plan"] }
+}

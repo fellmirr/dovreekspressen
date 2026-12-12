@@ -1,0 +1,8 @@
+{
+ "ilsRef|ref": "data/conv_S/ilsRef_ref_0.json",
+ "ilsPlan|plan": "data/conv_S/ilsPlan_plan_0.json",
+ "ilsPlan|ref": "data/conv_S/ilsRef_ref_0.json",
+ "base|ref": "data/conv_S/ilsRef_ref_0.json",
+ "base|plan": "data/r_base.json",
+ "pakke|plan": "data/conv_P1/reH2_plan_0.json"
+}

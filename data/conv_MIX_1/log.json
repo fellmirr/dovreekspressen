@@ -1,0 +1,128 @@
+[
+ {
+  "round": 0,
+  "v": "sl3",
+  "sc": "plan",
+  "cost": 4627,
+  "best": 4627
+ },
+ {
+  "round": 0,
+  "v": "sl5",
+  "sc": "plan",
+  "cost": 4855,
+  "best": 4855
+ },
+ {
+  "round": 0,
+  "v": "sl7",
+  "sc": "plan",
+  "cost": 4837,
+  "best": 4837
+ },
+ {
+  "round": 0,
+  "v": "pd5",
+  "sc": "plan",
+  "cost": 5255,
+  "best": 5255
+ },
+ {
+  "round": 0,
+  "v": "pd10",
+  "sc": "plan",
+  "cost": 5208,
+  "best": 5208
+ },
+ {
+  "round": 1,
+  "v": "sl3",
+  "sc": "plan",
+  "cost": 4705,
+  "best": 4627
+ },
+ {
+  "round": 1,
+  "v": "sl5",
+  "sc": "plan",
+  "cost": 4928,
+  "best": 4855
+ },
+ {
+  "round": 1,
+  "v": "sl7",
+  "sc": "plan",
+  "cost": 4983,
+  "best": 4837
+ },
+ {
+  "round": 1,
+  "v": "pd5",
+  "sc": "plan",
+  "cost": 5219,
+  "best": 5219
+ },
+ {
+  "round": 1,
+  "v": "pd10",
+  "sc": "plan",
+  "cost": 4743,
+  "best": 4743
+ },
+ {
+  "round": 2,
+  "v": "sl3",
+  "sc": "plan",
+  "cost": 4495,
+  "best": 4495
+ },
+ {
+  "round": 2,
+  "v": "sl5",
+  "sc": "plan",
+  "cost": 4870,
+  "best": 4855
+ },
+ {
+  "round": 2,
+  "v": "sl7",
+  "sc": "plan",
+  "cost": 4844,
+  "best": 4837
+ },
+ {
+  "round": 2,
+  "v": "pd5",
+  "sc": "plan",
+  "cost": 4985,
+  "best": 4985
+ },
+ {
+  "round": 2,
+  "v": "pd10",
+  "sc": "plan",
+  "cost": 4962,
+  "best": 4743
+ },
+ {
+  "round": 3,
+  "v": "sl3",
+  "sc": "plan",
+  "cost": 4563,
+  "best": 4495
+ },
+ {
+  "round": 3,
+  "v": "pd5",
+  "sc": "plan",
+  "cost": 4898,
+  "best": 4898
+ },
+ {
+  "round": 3,
+  "v": "pd10",
+  "sc": "plan",
+  "cost": 4811,
+  "best": 4743
+ }
+]

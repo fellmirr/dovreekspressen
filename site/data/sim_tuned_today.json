@@ -1,0 +1,26 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "today": {
+    "opts": {},
+    "reg": {
+      "reN": 0.0,
+      "reS": 0.0,
+      "regN": 0.0,
+      "regS": 0.0
+    },
+    "shift": {
+      "Godstog Alnabru 04:40": 40.0,
+      "Godstog Alnabru 11:10": -20.0,
+      "Godstog Alnabru 17:15": 15.0,
+      "Godstog Alnabru 18:25": 70.0,
+      "Godstog Alnabru 19:35": 10.0,
+      "Godstog Alnabru 20:45": -25.0,
+      "Godstog Heggstadmoen 06:20": 50.0,
+      "Godstog Heggstadmoen 12:40": -5.0,
+      "Godstog Heggstadmoen 16:35": 25.0,
+      "Godstog Heggstadmoen 18:55": 35.0,
+      "Godstog Heggstadmoen 20:05": 15.0,
+      "Godstog Heggstadmoen 21:15": 20.0
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "roros2": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } }, "rorosFreight": 2 }, "max": 2, "sc": ["plan"] },
+ "roros4": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } }, "rorosFreight": 4 }, "max": 2, "sc": ["plan"] },
+ "reCut15": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } }, "reCutNear": 15 }, "max": 2, "sc": ["plan"] },
+ "frWide": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } }, "freightWide": true }, "max": 2, "sc": ["plan"] }
+}

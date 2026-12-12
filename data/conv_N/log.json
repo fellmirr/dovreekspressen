@@ -1,0 +1,44 @@
+[
+ {
+  "round": 0,
+  "v": "reBuf",
+  "sc": "ref",
+  "cost": 5031,
+  "best": 5031
+ },
+ {
+  "round": 0,
+  "v": "reBuf",
+  "sc": "plan",
+  "cost": 6047,
+  "best": 6047
+ },
+ {
+  "round": 0,
+  "v": "reBufPlan",
+  "sc": "plan",
+  "cost": 6047,
+  "best": 6047
+ },
+ {
+  "round": 1,
+  "v": "reBuf",
+  "sc": "ref",
+  "cost": 5086,
+  "best": 5031
+ },
+ {
+  "round": 1,
+  "v": "reBuf",
+  "sc": "plan",
+  "cost": 6416,
+  "best": 6047
+ },
+ {
+  "round": 1,
+  "v": "reBufPlan",
+  "sc": "plan",
+  "cost": 6416,
+  "best": 6047
+ }
+]

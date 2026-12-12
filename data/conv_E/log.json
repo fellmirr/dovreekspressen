@@ -1,0 +1,58 @@
+[
+ {
+  "round": 0,
+  "v": "moveRE",
+  "sc": "ref",
+  "cost": 4911,
+  "best": 4911
+ },
+ {
+  "round": 0,
+  "v": "moveRE",
+  "sc": "plan",
+  "cost": 6022,
+  "best": 6022
+ },
+ {
+  "round": 0,
+  "v": "siHL",
+  "sc": "plan",
+  "cost": 5970,
+  "best": 5970
+ },
+ {
+  "round": 0,
+  "v": "moveREsi",
+  "sc": "plan",
+  "cost": 5660,
+  "best": 5660
+ },
+ {
+  "round": 1,
+  "v": "moveRE",
+  "sc": "ref",
+  "cost": 5063,
+  "best": 4911
+ },
+ {
+  "round": 1,
+  "v": "moveRE",
+  "sc": "plan",
+  "cost": 6262,
+  "best": 6022
+ },
+ {
+  "round": 1,
+  "v": "siHL",
+  "sc": "plan",
+  "cost": 6601,
+  "best": 5970
+ },
+ {
+  "round": 1,
+  "v": "moveREsi",
+  "sc": "plan",
+  "cost": 6119,
+  "best": 5660
+ }
+]

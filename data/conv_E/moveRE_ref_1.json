@@ -1,0 +1,62 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "ref": {
+    "opts": {
+      "moveRE": true
+    },
+    "reg": {
+      "reN": 39.0,
+      "reS": 54.0,
+      "regN": 52.0,
+      "regS": 51.0
+    },
+    "shift": {
+      "F6 Oslo S 10:02": -5.0,
+      "F6 Oslo S 22:50": 5.0,
+      "F6 Trondheim S 08:17": -2.0,
+      "F6 Trondheim S 09:52": -5.0,
+      "F6 Trondheim S 13:06": -3.0,
+      "F6 Trondheim S 15:27": 3.0,
+      "F6 Trondheim S 23:17": -2.0,
+      "Godstog Alnabru 04:40": -10.0,
+      "Godstog Alnabru 11:10": -40.0,
+      "Godstog Alnabru 17:15": -20.0,
+      "Godstog Alnabru 18:25": 15.0,
+      "Godstog Alnabru 19:35": 15.0,
+      "Godstog Alnabru 20:45": -20.0,
+      "Godstog Heggstadmoen 12:40": -40.0,
+      "RE10 Lillehammer 05:54": -2.0,
+      "RE10 Lillehammer 06:54": 1.0,
+      "RE10 Lillehammer 07:54": -1.0,
+      "RE10 Lillehammer 08:54": 2.0,
+      "RE10 Lillehammer 09:54": 6.0,
+      "RE10 Lillehammer 10:54": 3.0,
+      "RE10 Lillehammer 11:54": 5.0,
+      "RE10 Lillehammer 12:54": 7.0,
+      "RE10 Lillehammer 13:54": 1.0,
+      "RE10 Lillehammer 14:54": -3.0,
+      "RE10 Lillehammer 15:54": -4.0,
+      "RE10 Lillehammer 17:54": 2.0,
+      "RE10 Lillehammer 18:54": 5.0,
+      "RE10 Lillehammer 19:54": 1.0,
+      "RE10 Lillehammer 20:54": 5.0,
+      "RE10 Oslo S 05:39": -6.0,
+      "RE10 Oslo S 06:39": -2.0,
+      "RE10 Oslo S 07:39": 2.0,
+      "RE10 Oslo S 08:39": -1.0,
+      "RE10 Oslo S 09:39": 1.0,
+      "RE10 Oslo S 10:39": -5.0,
+      "RE10 Oslo S 11:39": 3.0,
+      "RE10 Oslo S 13:39": -5.0,
+      "RE10 Oslo S 14:39": -2.0,
+      "RE10 Oslo S 15:39": -6.0,
+      "RE10 Oslo S 16:39": 1.0,
+      "RE10 Oslo S 17:39": 6.0,
+      "RE10 Oslo S 18:39": 3.0,
+      "RE10 Oslo S 19:39": 5.0,
+      "RE10 Oslo S 20:39": 3.0,
+      "RE10 Oslo S 21:39": -1.0,
+      "RE10 Oslo S 22:39": 10.0
+    }
+  }
+}

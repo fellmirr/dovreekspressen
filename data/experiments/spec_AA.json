@@ -1,0 +1,6 @@
+{
+ "uten": { "opts": {}, "max": 2, "sc": ["plan"] },
+ "d20": { "opts": { "prioDrop": 20 }, "max": 2, "sc": ["plan"] },
+ "dHMo": { "opts": { "dbl": [["Hamar", "Moelv"]], "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 2, "sc": ["plan"] },
+ "dHL": { "opts": { "dbl": [["Hamar", "Lillehammer"]], "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 2, "sc": ["plan"] }
+}

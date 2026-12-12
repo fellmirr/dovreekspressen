@@ -1,0 +1,8 @@
+{
+ "moveRE|ref": "data/conv_E/moveRE_ref_0.json",
+ "moveRE|plan": "data/conv_E/moveRE_plan_0.json",
+ "siHL|plan": "data/conv_E/siHL_plan_0.json",
+ "moveREsi|plan": "data/conv_E/moveREsi_plan_0.json",
+ "base|ref": "data/r_base.json",
+ "moveREsi|ref": "data/conv_E/moveRE_ref_0.json"
+}

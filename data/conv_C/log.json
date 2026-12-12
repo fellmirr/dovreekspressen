@@ -1,0 +1,44 @@
+[
+ {
+  "round": 0,
+  "v": "loopsOHO",
+  "sc": "plan",
+  "cost": 6360,
+  "best": 6360
+ },
+ {
+  "round": 0,
+  "v": "loopsDKB",
+  "sc": "plan",
+  "cost": 6200,
+  "best": 6200
+ },
+ {
+  "round": 0,
+  "v": "loopsDUH",
+  "sc": "plan",
+  "cost": 5964,
+  "best": 5964
+ },
+ {
+  "round": 1,
+  "v": "loopsOHO",
+  "sc": "plan",
+  "cost": 6948,
+  "best": 6360
+ },
+ {
+  "round": 1,
+  "v": "loopsDKB",
+  "sc": "plan",
+  "cost": 6375,
+  "best": 6200
+ },
+ {
+  "round": 1,
+  "v": "loopsDUH",
+  "sc": "plan",
+  "cost": 6278,
+  "best": 5964
+ }
+]

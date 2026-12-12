@@ -1,0 +1,4 @@
+{
+ "wide": { "opts": { "planSimEntry": false, "optWide": true }, "max": 4 },
+ "takt": { "opts": { "planSimEntry": false, "optWide": true, "expTakt": true }, "max": 4, "sc": ["plan"] }
+}

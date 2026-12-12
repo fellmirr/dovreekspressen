@@ -1,0 +1,6 @@
+{
+ "dRM": { "opts": { "prioDrop": 20, "dbl": [["Rudshøgda", "Moelv"]] }, "max": 2, "sc": ["plan"] },
+ "dBM": { "opts": { "prioDrop": 20, "dbl": [["Brumunddal", "Moelv"]] }, "max": 2, "sc": ["plan"] },
+ "dHL": { "opts": { "prioDrop": 20, "dbl": [["Hamar", "Lillehammer"]] }, "max": 2, "sc": ["plan"] },
+ "dST": { "opts": { "prioDrop": 20, "dbl": [["Støren", "Trondheim S"]] }, "max": 2, "sc": ["plan"] }
+}

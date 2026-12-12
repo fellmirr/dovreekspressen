@@ -1,0 +1,46 @@
+{
+ "note": "Generert av scripts/optimize_regional.js. reg: minutt-forskyvning for regiontog hver halvtime; shift: minutter F6/nattog/ekspress er flyttet.",
+ "ref": {
+  "reg": {
+   "reN": 55,
+   "reS": 0,
+   "regN": 59,
+   "regS": 47
+  },
+  "shift": {
+   "F6 Trondheim S 23:17": 5,
+   "F6 Oslo S 08:02": -10,
+   "F6 Oslo S 10:02": 15,
+   "F6 Trondheim S 05:55": 5,
+   "F6 Trondheim S 08:17": -5,
+   "F6 Oslo S 14:02": 15,
+   "F6 Oslo S 16:02": 10,
+   "F6 Trondheim S 13:06": -20,
+   "F6 Oslo S 18:02": -5,
+   "F6 Trondheim S 15:27": -20,
+   "F6 Oslo S 22:50": 5,
+   "F6 Trondheim S 09:52": 10
+  }
+ },
+ "plan": {
+  "reg": {
+   "reN": 56,
+   "reS": 50,
+   "regN": 58,
+   "regS": 45
+  },
+  "shift": {
+   "F6 Oslo S 22:50": 5,
+   "F6 Trondheim S 23:17": -20,
+   "F6 Oslo S 08:02": -5,
+   "F6 Trondheim S 13:06": 10,
+   "F6 Oslo S 18:02": 5,
+   "Ekspress Oslo S 11:31": -6,
+   "Ekspress Oslo S 16:59": -4,
+   "Ekspress Trondheim S 06:59": -4,
+   "Ekspress Trondheim S 12:21": -2,
+   "F6 Trondheim S 09:52": -5,
+   "Ekspress Trondheim S 17:51": -4
+  }
+ }
+}

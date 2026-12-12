@@ -1,0 +1,83 @@
+{
+  "note": "Generert av railsim-rs (optimize). reg: minutt for regiontogene; shift: minutter F6/nattog/ekspress/godstog er flyttet; opts: infrastrukturen ruteplanen er optimert for.",
+  "plan": {
+    "opts": {
+      "expYield": {
+        "f6": 5,
+        "night": 5,
+        "re": 5,
+        "reg": 5
+      },
+      "moveRE": true,
+      "prioDrop": 20,
+      "simEntry": [
+        "Jessnes",
+        "Brumunddal",
+        "Moelv",
+        "Brøttum",
+        "Bergseng",
+        "Dallerud"
+      ]
+    },
+    "reg": {
+      "reN": 54.0,
+      "reS": 23.0,
+      "regN": 53.0,
+      "regS": 33.0
+    },
+    "shift": {
+      "Ekspress Oslo S 06:08": -1.0,
+      "Ekspress Oslo S 11:31": 6.0,
+      "Ekspress Oslo S 16:59": -2.0,
+      "Ekspress Trondheim S 06:59": -1.0,
+      "Ekspress Trondheim S 17:51": 1.0,
+      "F6 Oslo S 08:02": 6.0,
+      "F6 Oslo S 18:02": 10.0,
+      "F6 Oslo S 22:50": 22.0,
+      "F6 Trondheim S 13:06": 10.0,
+      "F6 Trondheim S 15:27": -4.0,
+      "F6 Trondheim S 23:17": 10.0,
+      "Godstog Alnabru 04:40": 5.0,
+      "Godstog Alnabru 17:15": -5.0,
+      "Godstog Alnabru 19:35": -30.0,
+      "Godstog Alnabru 20:45": 20.0,
+      "Godstog Alnabru 21:55": 10.0,
+      "Godstog Heggstadmoen 16:35": -40.0,
+      "Godstog Heggstadmoen 18:55": 25.0,
+      "Godstog Heggstadmoen 21:15": -60.0,
+      "RE10 Lillehammer 05:23": 7.0,
+      "RE10 Lillehammer 06:23": -1.0,
+      "RE10 Lillehammer 07:23": -9.0,
+      "RE10 Lillehammer 08:23": -9.0,
+      "RE10 Lillehammer 09:23": 4.0,
+      "RE10 Lillehammer 10:23": -9.0,
+      "RE10 Lillehammer 11:23": -1.0,
+      "RE10 Lillehammer 13:23": 1.0,
+      "RE10 Lillehammer 14:23": 2.0,
+      "RE10 Lillehammer 15:23": 1.0,
+      "RE10 Lillehammer 16:23": 7.0,
+      "RE10 Lillehammer 17:23": -3.0,
+      "RE10 Lillehammer 18:23": 1.0,
+      "RE10 Lillehammer 19:23": 8.0,
+      "RE10 Lillehammer 20:23": -1.0,
+      "RE10 Lillehammer 21:23": -4.0,
+      "RE10 Lillehammer 22:23": -1.0,
+      "RE10 Oslo S 05:54": -2.0,
+      "RE10 Oslo S 06:54": 6.0,
+      "RE10 Oslo S 07:54": 10.0,
+      "RE10 Oslo S 08:54": 7.0,
+      "RE10 Oslo S 09:54": 5.0,
+      "RE10 Oslo S 10:54": -3.0,
+      "RE10 Oslo S 11:54": 5.0,
+      "RE10 Oslo S 12:54": 2.0,
+      "RE10 Oslo S 14:54": 5.0,
+      "RE10 Oslo S 15:54": -9.0,
+      "RE10 Oslo S 17:54": 1.0,
+      "RE10 Oslo S 18:54": 9.0,
+      "RE10 Oslo S 19:54": 9.0,
+      "RE10 Oslo S 20:54": 4.0,
+      "RE10 Oslo S 21:54": -1.0,
+      "RE10 Oslo S 22:54": -3.0
+    }
+  }
+}

@@ -1,0 +1,2976 @@
+[
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7355555555555555,
+      "freight": 0.6357142857142857,
+      "night": 0.9616666666666667,
+      "re": 0.8842129629629629,
+      "reg": 0.8417094017094017
+    },
+    "ci95": 0.0037126517387698296,
+    "delay": {
+      "exp": 2.778888549231697,
+      "f6": 6.088296571205777,
+      "freight": 15.428350094399896,
+      "night": 0.697659497735162,
+      "re": 2.0932720931410205,
+      "reg": 2.5112796227419976
+    },
+    "diff": -0.017717805881762506,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "ingen tiltak",
+    "pax": 0.8584756097560976,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.60169811803545,
+      "night": 1.3911223983394905,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8622222222222222,
+      "f6": 0.6927777777777778,
+      "freight": 0.5516666666666666,
+      "night": 0.9616666666666667,
+      "re": 0.8780092592592592,
+      "reg": 0.8155128205128205
+    },
+    "ci95": 0.003638460994179392,
+    "delay": {
+      "exp": 2.77688553735458,
+      "f6": 6.830718616991511,
+      "freight": 18.55478663385613,
+      "night": 0.6826618025454483,
+      "re": 2.2138809223527947,
+      "reg": 2.839927851170457
+    },
+    "diff": -0.03590886279233163,
+    "expTime": 333.58273209507274,
+    "f6Time": 408.40474685758727,
+    "gap": 1.49023266368431,
+    "infra": {
+      "addTrack": [
+        "Hovin"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Hovin",
+    "pax": 0.8419512195121951,
+    "plan": {},
+    "ref": 0.8778600823045267,
+    "refDelay": {
+      "f6": 3.4239988884135117,
+      "freight": 16.646959856865795,
+      "night": 1.022909393910577,
+      "re": 1.9413174221456901,
+      "reg": 2.038045254123957
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Hovin"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 22:50": 24.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 08:17": -5.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": 27.0,
+        "F6 Trondheim S 15:27": 2.0,
+        "F6 Trondheim S 23:17": 7.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -40.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Hovin"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 4.0,
+        "regS": 43.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 8.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "Ekspress Trondheim S 12:21": -1.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 14:02": -2.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 32.0,
+        "F6 Trondheim S 09:52": 19.0,
+        "F6 Trondheim S 13:06": -18.0,
+        "F6 Trondheim S 15:27": -5.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -80.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 50.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 25.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 30.0,
+        "Godstog Heggstadmoen 06:20": -80.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -40.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7355555555555555,
+      "freight": 0.6359523809523809,
+      "night": 0.9616666666666667,
+      "re": 0.8842129629629629,
+      "reg": 0.8416239316239317
+    },
+    "ci95": 0.0037532104703325822,
+    "delay": {
+      "exp": 2.779977857863011,
+      "f6": 6.088547705848861,
+      "freight": 15.414396285876883,
+      "night": 0.697659497735162,
+      "re": 2.0935672899243496,
+      "reg": 2.5091694167633793
+    },
+    "diff": -0.017614423366455887,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Lundamo"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Lundamo",
+    "pax": 0.8584349593495935,
+    "plan": {},
+    "ref": 0.8760493827160494,
+    "refDelay": {
+      "f6": 3.3473943092092697,
+      "freight": 19.67429227067678,
+      "night": 0.9765369866881717,
+      "re": 1.9447439422474155,
+      "reg": 2.03110808533791
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Lundamo"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 18:02": -2.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": 12.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 25.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Alnabru 21:55": 5.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Lundamo"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7583333333333333,
+      "freight": 0.6073809523809524,
+      "night": 0.9633333333333334,
+      "re": 0.8853240740740741,
+      "reg": 0.8400854700854701
+    },
+    "ci95": 0.0036384297445488174,
+    "delay": {
+      "exp": 2.8046088805734946,
+      "f6": 5.9716579472038935,
+      "freight": 16.9938206626776,
+      "night": 0.66387544712558,
+      "re": 2.0993993347112356,
+      "reg": 2.5202831936130594
+    },
+    "diff": -0.013362691960252929,
+    "expTime": 333.00539482530553,
+    "f6Time": 406.2702886907221,
+    "gap": 1.581144377468263,
+    "infra": {
+      "addTrack": [
+        "Søberg"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Søberg",
+    "pax": 0.8590447154471544,
+    "plan": {},
+    "ref": 0.8724074074074074,
+    "refDelay": {
+      "f6": 3.1701010251855304,
+      "freight": 19.353106067293403,
+      "night": 1.7169945380378828,
+      "re": 1.955524449304535,
+      "reg": 2.1898969155828043
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Søberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 57.0,
+        "reS": 12.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 14:02": -7.0,
+        "F6 Oslo S 18:02": 6.0,
+        "F6 Oslo S 22:50": 40.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 9.0,
+        "F6 Trondheim S 23:17": 12.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -10.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 25.0,
+        "Godstog Alnabru 20:45": 80.0,
+        "Godstog Alnabru 21:55": 5.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -20.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Søberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 3.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 32.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 38.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 40.0,
+        "Godstog Alnabru 18:25": 35.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 25.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7433333333333333,
+      "freight": 0.6390476190476191,
+      "night": 0.9633333333333334,
+      "re": 0.8842129629629629,
+      "reg": 0.8420940170940171
+    },
+    "ci95": 0.00369021449308157,
+    "delay": {
+      "exp": 2.7793445634454534,
+      "f6": 5.904568592950579,
+      "freight": 15.401297848118569,
+      "night": 0.6783002190650018,
+      "re": 2.0932573037780333,
+      "reg": 2.5061681094703023
+    },
+    "diff": -0.01720942487202649,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Berkåk"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Berkåk",
+    "pax": 0.8589634146341464,
+    "plan": {},
+    "ref": 0.8761728395061729,
+    "refDelay": {
+      "f6": 3.8095937537274787,
+      "freight": 16.590101454598546,
+      "night": 1.4365315308073259,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Berkåk"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Berkåk"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7355555555555555,
+      "freight": 0.6359523809523809,
+      "night": 0.9616666666666667,
+      "re": 0.8842129629629629,
+      "reg": 0.8417521367521368
+    },
+    "ci95": 0.0037094931599051264,
+    "delay": {
+      "exp": 2.778888549231697,
+      "f6": 6.071978632803707,
+      "freight": 15.420185839286626,
+      "night": 0.697659497735162,
+      "re": 2.0932720931410205,
+      "reg": 2.510549949562179
+    },
+    "diff": -0.01769748067851047,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Ulsberg"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Ulsberg",
+    "pax": 0.8584959349593496,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.60169811803545,
+      "night": 1.3911223983394905,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Ulsberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Ulsberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7394444444444445,
+      "freight": 0.6357142857142857,
+      "night": 0.9616666666666667,
+      "re": 0.8842129629629629,
+      "reg": 0.8420940170940171
+    },
+    "ci95": 0.0036318858112240056,
+    "delay": {
+      "exp": 2.7791593516864204,
+      "f6": 6.000632892647422,
+      "freight": 15.528892535436997,
+      "night": 0.697659497735162,
+      "re": 2.0932925891753817,
+      "reg": 2.507345091148565
+    },
+    "diff": -0.019841162300511903,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Fagerhaug"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Fagerhaug",
+    "pax": 0.85880081300813,
+    "plan": {},
+    "ref": 0.878641975308642,
+    "refDelay": {
+      "f6": 3.544534264763371,
+      "freight": 16.4788227825027,
+      "night": 1.2985871556732154,
+      "re": 1.9606980550178432,
+      "reg": 1.9951437176313656
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Fagerhaug"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -40.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Fagerhaug"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.855,
+      "f6": 0.74,
+      "freight": 0.6035714285714285,
+      "night": 0.96,
+      "re": 0.8844907407407407,
+      "reg": 0.8411965811965813
+    },
+    "ci95": 0.003645173604483222,
+    "delay": {
+      "exp": 2.7833203066363046,
+      "f6": 6.302905885123458,
+      "freight": 16.061545710919432,
+      "night": 0.7306545177587664,
+      "re": 2.0898587667513207,
+      "reg": 2.5137824524658607
+    },
+    "diff": -0.02026899528254543,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Drivstua"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Drivstua",
+    "pax": 0.8584552845528455,
+    "plan": {},
+    "ref": 0.8787242798353909,
+    "refDelay": {
+      "f6": 3.514925844966195,
+      "freight": 16.15454223790746,
+      "night": 1.0892202979105032,
+      "re": 1.9606973104981822,
+      "reg": 1.991518249723944
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Drivstua"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -10.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Drivstua"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7355555555555555,
+      "freight": 0.6357142857142857,
+      "night": 0.9616666666666667,
+      "re": 0.8842129629629629,
+      "reg": 0.8417094017094017
+    },
+    "ci95": 0.0037126517387698296,
+    "delay": {
+      "exp": 2.778888549231697,
+      "f6": 6.088296571205777,
+      "freight": 15.428350094399896,
+      "night": 0.697659497735162,
+      "re": 2.0932720931410205,
+      "reg": 2.5112796227419976
+    },
+    "diff": -0.017717805881762506,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Kongsvoll"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Kongsvoll",
+    "pax": 0.8584756097560976,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.60169811803545,
+      "night": 1.3911223983394905,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Kongsvoll"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Kongsvoll"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8594444444444445,
+      "f6": 0.7411111111111112,
+      "freight": 0.6397619047619048,
+      "night": 0.9616666666666667,
+      "re": 0.8836111111111111,
+      "reg": 0.8400427350427351
+    },
+    "ci95": 0.0036476080510286072,
+    "delay": {
+      "exp": 2.762962325815791,
+      "f6": 5.918068372995567,
+      "freight": 14.751917093452242,
+      "night": 0.7082038073848647,
+      "re": 2.102921330305587,
+      "reg": 2.5056199214776123
+    },
+    "diff": -0.0240256448860785,
+    "expTime": 333.03441965146635,
+    "f6Time": 405.5917236575471,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Hjerkinn"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Hjerkinn",
+    "pax": 0.8577439024390244,
+    "plan": {},
+    "ref": 0.8817695473251029,
+    "refDelay": {
+      "f6": 3.3087498431703897,
+      "freight": 19.062974611149517,
+      "night": 0.8361689150654198,
+      "re": 1.9028721390624357,
+      "reg": 1.9380706236579412
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Hjerkinn"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -20.0,
+        "F6 Oslo S 18:02": -2.0,
+        "F6 Oslo S 22:50": 25.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": 5.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 25.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Hjerkinn"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 12.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 36.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -75.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7355555555555555,
+      "freight": 0.6357142857142857,
+      "night": 0.9616666666666667,
+      "re": 0.8842129629629629,
+      "reg": 0.8417094017094017
+    },
+    "ci95": 0.0037126517387698296,
+    "delay": {
+      "exp": 2.778888549231697,
+      "f6": 6.088296571205777,
+      "freight": 15.428350094399896,
+      "night": 0.697659497735162,
+      "re": 2.0932720931410205,
+      "reg": 2.5112796227419976
+    },
+    "diff": -0.017717805881762506,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Losna"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Losna",
+    "pax": 0.8584756097560976,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.60169811803545,
+      "night": 1.3911223983394905,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Losna"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Losna"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8555555555555555,
+      "f6": 0.7361111111111112,
+      "freight": 0.6357142857142857,
+      "night": 0.9616666666666667,
+      "re": 0.8840740740740741,
+      "reg": 0.8417948717948718
+    },
+    "ci95": 0.003712355217933173,
+    "delay": {
+      "exp": 2.783061332463663,
+      "f6": 6.0836508111942456,
+      "freight": 15.398227623378412,
+      "night": 0.697659497735162,
+      "re": 2.0951493046170553,
+      "reg": 2.5107267937066853
+    },
+    "diff": -0.017738131085014538,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Fåberg"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Fåberg",
+    "pax": 0.8584552845528455,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.600169334230348,
+      "night": 1.3916850462756178,
+      "re": 1.9608438574651108,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Fåberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Fåberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8583333333333333,
+      "f6": 0.7394444444444445,
+      "freight": 0.6257142857142857,
+      "night": 0.9633333333333334,
+      "re": 0.8844444444444445,
+      "reg": 0.841965811965812
+    },
+    "ci95": 0.0036661453502216303,
+    "delay": {
+      "exp": 2.7592800641366324,
+      "f6": 5.9648200586357625,
+      "freight": 16.097166950957604,
+      "night": 0.6865760213926221,
+      "re": 2.0841368788091295,
+      "reg": 2.5057577201816503
+    },
+    "diff": -0.018176252132891695,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Brøttum"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Brøttum",
+    "pax": 0.8589430894308943,
+    "plan": {},
+    "ref": 0.877119341563786,
+    "refDelay": {
+      "f6": 3.7652203878775308,
+      "freight": 16.5283898493297,
+      "night": 1.3029890834802962,
+      "re": 1.9167523348086866,
+      "reg": 2.039136441643762
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Brøttum"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -8.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 15.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Brøttum"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 32.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -80.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7411111111111112,
+      "freight": 0.5083333333333333,
+      "night": 0.9633333333333334,
+      "re": 0.8866666666666667,
+      "reg": 0.8415811965811966
+    },
+    "ci95": 0.0035684213223248643,
+    "delay": {
+      "exp": 2.799938949526115,
+      "f6": 5.904310122116067,
+      "freight": 20.905631570756935,
+      "night": 0.6928579943918214,
+      "re": 2.036375584101701,
+      "reg": 2.5095754398587977
+    },
+    "diff": -0.017115828565693065,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Moelv"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Moelv",
+    "pax": 0.8597154471544716,
+    "plan": {},
+    "ref": 0.8768312757201646,
+    "refDelay": {
+      "f6": 3.8738348189247955,
+      "freight": 19.188578483965035,
+      "night": 1.208602198881465,
+      "re": 1.909666798866709,
+      "reg": 2.037560171725208
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Moelv"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 8.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 12.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -5.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 40.0,
+        "Godstog Alnabru 19:35": 35.0,
+        "Godstog Alnabru 20:45": -5.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Moelv"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 32.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 80.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -80.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8572222222222222,
+      "f6": 0.7361111111111112,
+      "freight": 0.6371428571428571,
+      "night": 0.9616666666666667,
+      "re": 0.8842592592592593,
+      "reg": 0.8415384615384616
+    },
+    "ci95": 0.0034798697542514382,
+    "delay": {
+      "exp": 2.788652785994492,
+      "f6": 5.91373804189102,
+      "freight": 15.833214940059523,
+      "night": 0.7011571788252331,
+      "re": 2.0987970235487694,
+      "reg": 2.50991445591757
+    },
+    "diff": -0.020001756499046473,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Rudshøgda"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Rudshøgda",
+    "pax": 0.8584756097560976,
+    "plan": {},
+    "ref": 0.878477366255144,
+    "refDelay": {
+      "f6": 3.4856647662701095,
+      "freight": 16.608254562301475,
+      "night": 1.2271476989115948,
+      "re": 2.0014260862145563,
+      "reg": 1.93293290819548
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Rudshøgda"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -18.0,
+        "F6 Oslo S 10:02": -2.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 8.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -20.0,
+        "Godstog Alnabru 17:15": 55.0,
+        "Godstog Alnabru 18:25": 15.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -40.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Rudshøgda"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 36.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 35.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8555555555555555,
+      "f6": 0.7361111111111112,
+      "freight": 0.6361904761904762,
+      "night": 0.9616666666666667,
+      "re": 0.8843055555555556,
+      "reg": 0.8417094017094017
+    },
+    "ci95": 0.003707597894523214,
+    "delay": {
+      "exp": 2.7829238695441583,
+      "f6": 6.097683282677088,
+      "freight": 15.424057132500012,
+      "night": 0.697659497735162,
+      "re": 2.0923898799150673,
+      "reg": 2.511424818410425
+    },
+    "diff": -0.01767715547525844,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Ringebu"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Ringebu",
+    "pax": 0.8585162601626016,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.60169811803545,
+      "night": 1.3911223983394905,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Ringebu"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Ringebu"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7366666666666667,
+      "freight": 0.6404761904761904,
+      "night": 0.9616666666666667,
+      "re": 0.8841666666666667,
+      "reg": 0.8405982905982906
+    },
+    "ci95": 0.00376128011198611,
+    "delay": {
+      "exp": 2.7743876461851564,
+      "f6": 6.070267938641884,
+      "freight": 15.158304139618425,
+      "night": 0.6837991555005146,
+      "re": 2.0948125905880404,
+      "reg": 2.53028409502728
+    },
+    "diff": -0.01822593596306333,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.6036539062643,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "addTrack": [
+        "Vinstra"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "+1 spor Vinstra",
+    "pax": 0.8579674796747967,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.60169811803545,
+      "night": 1.3911223983394905,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "addTrack": [
+          "Vinstra"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "addTrack": [
+          "Vinstra"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8633333333333333,
+      "f6": 0.7672222222222222,
+      "freight": 0.5883333333333334,
+      "night": 0.96,
+      "re": 0.8840277777777777,
+      "reg": 0.8393589743589743
+    },
+    "ci95": 0.003626044386986798,
+    "delay": {
+      "exp": 2.7144644331152783,
+      "f6": 5.374383479202863,
+      "freight": 16.33731594439212,
+      "night": 0.7656749075073299,
+      "re": 2.1042132413278916,
+      "reg": 2.5227817448251066
+    },
+    "diff": -0.02004541804677306,
+    "expTime": 333.0820838008983,
+    "f6Time": 405.5917236575471,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "extend": [
+        "Kongsvoll"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "langt spor Kongsvoll",
+    "pax": 0.8586788617886179,
+    "plan": {},
+    "ref": 0.8787242798353909,
+    "refDelay": {
+      "f6": 3.0584889750459667,
+      "freight": 17.06978198420423,
+      "night": 0.8770868254530558,
+      "re": 1.935742663195707,
+      "reg": 1.9900408615644516
+    },
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Kongsvoll"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 18:02": -2.0,
+        "F6 Oslo S 22:50": 20.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 12.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": 5.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": 5.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "extend": [
+          "Kongsvoll"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 12.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 13.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -75.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8594444444444445,
+      "f6": 0.7227777777777777,
+      "freight": 0.5464285714285714,
+      "night": 0.96,
+      "re": 0.8816666666666667,
+      "reg": 0.8372222222222222
+    },
+    "ci95": 0.0036372353397415478,
+    "delay": {
+      "exp": 2.758331942960559,
+      "f6": 5.954318635843172,
+      "freight": 17.887534953956227,
+      "night": 0.7647030425132524,
+      "re": 2.1217163918141604,
+      "reg": 2.53121777483094
+    },
+    "diff": -0.025039395764328013,
+    "expTime": 333.03441965146635,
+    "f6Time": 405.61340556772865,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "extend": [
+        "Ulsberg"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "langt spor Ulsberg",
+    "pax": 0.8548577235772358,
+    "plan": {},
+    "ref": 0.8798971193415638,
+    "refDelay": {
+      "f6": 3.1602422713403575,
+      "freight": 18.671214632490198,
+      "night": 0.8806621676302359,
+      "re": 1.987519279302186,
+      "reg": 1.9794522105485641
+    },
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Ulsberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -18.0,
+        "F6 Oslo S 14:02": 2.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 19.0,
+        "F6 Trondheim S 23:17": 12.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 60.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -40.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "extend": [
+          "Ulsberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 12.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 40.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -75.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 25.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 85.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8588888888888889,
+      "f6": 0.7577777777777778,
+      "freight": 0.6216666666666667,
+      "night": 0.96,
+      "re": 0.8875,
+      "reg": 0.8345299145299145
+    },
+    "ci95": 0.003684156298977038,
+    "delay": {
+      "exp": 2.769792986909504,
+      "f6": 5.900286585573287,
+      "freight": 17.308757819851625,
+      "night": 0.808440947813488,
+      "re": 2.0662655477419496,
+      "reg": 2.657861393333098
+    },
+    "diff": 0.004229649703904446,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.13318082307006,
+    "gap": 1.3687945978398943,
+    "infra": {
+      "extend": [
+        "Soknedal"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "langt spor Soknedal",
+    "pax": 0.8573983739837399,
+    "plan": {},
+    "ref": 0.8531687242798354,
+    "refDelay": {
+      "f6": 3.6192191991979894,
+      "freight": 21.408898036715936,
+      "night": 0.8482764914939928,
+      "re": 2.085187595293635,
+      "reg": 2.776068910246703
+    },
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Soknedal"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 6.0,
+        "reS": 25.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -5.0,
+        "F6 Oslo S 10:02": 7.0,
+        "F6 Oslo S 14:02": 2.0,
+        "F6 Oslo S 18:02": -2.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 17.0,
+        "F6 Trondheim S 08:17": 10.0,
+        "F6 Trondheim S 09:52": 10.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 13.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": 5.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 40.0,
+        "Godstog Alnabru 19:35": 50.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "extend": [
+          "Soknedal"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 33.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 80.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 25.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -80.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": 5.0,
+        "Godstog Heggstadmoen 20:05": -65.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8311111111111111,
+      "f6": 0.7677777777777778,
+      "freight": 0.5088095238095238,
+      "night": 0.9633333333333334,
+      "re": 0.8735648148148148,
+      "reg": 0.8374358974358974
+    },
+    "ci95": 0.0037719961898289647,
+    "delay": {
+      "exp": 3.100028872674406,
+      "f6": 5.772616956085043,
+      "freight": 19.83112493005701,
+      "night": 0.6669865408734559,
+      "re": 2.217525028155986,
+      "reg": 2.5370153252884395
+    },
+    "diff": -0.023440981632038546,
+    "expTime": 332.70108631813304,
+    "f6Time": 406.7800403521864,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "extend": [
+        "Ringebu"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "langt spor Ringebu",
+    "pax": 0.8520528455284553,
+    "plan": {},
+    "ref": 0.8754938271604938,
+    "refDelay": {
+      "f6": 3.7018996685916488,
+      "freight": 16.69926950766702,
+      "night": 1.112698411786236,
+      "re": 1.956711741074174,
+      "reg": 2.0493422863601936
+    },
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Ringebu"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 12.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 10.0,
+        "F6 Trondheim S 08:17": -2.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 15.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -20.0,
+        "Godstog Alnabru 11:10": -5.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 5.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "extend": [
+          "Ringebu"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 18.0,
+        "reS": 20.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 12.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -15.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -18.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 38.0,
+        "Godstog Alnabru 04:40": -75.0,
+        "Godstog Alnabru 11:10": 20.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 80.0,
+        "Godstog Alnabru 19:35": -10.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Alnabru 21:55": 15.0,
+        "Godstog Heggstadmoen 06:20": -80.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7683333333333333,
+      "freight": 0.5845238095238096,
+      "night": 0.9616666666666667,
+      "re": 0.887175925925926,
+      "reg": 0.8406410256410256
+    },
+    "ci95": 0.0036998195035950515,
+    "delay": {
+      "exp": 2.7772040636928987,
+      "f6": 5.928729728405318,
+      "freight": 16.758641180745972,
+      "night": 0.6669880059836085,
+      "re": 2.0517187702754662,
+      "reg": 2.523744387325499
+    },
+    "diff": -0.015540750777878145,
+    "expTime": 333.00539482530553,
+    "f6Time": 406.2702886907221,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "extend": [
+        "Øyer"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "langt spor Øyer",
+    "pax": 0.8604674796747968,
+    "plan": {},
+    "ref": 0.876008230452675,
+    "refDelay": {
+      "f6": 3.798100834669872,
+      "freight": 17.228775438164025,
+      "night": 1.1858542878306328,
+      "re": 1.9635070240446515,
+      "reg": 2.057235191611103
+    },
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Øyer"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 10.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "extend": [
+          "Øyer"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 3.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 32.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 38.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 80.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 35.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 15.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.7966666666666666,
+      "f6": 0.7605555555555555,
+      "freight": 0.5888095238095238,
+      "night": 0.9616666666666667,
+      "re": 0.8858333333333334,
+      "reg": 0.8427777777777777
+    },
+    "ci95": 0.0037010133399276012,
+    "delay": {
+      "exp": 4.170019304842223,
+      "f6": 5.826672102458822,
+      "freight": 17.724735332540952,
+      "night": 0.6871876723508414,
+      "re": 2.078400275007757,
+      "reg": 2.457717495578846
+    },
+    "diff": -0.01747039044464519,
+    "expTime": 330.4882094228422,
+    "f6Time": 406.5611598316068,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "extend": [
+        "Losna"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "langt spor Losna",
+    "pax": 0.8584349593495935,
+    "plan": {},
+    "ref": 0.8759053497942387,
+    "refDelay": {
+      "f6": 3.972290643917694,
+      "freight": 16.21942417276245,
+      "night": 1.2866917701091358,
+      "re": 1.9400690668500815,
+      "reg": 2.0390948453730946
+    },
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Losna"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 12.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 45.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 20.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "extend": [
+          "Losna"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 26.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 15.0,
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 18:02": -23.0,
+        "F6 Oslo S 22:50": 39.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -80.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 50.0,
+        "Godstog Alnabru 18:25": 35.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 85.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7355555555555555,
+      "freight": 0.6357142857142857,
+      "night": 0.9616666666666667,
+      "re": 0.8842129629629629,
+      "reg": 0.8417094017094017
+    },
+    "ci95": 0.0037126517387698296,
+    "delay": {
+      "exp": 2.778888549231697,
+      "f6": 6.088296571205777,
+      "freight": 15.428350094399896,
+      "night": 0.697659497735162,
+      "re": 2.0932720931410205,
+      "reg": 2.5112796227419976
+    },
+    "diff": -0.017717805881762506,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "extend": [
+        "Fåberg"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "langt spor Fåberg",
+    "pax": 0.8584756097560976,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.60169811803545,
+      "night": 1.3911223983394905,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Fåberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "extend": [
+          "Fåberg"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  },
+  {
+    "cats": {
+      "exp": 0.8561111111111112,
+      "f6": 0.7355555555555555,
+      "freight": 0.6357142857142857,
+      "night": 0.9616666666666667,
+      "re": 0.8842129629629629,
+      "reg": 0.8417094017094017
+    },
+    "ci95": 0.0037126517387698296,
+    "delay": {
+      "exp": 2.778888549231697,
+      "f6": 6.088296571205777,
+      "freight": 15.428350094399896,
+      "night": 0.697659497735162,
+      "re": 2.0932720931410205,
+      "reg": 2.5112796227419976
+    },
+    "diff": -0.017717805881762506,
+    "expTime": 333.00539482530553,
+    "f6Time": 405.5819719960829,
+    "gap": 1.4459375188851027,
+    "infra": {
+      "extend": [
+        "Vinstra"
+      ],
+      "optWide": true,
+      "planSimEntry": false,
+      "realTracks": true
+    },
+    "name": "langt spor Vinstra",
+    "pax": 0.8584756097560976,
+    "plan": {},
+    "ref": 0.8761934156378601,
+    "refDelay": {
+      "f6": 3.796444244289604,
+      "freight": 16.60169811803545,
+      "night": 1.3911223983394905,
+      "re": 1.9609556711371192,
+      "reg": 2.0603403892157637
+    },
+    "refTuned": {
+      "opts": {
+        "extend": [
+          "Vinstra"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 56.0,
+        "reS": 11.0,
+        "regN": 58.0,
+        "regS": 3.0
+      },
+      "shift": {
+        "F6 Oslo S 08:02": -10.0,
+        "F6 Oslo S 22:50": 22.0,
+        "F6 Trondheim S 05:55": 15.0,
+        "F6 Trondheim S 09:52": 15.0,
+        "F6 Trondheim S 13:06": 17.0,
+        "F6 Trondheim S 23:17": 5.0,
+        "Godstog Alnabru 04:40": -25.0,
+        "Godstog Alnabru 11:10": -15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 20.0,
+        "Godstog Alnabru 19:35": 20.0,
+        "Godstog Alnabru 20:45": 15.0,
+        "Godstog Alnabru 21:55": 10.0,
+        "Godstog Heggstadmoen 06:20": -85.0,
+        "Godstog Heggstadmoen 12:40": -55.0,
+        "Godstog Heggstadmoen 18:55": -60.0,
+        "Godstog Heggstadmoen 20:05": 10.0,
+        "Godstog Heggstadmoen 21:15": 60.0
+      }
+    },
+    "tuned": {
+      "opts": {
+        "extend": [
+          "Vinstra"
+        ],
+        "optWide": true,
+        "planSimEntry": false,
+        "realTracks": true
+      },
+      "reg": {
+        "reN": 4.0,
+        "reS": 21.0,
+        "regN": 8.0,
+        "regS": 44.0
+      },
+      "shift": {
+        "Ekspress Oslo S 06:08": 16.0,
+        "Ekspress Oslo S 11:31": 1.0,
+        "Ekspress Oslo S 16:59": 14.0,
+        "F6 Oslo S 08:02": -12.0,
+        "F6 Oslo S 18:02": -25.0,
+        "F6 Oslo S 22:50": 34.0,
+        "F6 Trondheim S 09:52": 17.0,
+        "F6 Trondheim S 13:06": -13.0,
+        "F6 Trondheim S 15:27": -3.0,
+        "F6 Trondheim S 23:17": 40.0,
+        "Godstog Alnabru 04:40": -55.0,
+        "Godstog Alnabru 11:10": 15.0,
+        "Godstog Alnabru 17:15": 65.0,
+        "Godstog Alnabru 18:25": 30.0,
+        "Godstog Alnabru 19:35": 30.0,
+        "Godstog Alnabru 20:45": 5.0,
+        "Godstog Alnabru 21:55": 20.0,
+        "Godstog Heggstadmoen 06:20": -70.0,
+        "Godstog Heggstadmoen 12:40": 40.0,
+        "Godstog Heggstadmoen 17:45": -10.0,
+        "Godstog Heggstadmoen 18:55": -30.0,
+        "Godstog Heggstadmoen 20:05": -60.0,
+        "Godstog Heggstadmoen 21:15": 80.0
+      }
+    }
+  }
+]

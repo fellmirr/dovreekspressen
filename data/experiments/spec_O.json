@@ -1,0 +1,6 @@
+{
+ "reH3": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 3 } } }, "max": 2, "sc": ["plan"] },
+ "reH4": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 4 } } }, "max": 2, "sc": ["plan"] },
+ "reH2M1": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2, "Moelv": 1 } } }, "max": 2, "sc": ["plan"] },
+ "reH2si": { "opts": { "prioDrop": 20, "moveRE": true, "addDwell": { "re": { "Hamar": 2 } }, "simEntry": ["Jessnes", "Brumunddal", "Moelv", "Brøttum", "Bergseng", "Dallerud"] }, "max": 2, "sc": ["plan"] }
+}

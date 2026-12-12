@@ -1,0 +1,5 @@
+{
+ "moveRE": { "opts": { "moveRE": true }, "max": 2 },
+ "siHL": { "opts": { "simEntry": ["Jessnes", "Brumunddal", "Moelv", "Brøttum", "Bergseng", "Dallerud"] }, "max": 2, "sc": ["plan"] },
+ "moveREsi": { "opts": { "moveRE": true, "simEntry": ["Jessnes", "Brumunddal", "Moelv", "Brøttum", "Bergseng", "Dallerud"] }, "max": 2, "sc": ["plan"] }
+}

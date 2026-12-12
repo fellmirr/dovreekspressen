@@ -1,0 +1,4 @@
+{
+ "hmPk": { "opts": { "dbl": [["Melhus", "Heimdal"]], "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 2, "sc": ["plan"] },
+ "cheapPk": { "opts": { "simEntry": ["Støren", "Hovin", "Lundamo", "Ler", "Søberg", "Melhus", "Nypan", "Heimdal", "Selsbakk"], "extend": ["Lundamo", "Hovin", "Nypan"], "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 2, "sc": ["plan"] }
+}

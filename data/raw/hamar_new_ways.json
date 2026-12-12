@@ -1,0 +1,3657 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-16T22:22:26Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 231105462,
+  "bounds": {
+    "minlat": 60.5568150,
+    "minlon": 11.2504464,
+    "maxlat": 60.5805753,
+    "maxlon": 11.2736248
+  },
+  "geometry": [
+    { "lat": 60.5568150, "lon": 11.2504464 },
+    { "lat": 60.5572747, "lon": 11.2508790 },
+    { "lat": 60.5578568, "lon": 11.2515036 },
+    { "lat": 60.5586375, "lon": 11.2523824 },
+    { "lat": 60.5593248, "lon": 11.2532700 },
+    { "lat": 60.5602114, "lon": 11.2544817 },
+    { "lat": 60.5607995, "lon": 11.2553905 },
+    { "lat": 60.5614756, "lon": 11.2564831 },
+    { "lat": 60.5622783, "lon": 11.2579109 },
+    { "lat": 60.5630309, "lon": 11.2593629 },
+    { "lat": 60.5638170, "lon": 11.2609247 },
+    { "lat": 60.5642399, "lon": 11.2617637 },
+    { "lat": 60.5649430, "lon": 11.2630531 },
+    { "lat": 60.5656065, "lon": 11.2641697 },
+    { "lat": 60.5662412, "lon": 11.2651479 },
+    { "lat": 60.5669300, "lon": 11.2661479 },
+    { "lat": 60.5675949, "lon": 11.2670320 },
+    { "lat": 60.5682975, "lon": 11.2678730 },
+    { "lat": 60.5694038, "lon": 11.2690928 },
+    { "lat": 60.5701856, "lon": 11.2698316 },
+    { "lat": 60.5709731, "lon": 11.2705208 },
+    { "lat": 60.5712218, "lon": 11.2707073 },
+    { "lat": 60.5717250, "lon": 11.2710889 },
+    { "lat": 60.5723984, "lon": 11.2715616 },
+    { "lat": 60.5732432, "lon": 11.2720677 },
+    { "lat": 60.5739391, "lon": 11.2724332 },
+    { "lat": 60.5748309, "lon": 11.2728355 },
+    { "lat": 60.5755033, "lon": 11.2730880 },
+    { "lat": 60.5762914, "lon": 11.2733206 },
+    { "lat": 60.5772157, "lon": 11.2735045 },
+    { "lat": 60.5779605, "lon": 11.2735754 },
+    { "lat": 60.5787422, "lon": 11.2736248 },
+    { "lat": 60.5795818, "lon": 11.2736148 },
+    { "lat": 60.5801086, "lon": 11.2735704 },
+    { "lat": 60.5805753, "lon": 11.2734928 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "image": "https://photos.app.goo.gl/6Lax9VScBzzvLnZR8",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "tunnel:name": "Hestnestunnelen",
+    "url": "https://youtu.be/kIHKsghRoQo?si=oylCEGZHY5YloAbg&t=235",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 231105463,
+  "bounds": {
+    "minlat": 60.5568345,
+    "minlon": 11.2503709,
+    "maxlat": 60.5805737,
+    "maxlon": 11.2735485
+  },
+  "geometry": [
+    { "lat": 60.5805737, "lon": 11.2734081 },
+    { "lat": 60.5801029, "lon": 11.2734746 },
+    { "lat": 60.5795793, "lon": 11.2735304 },
+    { "lat": 60.5787407, "lon": 11.2735485 },
+    { "lat": 60.5779626, "lon": 11.2735103 },
+    { "lat": 60.5772314, "lon": 11.2734208 },
+    { "lat": 60.5762991, "lon": 11.2732227 },
+    { "lat": 60.5755096, "lon": 11.2729970 },
+    { "lat": 60.5748343, "lon": 11.2727487 },
+    { "lat": 60.5739462, "lon": 11.2723520 },
+    { "lat": 60.5732474, "lon": 11.2719777 },
+    { "lat": 60.5724259, "lon": 11.2714866 },
+    { "lat": 60.5717309, "lon": 11.2710048 },
+    { "lat": 60.5712350, "lon": 11.2706295 },
+    { "lat": 60.5709889, "lon": 11.2704417 },
+    { "lat": 60.5701930, "lon": 11.2697511 },
+    { "lat": 60.5694208, "lon": 11.2690196 },
+    { "lat": 60.5683092, "lon": 11.2677952 },
+    { "lat": 60.5676134, "lon": 11.2669508 },
+    { "lat": 60.5669452, "lon": 11.2660632 },
+    { "lat": 60.5662596, "lon": 11.2650726 },
+    { "lat": 60.5656234, "lon": 11.2640881 },
+    { "lat": 60.5649647, "lon": 11.2629751 },
+    { "lat": 60.5642587, "lon": 11.2616623 },
+    { "lat": 60.5638440, "lon": 11.2608527 },
+    { "lat": 60.5630505, "lon": 11.2592951 },
+    { "lat": 60.5622983, "lon": 11.2578405 },
+    { "lat": 60.5614914, "lon": 11.2564030 },
+    { "lat": 60.5608204, "lon": 11.2553126 },
+    { "lat": 60.5602314, "lon": 11.2543951 },
+    { "lat": 60.5593523, "lon": 11.2531932 },
+    { "lat": 60.5586504, "lon": 11.2523082 },
+    { "lat": 60.5578671, "lon": 11.2514245 },
+    { "lat": 60.5572834, "lon": 11.2508081 },
+    { "lat": 60.5568345, "lon": 11.2503709 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "image": "https://photos.app.goo.gl/6Lax9VScBzzvLnZR8",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "tunnel:name": "Hestnestunnelen",
+    "url": "https://youtu.be/kIHKsghRoQo?si=oylCEGZHY5YloAbg&t=235",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 231105464,
+  "bounds": {
+    "minlat": 60.5805737,
+    "minlon": 11.2730114,
+    "maxlat": 60.5822897,
+    "maxlon": 11.2734081
+  },
+  "geometry": [
+    { "lat": 60.5822897, "lon": 11.2730114 },
+    { "lat": 60.5820400, "lon": 11.2730848 },
+    { "lat": 60.5818320, "lon": 11.2731440 },
+    { "lat": 60.5815599, "lon": 11.2732149 },
+    { "lat": 60.5813458, "lon": 11.2732653 },
+    { "lat": 60.5805737, "lon": 11.2734081 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 231105469,
+  "bounds": {
+    "minlat": 60.5805753,
+    "minlon": 11.2730938,
+    "maxlat": 60.5822967,
+    "maxlon": 11.2734928
+  },
+  "geometry": [
+    { "lat": 60.5805753, "lon": 11.2734928 },
+    { "lat": 60.5813493, "lon": 11.2733485 },
+    { "lat": 60.5815640, "lon": 11.2732981 },
+    { "lat": 60.5818378, "lon": 11.2732271 },
+    { "lat": 60.5820470, "lon": 11.2731689 },
+    { "lat": 60.5822967, "lon": 11.2730938 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 231105474,
+  "bounds": {
+    "minlat": 60.5822967,
+    "minlon": 11.2674956,
+    "maxlat": 60.5915076,
+    "maxlon": 11.2730938
+  },
+  "geometry": [
+    { "lat": 60.5822967, "lon": 11.2730938 },
+    { "lat": 60.5825188, "lon": 11.2730200 },
+    { "lat": 60.5828407, "lon": 11.2729092 },
+    { "lat": 60.5830668, "lon": 11.2728232 },
+    { "lat": 60.5833408, "lon": 11.2727121 },
+    { "lat": 60.5835668, "lon": 11.2726151 },
+    { "lat": 60.5837985, "lon": 11.2725109 },
+    { "lat": 60.5840573, "lon": 11.2723863 },
+    { "lat": 60.5842883, "lon": 11.2722712 },
+    { "lat": 60.5845826, "lon": 11.2721155 },
+    { "lat": 60.5848454, "lon": 11.2719677 },
+    { "lat": 60.5851100, "lon": 11.2718128 },
+    { "lat": 60.5853783, "lon": 11.2716482 },
+    { "lat": 60.5856431, "lon": 11.2714813 },
+    { "lat": 60.5859567, "lon": 11.2712763 },
+    { "lat": 60.5862929, "lon": 11.2710510 },
+    { "lat": 60.5866318, "lon": 11.2708224 },
+    { "lat": 60.5890693, "lon": 11.2691587 },
+    { "lat": 60.5915076, "lon": 11.2674956 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "image": "https://photos.app.goo.gl/eU3HJTvZQdhaYmhXA",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 231105475,
+  "bounds": {
+    "minlat": 60.5822897,
+    "minlon": 11.2674168,
+    "maxlat": 60.5914946,
+    "maxlon": 11.2730114
+  },
+  "geometry": [
+    { "lat": 60.5914946, "lon": 11.2674168 },
+    { "lat": 60.5890566, "lon": 11.2690779 },
+    { "lat": 60.5866163, "lon": 11.2707441 },
+    { "lat": 60.5862813, "lon": 11.2709707 },
+    { "lat": 60.5859457, "lon": 11.2711954 },
+    { "lat": 60.5856323, "lon": 11.2714006 },
+    { "lat": 60.5853648, "lon": 11.2715702 },
+    { "lat": 60.5850973, "lon": 11.2717335 },
+    { "lat": 60.5848352, "lon": 11.2718877 },
+    { "lat": 60.5845732, "lon": 11.2720336 },
+    { "lat": 60.5842763, "lon": 11.2721902 },
+    { "lat": 60.5840511, "lon": 11.2723030 },
+    { "lat": 60.5837884, "lon": 11.2724292 },
+    { "lat": 60.5835592, "lon": 11.2725332 },
+    { "lat": 60.5833330, "lon": 11.2726288 },
+    { "lat": 60.5830602, "lon": 11.2727394 },
+    { "lat": 60.5828355, "lon": 11.2728255 },
+    { "lat": 60.5825125, "lon": 11.2729386 },
+    { "lat": 60.5822897, "lon": 11.2730114 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "image": "https://photos.app.goo.gl/eU3HJTvZQdhaYmhXA",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 236293448,
+  "bounds": {
+    "minlat": 60.5512709,
+    "minlon": 11.2468250,
+    "maxlat": 60.5568345,
+    "maxlon": 11.2503709
+  },
+  "geometry": [
+    { "lat": 60.5568345, "lon": 11.2503709 },
+    { "lat": 60.5563117, "lon": 11.2498851 },
+    { "lat": 60.5557478, "lon": 11.2493926 },
+    { "lat": 60.5551861, "lon": 11.2489516 },
+    { "lat": 60.5543918, "lon": 11.2483857 },
+    { "lat": 60.5539101, "lon": 11.2480825 },
+    { "lat": 60.5535444, "lon": 11.2478665 },
+    { "lat": 60.5529813, "lon": 11.2475565 },
+    { "lat": 60.5520917, "lon": 11.2471450 },
+    { "lat": 60.5516922, "lon": 11.2469888 },
+    { "lat": 60.5512709, "lon": 11.2468250 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "railway:preferred_direction": "forward",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411180557,
+  "bounds": {
+    "minlat": 60.5978669,
+    "minlon": 11.2629139,
+    "maxlat": 60.5981178,
+    "maxlon": 11.2630750
+  },
+  "geometry": [
+    { "lat": 60.5981178, "lon": 11.2629139 },
+    { "lat": 60.5978669, "lon": 11.2630750 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "image": "https://photos.app.goo.gl/8kDbTD5dSWr7Pzxm6",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411180558,
+  "bounds": {
+    "minlat": 60.5978812,
+    "minlon": 11.2629810,
+    "maxlat": 60.5981308,
+    "maxlon": 11.2631610
+  },
+  "geometry": [
+    { "lat": 60.5978812, "lon": 11.2631610 },
+    { "lat": 60.5981308, "lon": 11.2629810 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "image": "https://photos.app.goo.gl/8kDbTD5dSWr7Pzxm6",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411180559,
+  "bounds": {
+    "minlat": 60.6166384,
+    "minlon": 11.2371692,
+    "maxlat": 60.6250223,
+    "maxlon": 11.2456764
+  },
+  "geometry": [
+    { "lat": 60.6166384, "lon": 11.2456764 },
+    { "lat": 60.6185486, "lon": 11.2437399 },
+    { "lat": 60.6196357, "lon": 11.2426379 },
+    { "lat": 60.6209881, "lon": 11.2412653 },
+    { "lat": 60.6219157, "lon": 11.2403239 },
+    { "lat": 60.6232586, "lon": 11.2389610 },
+    { "lat": 60.6242000, "lon": 11.2380054 },
+    { "lat": 60.6250223, "lon": 11.2371692 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411180560,
+  "bounds": {
+    "minlat": 60.6166196,
+    "minlon": 11.2370945,
+    "maxlat": 60.6250040,
+    "maxlon": 11.2456016
+  },
+  "geometry": [
+    { "lat": 60.6250040, "lon": 11.2370945 },
+    { "lat": 60.6241801, "lon": 11.2379320 },
+    { "lat": 60.6232401, "lon": 11.2388857 },
+    { "lat": 60.6218984, "lon": 11.2402469 },
+    { "lat": 60.6185305, "lon": 11.2436634 },
+    { "lat": 60.6166196, "lon": 11.2456016 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411180561,
+  "bounds": {
+    "minlat": 60.5915076,
+    "minlon": 11.2631610,
+    "maxlat": 60.5978812,
+    "maxlon": 11.2674956
+  },
+  "geometry": [
+    { "lat": 60.5915076, "lon": 11.2674956 },
+    { "lat": 60.5945881, "lon": 11.2653957 },
+    { "lat": 60.5978812, "lon": 11.2631610 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411180562,
+  "bounds": {
+    "minlat": 60.5914946,
+    "minlon": 11.2630750,
+    "maxlat": 60.5978669,
+    "maxlon": 11.2674168
+  },
+  "geometry": [
+    { "lat": 60.5978669, "lon": 11.2630750 },
+    { "lat": 60.5945748, "lon": 11.2653163 },
+    { "lat": 60.5914946, "lon": 11.2674168 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411180563,
+  "bounds": {
+    "minlat": 60.6092021,
+    "minlon": 11.2521994,
+    "maxlat": 60.6101129,
+    "maxlon": 11.2532170
+  },
+  "geometry": [
+    { "lat": 60.6092021, "lon": 11.2532170 },
+    { "lat": 60.6093266, "lon": 11.2530803 },
+    { "lat": 60.6094360, "lon": 11.2529595 },
+    { "lat": 60.6095634, "lon": 11.2528161 },
+    { "lat": 60.6097646, "lon": 11.2525837 },
+    { "lat": 60.6098544, "lon": 11.2524816 },
+    { "lat": 60.6099436, "lon": 11.2523845 },
+    { "lat": 60.6101129, "lon": 11.2521994 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "railway": "construction",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 411180564,
+  "bounds": {
+    "minlat": 60.6068220,
+    "minlon": 11.2545930,
+    "maxlat": 60.6078450,
+    "maxlon": 11.2555358
+  },
+  "geometry": [
+    { "lat": 60.6068220, "lon": 11.2555358 },
+    { "lat": 60.6069769, "lon": 11.2553849 },
+    { "lat": 60.6070927, "lon": 11.2552757 },
+    { "lat": 60.6071898, "lon": 11.2551867 },
+    { "lat": 60.6074879, "lon": 11.2549230 },
+    { "lat": 60.6075908, "lon": 11.2548300 },
+    { "lat": 60.6076968, "lon": 11.2547304 },
+    { "lat": 60.6078450, "lon": 11.2545930 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "railway": "construction",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 411757872,
+  "bounds": {
+    "minlat": 60.6343470,
+    "minlon": 11.2299961,
+    "maxlat": 60.6347522,
+    "maxlon": 11.2301708
+  },
+  "geometry": [
+    { "lat": 60.6347522, "lon": 11.2299961 },
+    { "lat": 60.6343470, "lon": 11.2301708 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411757873,
+  "bounds": {
+    "minlat": 60.6250223,
+    "minlon": 11.2365298,
+    "maxlat": 60.6256562,
+    "maxlon": 11.2371692
+  },
+  "geometry": [
+    { "lat": 60.6250223, "lon": 11.2371692 },
+    { "lat": 60.6256562, "lon": 11.2365298 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411757874,
+  "bounds": {
+    "minlat": 60.6343134,
+    "minlon": 11.2300958,
+    "maxlat": 60.6347195,
+    "maxlon": 11.2302716
+  },
+  "geometry": [
+    { "lat": 60.6343134, "lon": 11.2302716 },
+    { "lat": 60.6347195, "lon": 11.2300958 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411757875,
+  "bounds": {
+    "minlat": 60.6250040,
+    "minlon": 11.2364561,
+    "maxlat": 60.6256364,
+    "maxlon": 11.2370945
+  },
+  "geometry": [
+    { "lat": 60.6256364, "lon": 11.2364561 },
+    { "lat": 60.6250040, "lon": 11.2370945 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411757876,
+  "bounds": {
+    "minlat": 60.6256364,
+    "minlon": 11.2301708,
+    "maxlat": 60.6343470,
+    "maxlon": 11.2364561
+  },
+  "geometry": [
+    { "lat": 60.6343470, "lon": 11.2301708 },
+    { "lat": 60.6340186, "lon": 11.2303205 },
+    { "lat": 60.6336624, "lon": 11.2304869 },
+    { "lat": 60.6333417, "lon": 11.2306447 },
+    { "lat": 60.6329925, "lon": 11.2308239 },
+    { "lat": 60.6326080, "lon": 11.2310280 },
+    { "lat": 60.6322238, "lon": 11.2312432 },
+    { "lat": 60.6318199, "lon": 11.2314788 },
+    { "lat": 60.6314797, "lon": 11.2316842 },
+    { "lat": 60.6311664, "lon": 11.2318826 },
+    { "lat": 60.6308859, "lon": 11.2320624 },
+    { "lat": 60.6305577, "lon": 11.2322823 },
+    { "lat": 60.6302594, "lon": 11.2324868 },
+    { "lat": 60.6299457, "lon": 11.2327094 },
+    { "lat": 60.6296296, "lon": 11.2329404 },
+    { "lat": 60.6292649, "lon": 11.2332147 },
+    { "lat": 60.6289702, "lon": 11.2334440 },
+    { "lat": 60.6286910, "lon": 11.2336653 },
+    { "lat": 60.6283658, "lon": 11.2339315 },
+    { "lat": 60.6280704, "lon": 11.2341803 },
+    { "lat": 60.6277290, "lon": 11.2344747 },
+    { "lat": 60.6274278, "lon": 11.2347409 },
+    { "lat": 60.6270798, "lon": 11.2350580 },
+    { "lat": 60.6266920, "lon": 11.2354222 },
+    { "lat": 60.6262957, "lon": 11.2358037 },
+    { "lat": 60.6259546, "lon": 11.2361383 },
+    { "lat": 60.6256364, "lon": 11.2364561 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411757877,
+  "bounds": {
+    "minlat": 60.6256562,
+    "minlon": 11.2302716,
+    "maxlat": 60.6343134,
+    "maxlon": 11.2365298
+  },
+  "geometry": [
+    { "lat": 60.6256562, "lon": 11.2365298 },
+    { "lat": 60.6259739, "lon": 11.2362128 },
+    { "lat": 60.6263141, "lon": 11.2358791 },
+    { "lat": 60.6267095, "lon": 11.2354975 },
+    { "lat": 60.6270973, "lon": 11.2351351 },
+    { "lat": 60.6274445, "lon": 11.2348183 },
+    { "lat": 60.6277453, "lon": 11.2345521 },
+    { "lat": 60.6280870, "lon": 11.2342572 },
+    { "lat": 60.6283817, "lon": 11.2340100 },
+    { "lat": 60.6287061, "lon": 11.2337443 },
+    { "lat": 60.6289852, "lon": 11.2335223 },
+    { "lat": 60.6292793, "lon": 11.2332942 },
+    { "lat": 60.6296431, "lon": 11.2330199 },
+    { "lat": 60.6299600, "lon": 11.2327888 },
+    { "lat": 60.6302725, "lon": 11.2325668 },
+    { "lat": 60.6305705, "lon": 11.2323605 },
+    { "lat": 60.6308984, "lon": 11.2321428 },
+    { "lat": 60.6311776, "lon": 11.2319623 },
+    { "lat": 60.6314915, "lon": 11.2317631 },
+    { "lat": 60.6318312, "lon": 11.2315579 },
+    { "lat": 60.6322347, "lon": 11.2313225 },
+    { "lat": 60.6326184, "lon": 11.2311076 },
+    { "lat": 60.6330025, "lon": 11.2309038 },
+    { "lat": 60.6333514, "lon": 11.2307247 },
+    { "lat": 60.6336717, "lon": 11.2305672 },
+    { "lat": 60.6340275, "lon": 11.2304009 },
+    { "lat": 60.6343134, "lon": 11.2302716 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411757878,
+  "bounds": {
+    "minlat": 60.6347522,
+    "minlon": 11.2236557,
+    "maxlat": 60.6508196,
+    "maxlon": 11.2299961
+  },
+  "geometry": [
+    { "lat": 60.6508196, "lon": 11.2236557 },
+    { "lat": 60.6436254, "lon": 11.2264891 },
+    { "lat": 60.6364198, "lon": 11.2293265 },
+    { "lat": 60.6360722, "lon": 11.2294620 },
+    { "lat": 60.6358068, "lon": 11.2295673 },
+    { "lat": 60.6355354, "lon": 11.2296753 },
+    { "lat": 60.6351258, "lon": 11.2298420 },
+    { "lat": 60.6347522, "lon": 11.2299961 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411757879,
+  "bounds": {
+    "minlat": 60.6347195,
+    "minlon": 11.2237382,
+    "maxlat": 60.6508278,
+    "maxlon": 11.2300958
+  },
+  "geometry": [
+    { "lat": 60.6347195, "lon": 11.2300958 },
+    { "lat": 60.6351338, "lon": 11.2299228 },
+    { "lat": 60.6355432, "lon": 11.2297561 },
+    { "lat": 60.6358145, "lon": 11.2296482 },
+    { "lat": 60.6360798, "lon": 11.2295429 },
+    { "lat": 60.6364274, "lon": 11.2294074 },
+    { "lat": 60.6436333, "lon": 11.2265709 },
+    { "lat": 60.6508278, "lon": 11.2237382 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411757880,
+  "bounds": {
+    "minlat": 60.6209881,
+    "minlon": 11.2402469,
+    "maxlat": 60.6218984,
+    "maxlon": 11.2412653
+  },
+  "geometry": [
+    { "lat": 60.6209881, "lon": 11.2412653 },
+    { "lat": 60.6211168, "lon": 11.2411244 },
+    { "lat": 60.6212235, "lon": 11.2410070 },
+    { "lat": 60.6213482, "lon": 11.2408663 },
+    { "lat": 60.6215512, "lon": 11.2406312 },
+    { "lat": 60.6216408, "lon": 11.2405301 },
+    { "lat": 60.6217291, "lon": 11.2404320 },
+    { "lat": 60.6218984, "lon": 11.2402469 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "railway": "construction",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 411757881,
+  "bounds": {
+    "minlat": 60.6232401,
+    "minlon": 11.2380054,
+    "maxlat": 60.6242000,
+    "maxlon": 11.2388857
+  },
+  "geometry": [
+    { "lat": 60.6232401, "lon": 11.2388857 },
+    { "lat": 60.6233929, "lon": 11.2387427 },
+    { "lat": 60.6235087, "lon": 11.2386335 },
+    { "lat": 60.6236057, "lon": 11.2385445 },
+    { "lat": 60.6239037, "lon": 11.2382808 },
+    { "lat": 60.6240065, "lon": 11.2381878 },
+    { "lat": 60.6241125, "lon": 11.2380882 },
+    { "lat": 60.6242000, "lon": 11.2380054 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "railway": "construction",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 411784443,
+  "bounds": {
+    "minlat": 60.6687824,
+    "minlon": 11.2139449,
+    "maxlat": 60.6777481,
+    "maxlon": 11.2165767
+  },
+  "geometry": [
+    { "lat": 60.6777481, "lon": 11.2139449 },
+    { "lat": 60.6764903, "lon": 11.2142091 },
+    { "lat": 60.6760940, "lon": 11.2142739 },
+    { "lat": 60.6757324, "lon": 11.2143312 },
+    { "lat": 60.6752626, "lon": 11.2144140 },
+    { "lat": 60.6748069, "lon": 11.2145015 },
+    { "lat": 60.6744659, "lon": 11.2145787 },
+    { "lat": 60.6740803, "lon": 11.2146719 },
+    { "lat": 60.6737217, "lon": 11.2147651 },
+    { "lat": 60.6733668, "lon": 11.2148660 },
+    { "lat": 60.6730333, "lon": 11.2149689 },
+    { "lat": 60.6726947, "lon": 11.2150782 },
+    { "lat": 60.6722244, "lon": 11.2152405 },
+    { "lat": 60.6717964, "lon": 11.2153971 },
+    { "lat": 60.6713064, "lon": 11.2155825 },
+    { "lat": 60.6697938, "lon": 11.2161783 },
+    { "lat": 60.6687824, "lon": 11.2165767 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784444,
+  "bounds": {
+    "minlat": 60.6508196,
+    "minlon": 11.2233969,
+    "maxlat": 60.6514749,
+    "maxlon": 11.2236557
+  },
+  "geometry": [
+    { "lat": 60.6514749, "lon": 11.2233969 },
+    { "lat": 60.6508196, "lon": 11.2236557 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784445,
+  "bounds": {
+    "minlat": 60.6673845,
+    "minlon": 11.2168513,
+    "maxlat": 60.6680845,
+    "maxlon": 11.2171279
+  },
+  "geometry": [
+    { "lat": 60.6680845, "lon": 11.2168513 },
+    { "lat": 60.6673845, "lon": 11.2171279 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784446,
+  "bounds": {
+    "minlat": 60.6673924,
+    "minlon": 11.2169331,
+    "maxlat": 60.6680944,
+    "maxlon": 11.2172097
+  },
+  "geometry": [
+    { "lat": 60.6673924, "lon": 11.2172097 },
+    { "lat": 60.6680944, "lon": 11.2169331 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784447,
+  "bounds": {
+    "minlat": 60.6508278,
+    "minlon": 11.2234801,
+    "maxlat": 60.6514843,
+    "maxlon": 11.2237382
+  },
+  "geometry": [
+    { "lat": 60.6508278, "lon": 11.2237382 },
+    { "lat": 60.6514843, "lon": 11.2234801 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784448,
+  "bounds": {
+    "minlat": 60.6680845,
+    "minlon": 11.2165767,
+    "maxlat": 60.6687824,
+    "maxlon": 11.2168513
+  },
+  "geometry": [
+    { "lat": 60.6687824, "lon": 11.2165767 },
+    { "lat": 60.6680845, "lon": 11.2168513 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784449,
+  "bounds": {
+    "minlat": 60.6698008,
+    "minlon": 11.2144168,
+    "maxlat": 60.6757330,
+    "maxlon": 11.2162596
+  },
+  "geometry": [
+    { "lat": 60.6698008, "lon": 11.2162596 },
+    { "lat": 60.6713139, "lon": 11.2156636 },
+    { "lat": 60.6718036, "lon": 11.2154783 },
+    { "lat": 60.6722328, "lon": 11.2153226 },
+    { "lat": 60.6727012, "lon": 11.2151597 },
+    { "lat": 60.6730400, "lon": 11.2150508 },
+    { "lat": 60.6733744, "lon": 11.2149493 },
+    { "lat": 60.6737287, "lon": 11.2148486 },
+    { "lat": 60.6740854, "lon": 11.2147558 },
+    { "lat": 60.6744708, "lon": 11.2146627 },
+    { "lat": 60.6748117, "lon": 11.2145870 },
+    { "lat": 60.6752666, "lon": 11.2144976 },
+    { "lat": 60.6757330, "lon": 11.2144168 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784450,
+  "bounds": {
+    "minlat": 60.6514843,
+    "minlon": 11.2172097,
+    "maxlat": 60.6673924,
+    "maxlon": 11.2234801
+  },
+  "geometry": [
+    { "lat": 60.6514843, "lon": 11.2234801 },
+    { "lat": 60.6572308, "lon": 11.2212172 },
+    { "lat": 60.6623127, "lon": 11.2192120 },
+    { "lat": 60.6673924, "lon": 11.2172097 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784451,
+  "bounds": {
+    "minlat": 60.6514749,
+    "minlon": 11.2171279,
+    "maxlat": 60.6673845,
+    "maxlon": 11.2233969
+  },
+  "geometry": [
+    { "lat": 60.6673845, "lon": 11.2171279 },
+    { "lat": 60.6623035, "lon": 11.2191302 },
+    { "lat": 60.6572216, "lon": 11.2211344 },
+    { "lat": 60.6514749, "lon": 11.2233969 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784452,
+  "bounds": {
+    "minlat": 60.6757330,
+    "minlon": 11.2140247,
+    "maxlat": 60.6777497,
+    "maxlon": 11.2144168
+  },
+  "geometry": [
+    { "lat": 60.6757330, "lon": 11.2144168 },
+    { "lat": 60.6760971, "lon": 11.2143562 },
+    { "lat": 60.6764938, "lon": 11.2142754 },
+    { "lat": 60.6777497, "lon": 11.2140247 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 411784453,
+  "bounds": {
+    "minlat": 60.6687824,
+    "minlon": 11.2162596,
+    "maxlat": 60.6698008,
+    "maxlon": 11.2165767
+  },
+  "geometry": [
+    { "lat": 60.6687824, "lon": 11.2165767 },
+    { "lat": 60.6689159, "lon": 11.2165315 },
+    { "lat": 60.6689937, "lon": 11.2165047 },
+    { "lat": 60.6691013, "lon": 11.2164708 },
+    { "lat": 60.6694572, "lon": 11.2163685 },
+    { "lat": 60.6695620, "lon": 11.2163367 },
+    { "lat": 60.6696747, "lon": 11.2163001 },
+    { "lat": 60.6698008, "lon": 11.2162596 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "name": "Dovrebanen",
+    "railway": "construction",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 777555642,
+  "bounds": {
+    "minlat": 60.7480453,
+    "minlon": 11.1065867,
+    "maxlat": 60.7714978,
+    "maxlon": 11.1375606
+  },
+  "geometry": [
+    { "lat": 60.7480453, "lon": 11.1375606 },
+    { "lat": 60.7504806, "lon": 11.1310219 },
+    { "lat": 60.7508296, "lon": 11.1300837 },
+    { "lat": 60.7510606, "lon": 11.1294686 },
+    { "lat": 60.7513179, "lon": 11.1287756 },
+    { "lat": 60.7516481, "lon": 11.1278829 },
+    { "lat": 60.7519971, "lon": 11.1269459 },
+    { "lat": 60.7523749, "lon": 11.1259407 },
+    { "lat": 60.7527490, "lon": 11.1249524 },
+    { "lat": 60.7529424, "lon": 11.1244462 },
+    { "lat": 60.7531659, "lon": 11.1238802 },
+    { "lat": 60.7533418, "lon": 11.1234440 },
+    { "lat": 60.7534743, "lon": 11.1231168 },
+    { "lat": 60.7535980, "lon": 11.1228155 },
+    { "lat": 60.7537085, "lon": 11.1225558 },
+    { "lat": 60.7538292, "lon": 11.1222740 },
+    { "lat": 60.7539711, "lon": 11.1219480 },
+    { "lat": 60.7540975, "lon": 11.1216648 },
+    { "lat": 60.7544180, "lon": 11.1209606 },
+    { "lat": 60.7546694, "lon": 11.1204317 },
+    { "lat": 60.7548693, "lon": 11.1200249 },
+    { "lat": 60.7550894, "lon": 11.1195829 },
+    { "lat": 60.7552913, "lon": 11.1191890 },
+    { "lat": 60.7554906, "lon": 11.1188118 },
+    { "lat": 60.7556803, "lon": 11.1184574 },
+    { "lat": 60.7558794, "lon": 11.1180952 },
+    { "lat": 60.7560795, "lon": 11.1177439 },
+    { "lat": 60.7563179, "lon": 11.1173288 },
+    { "lat": 60.7565816, "lon": 11.1168914 },
+    { "lat": 60.7568215, "lon": 11.1165009 },
+    { "lat": 60.7570676, "lon": 11.1161115 },
+    { "lat": 60.7573144, "lon": 11.1157325 },
+    { "lat": 60.7575857, "lon": 11.1153251 },
+    { "lat": 60.7579171, "lon": 11.1148520 },
+    { "lat": 60.7582615, "lon": 11.1143744 },
+    { "lat": 60.7586009, "lon": 11.1139218 },
+    { "lat": 60.7588518, "lon": 11.1135972 },
+    { "lat": 60.7591647, "lon": 11.1132113 },
+    { "lat": 60.7594956, "lon": 11.1128193 },
+    { "lat": 60.7597978, "lon": 11.1124690 },
+    { "lat": 60.7600669, "lon": 11.1121662 },
+    { "lat": 60.7603482, "lon": 11.1118678 },
+    { "lat": 60.7606051, "lon": 11.1115991 },
+    { "lat": 60.7609340, "lon": 11.1112706 },
+    { "lat": 60.7612320, "lon": 11.1109807 },
+    { "lat": 60.7614916, "lon": 11.1107408 },
+    { "lat": 60.7617583, "lon": 11.1105015 },
+    { "lat": 60.7620513, "lon": 11.1102478 },
+    { "lat": 60.7623321, "lon": 11.1100084 },
+    { "lat": 60.7626872, "lon": 11.1097252 },
+    { "lat": 60.7629645, "lon": 11.1095182 },
+    { "lat": 60.7632670, "lon": 11.1092962 },
+    { "lat": 60.7635076, "lon": 11.1091250 },
+    { "lat": 60.7637957, "lon": 11.1089312 },
+    { "lat": 60.7640126, "lon": 11.1087913 },
+    { "lat": 60.7642734, "lon": 11.1086303 },
+    { "lat": 60.7645292, "lon": 11.1084796 },
+    { "lat": 60.7648290, "lon": 11.1083107 },
+    { "lat": 60.7651050, "lon": 11.1081627 },
+    { "lat": 60.7654913, "lon": 11.1079662 },
+    { "lat": 60.7657018, "lon": 11.1078706 },
+    { "lat": 60.7659685, "lon": 11.1077464 },
+    { "lat": 60.7662641, "lon": 11.1076218 },
+    { "lat": 60.7665013, "lon": 11.1075289 },
+    { "lat": 60.7667955, "lon": 11.1074175 },
+    { "lat": 60.7670507, "lon": 11.1073288 },
+    { "lat": 60.7673320, "lon": 11.1072398 },
+    { "lat": 60.7675822, "lon": 11.1071674 },
+    { "lat": 60.7678635, "lon": 11.1070887 },
+    { "lat": 60.7681196, "lon": 11.1070280 },
+    { "lat": 60.7686577, "lon": 11.1069137 },
+    { "lat": 60.7689283, "lon": 11.1068661 },
+    { "lat": 60.7691981, "lon": 11.1068230 },
+    { "lat": 60.7695293, "lon": 11.1067761 },
+    { "lat": 60.7698886, "lon": 11.1067378 },
+    { "lat": 60.7701715, "lon": 11.1067092 },
+    { "lat": 60.7704248, "lon": 11.1066855 },
+    { "lat": 60.7707459, "lon": 11.1066520 },
+    { "lat": 60.7710987, "lon": 11.1066226 },
+    { "lat": 60.7714978, "lon": 11.1065867 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103944,
+  "bounds": {
+    "minlat": 60.6787285,
+    "minlon": 11.2138838,
+    "maxlat": 60.6800837,
+    "maxlon": 11.2140410
+  },
+  "geometry": [
+    { "lat": 60.6787285, "lon": 11.2138973 },
+    { "lat": 60.6789120, "lon": 11.2138847 },
+    { "lat": 60.6790138, "lon": 11.2138838 },
+    { "lat": 60.6791023, "lon": 11.2138871 },
+    { "lat": 60.6791773, "lon": 11.2138947 },
+    { "lat": 60.6792457, "lon": 11.2139077 },
+    { "lat": 60.6793228, "lon": 11.2139296 },
+    { "lat": 60.6794608, "lon": 11.2139714 },
+    { "lat": 60.6795473, "lon": 11.2139965 },
+    { "lat": 60.6796231, "lon": 11.2140143 },
+    { "lat": 60.6796951, "lon": 11.2140267 },
+    { "lat": 60.6797608, "lon": 11.2140363 },
+    { "lat": 60.6798449, "lon": 11.2140410 },
+    { "lat": 60.6799288, "lon": 11.2140379 },
+    { "lat": 60.6800837, "lon": 11.2140249 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:railway": "rail",
+    "electrified": "contact_line",
+    "frequency": "16.67",
+    "gauge": "1435",
+    "railway": "construction",
+    "service": "crossover",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 961103951,
+  "bounds": {
+    "minlat": 60.7812026,
+    "minlon": 11.1019624,
+    "maxlat": 60.7816856,
+    "maxlon": 11.1025428
+  },
+  "geometry": [
+    { "lat": 60.7812026, "lon": 11.1025428 },
+    { "lat": 60.7813720, "lon": 11.1023425 },
+    { "lat": 60.7816856, "lon": 11.1019624 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103952,
+  "bounds": {
+    "minlat": 60.7809113,
+    "minlon": 11.1025428,
+    "maxlat": 60.7812026,
+    "maxlon": 11.1028734
+  },
+  "geometry": [
+    { "lat": 60.7809113, "lon": 11.1028734 },
+    { "lat": 60.7812026, "lon": 11.1025428 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103953,
+  "bounds": {
+    "minlat": 60.7808352,
+    "minlon": 11.1025028,
+    "maxlat": 60.7811592,
+    "maxlon": 11.1028576
+  },
+  "geometry": [
+    { "lat": 60.7811592, "lon": 11.1025028 },
+    { "lat": 60.7808352, "lon": 11.1028576 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103954,
+  "bounds": {
+    "minlat": 60.7811592,
+    "minlon": 11.1002920,
+    "maxlat": 60.7828372,
+    "maxlon": 11.1025028
+  },
+  "geometry": [
+    { "lat": 60.7828372, "lon": 11.1002920 },
+    { "lat": 60.7820338, "lon": 11.1014048 },
+    { "lat": 60.7816639, "lon": 11.1018896 },
+    { "lat": 60.7813541, "lon": 11.1022746 },
+    { "lat": 60.7811592, "lon": 11.1025028 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103963,
+  "bounds": {
+    "minlat": 60.6811495,
+    "minlon": 11.2133937,
+    "maxlat": 60.6824649,
+    "maxlon": 11.2138842
+  },
+  "geometry": [
+    { "lat": 60.6811495, "lon": 11.2138842 },
+    { "lat": 60.6813277, "lon": 11.2138559 },
+    { "lat": 60.6814231, "lon": 11.2138279 },
+    { "lat": 60.6815084, "lon": 11.2137954 },
+    { "lat": 60.6815968, "lon": 11.2137578 },
+    { "lat": 60.6816570, "lon": 11.2137299 },
+    { "lat": 60.6817243, "lon": 11.2136897 },
+    { "lat": 60.6818122, "lon": 11.2136336 },
+    { "lat": 60.6819447, "lon": 11.2135621 },
+    { "lat": 60.6820287, "lon": 11.2135203 },
+    { "lat": 60.6821101, "lon": 11.2134875 },
+    { "lat": 60.6821921, "lon": 11.2134615 },
+    { "lat": 60.6823052, "lon": 11.2134291 },
+    { "lat": 60.6824649, "lon": 11.2133937 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.67",
+    "gauge": "1435",
+    "proposed": "rail",
+    "proposed:railway": "rail",
+    "railway": "proposed",
+    "service": "crossover",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 961103964,
+  "bounds": {
+    "minlat": 60.7112491,
+    "minlon": 11.2003266,
+    "maxlat": 60.7116329,
+    "maxlon": 11.2006539
+  },
+  "geometry": [
+    { "lat": 60.7116329, "lon": 11.2003266 },
+    { "lat": 60.7112491, "lon": 11.2006539 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103965,
+  "bounds": {
+    "minlat": 60.7116329,
+    "minlon": 11.1934487,
+    "maxlat": 60.7195928,
+    "maxlon": 11.2003266
+  },
+  "geometry": [
+    { "lat": 60.7195928, "lon": 11.1934487 },
+    { "lat": 60.7184504, "lon": 11.1944457 },
+    { "lat": 60.7149086, "lon": 11.1974981 },
+    { "lat": 60.7140693, "lon": 11.1982221 },
+    { "lat": 60.7128053, "lon": 11.1993110 },
+    { "lat": 60.7116329, "lon": 11.2003266 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103966,
+  "bounds": {
+    "minlat": 60.7116490,
+    "minlon": 11.1934632,
+    "maxlat": 60.7197131,
+    "maxlon": 11.2004039
+  },
+  "geometry": [
+    { "lat": 60.7116490, "lon": 11.2004039 },
+    { "lat": 60.7128203, "lon": 11.1993959 },
+    { "lat": 60.7140846, "lon": 11.1983231 },
+    { "lat": 60.7169979, "lon": 11.1958128 },
+    { "lat": 60.7173311, "lon": 11.1955174 },
+    { "lat": 60.7179920, "lon": 11.1949512 },
+    { "lat": 60.7184577, "lon": 11.1945523 },
+    { "lat": 60.7197131, "lon": 11.1934632 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103967,
+  "bounds": {
+    "minlat": 60.7112657,
+    "minlon": 11.2004039,
+    "maxlat": 60.7116490,
+    "maxlon": 11.2007337
+  },
+  "geometry": [
+    { "lat": 60.7112657, "lon": 11.2007337 },
+    { "lat": 60.7116490, "lon": 11.2004039 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103969,
+  "bounds": {
+    "minlat": 60.7112891,
+    "minlon": 11.2005163,
+    "maxlat": 60.7116724,
+    "maxlon": 11.2008462
+  },
+  "geometry": [
+    { "lat": 60.7112891, "lon": 11.2008462 },
+    { "lat": 60.7116724, "lon": 11.2005163 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "electrified": "contact_line",
+    "frequency": "16.67",
+    "gauge": "1435",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "service": "siding",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 961103970,
+  "bounds": {
+    "minlat": 60.7082487,
+    "minlon": 11.2008462,
+    "maxlat": 60.7112891,
+    "maxlon": 11.2033333
+  },
+  "geometry": [
+    { "lat": 60.7082487, "lon": 11.2033333 },
+    { "lat": 60.7084536, "lon": 11.2031736 },
+    { "lat": 60.7086441, "lon": 11.2030257 },
+    { "lat": 60.7090662, "lon": 11.2027133 },
+    { "lat": 60.7093067, "lon": 11.2025301 },
+    { "lat": 60.7095978, "lon": 11.2023009 },
+    { "lat": 60.7112891, "lon": 11.2008462 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "electrified": "contact_line",
+    "frequency": "16.67",
+    "gauge": "1435",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "service": "siding",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 961103981,
+  "bounds": {
+    "minlat": 60.7345803,
+    "minlon": 11.1577304,
+    "maxlat": 60.7405308,
+    "maxlon": 11.1736420
+  },
+  "geometry": [
+    { "lat": 60.7345803, "lon": 11.1736420 },
+    { "lat": 60.7346928, "lon": 11.1733532 },
+    { "lat": 60.7347980, "lon": 11.1730832 },
+    { "lat": 60.7349673, "lon": 11.1726410 },
+    { "lat": 60.7351960, "lon": 11.1720382 },
+    { "lat": 60.7405308, "lon": 11.1577304 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103982,
+  "bounds": {
+    "minlat": 60.7342529,
+    "minlon": 11.1736420,
+    "maxlat": 60.7345803,
+    "maxlon": 11.1744631
+  },
+  "geometry": [
+    { "lat": 60.7342529, "lon": 11.1744631 },
+    { "lat": 60.7345803, "lon": 11.1736420 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103983,
+  "bounds": {
+    "minlat": 60.7342200,
+    "minlon": 11.1735896,
+    "maxlat": 60.7345484,
+    "maxlon": 11.1744081
+  },
+  "geometry": [
+    { "lat": 60.7345484, "lon": 11.1735896 },
+    { "lat": 60.7342200, "lon": 11.1744081 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103984,
+  "bounds": {
+    "minlat": 60.7345484,
+    "minlon": 11.1576443,
+    "maxlat": 60.7405113,
+    "maxlon": 11.1735896
+  },
+  "geometry": [
+    { "lat": 60.7405113, "lon": 11.1576443 },
+    { "lat": 60.7351636, "lon": 11.1719873 },
+    { "lat": 60.7349350, "lon": 11.1725897 },
+    { "lat": 60.7347659, "lon": 11.1730314 },
+    { "lat": 60.7345484, "lon": 11.1735896 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103985,
+  "bounds": {
+    "minlat": 60.6777481,
+    "minlon": 11.2032573,
+    "maxlat": 60.7082330,
+    "maxlon": 11.2139449
+  },
+  "geometry": [
+    { "lat": 60.7082330, "lon": 11.2032573 },
+    { "lat": 60.7074160, "lon": 11.2039609 },
+    { "lat": 60.7062609, "lon": 11.2049584 },
+    { "lat": 60.7058588, "lon": 11.2053064 },
+    { "lat": 60.7054186, "lon": 11.2056796 },
+    { "lat": 60.7050556, "lon": 11.2059855 },
+    { "lat": 60.7047574, "lon": 11.2062272 },
+    { "lat": 60.7043934, "lon": 11.2065111 },
+    { "lat": 60.7040688, "lon": 11.2067579 },
+    { "lat": 60.7037525, "lon": 11.2069876 },
+    { "lat": 60.7034386, "lon": 11.2072100 },
+    { "lat": 60.7028620, "lon": 11.2076006 },
+    { "lat": 60.7025518, "lon": 11.2077960 },
+    { "lat": 60.7023047, "lon": 11.2079446 },
+    { "lat": 60.7018864, "lon": 11.2081949 },
+    { "lat": 60.7015713, "lon": 11.2083782 },
+    { "lat": 60.7011299, "lon": 11.2086162 },
+    { "lat": 60.7005709, "lon": 11.2088871 },
+    { "lat": 60.7000262, "lon": 11.2091408 },
+    { "lat": 60.6994375, "lon": 11.2093900 },
+    { "lat": 60.6988307, "lon": 11.2096199 },
+    { "lat": 60.6975847, "lon": 11.2100436 },
+    { "lat": 60.6965813, "lon": 11.2103749 },
+    { "lat": 60.6954451, "lon": 11.2107450 },
+    { "lat": 60.6946335, "lon": 11.2110105 },
+    { "lat": 60.6939078, "lon": 11.2112486 },
+    { "lat": 60.6934880, "lon": 11.2113818 },
+    { "lat": 60.6929821, "lon": 11.2115474 },
+    { "lat": 60.6923317, "lon": 11.2117460 },
+    { "lat": 60.6917711, "lon": 11.2119072 },
+    { "lat": 60.6913530, "lon": 11.2120157 },
+    { "lat": 60.6909123, "lon": 11.2121147 },
+    { "lat": 60.6901469, "lon": 11.2122653 },
+    { "lat": 60.6894607, "lon": 11.2123771 },
+    { "lat": 60.6889264, "lon": 11.2124582 },
+    { "lat": 60.6883976, "lon": 11.2125304 },
+    { "lat": 60.6853852, "lon": 11.2129282 },
+    { "lat": 60.6835763, "lon": 11.2131647 },
+    { "lat": 60.6804383, "lon": 11.2135823 },
+    { "lat": 60.6787269, "lon": 11.2138071 },
+    { "lat": 60.6777481, "lon": 11.2139449 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103986,
+  "bounds": {
+    "minlat": 60.7116724,
+    "minlon": 11.1934632,
+    "maxlat": 60.7197131,
+    "maxlon": 11.2005163
+  },
+  "geometry": [
+    { "lat": 60.7116724, "lon": 11.2005163 },
+    { "lat": 60.7118261, "lon": 11.2003834 },
+    { "lat": 60.7123847, "lon": 11.1999000 },
+    { "lat": 60.7126018, "lon": 11.1997247 },
+    { "lat": 60.7127881, "lon": 11.1995729 },
+    { "lat": 60.7129571, "lon": 11.1994460 },
+    { "lat": 60.7131947, "lon": 11.1992729 },
+    { "lat": 60.7134665, "lon": 11.1990712 },
+    { "lat": 60.7139154, "lon": 11.1987267 },
+    { "lat": 60.7141284, "lon": 11.1985583 },
+    { "lat": 60.7143732, "lon": 11.1983570 },
+    { "lat": 60.7145662, "lon": 11.1981892 },
+    { "lat": 60.7149323, "lon": 11.1978723 },
+    { "lat": 60.7170425, "lon": 11.1960377 },
+    { "lat": 60.7173761, "lon": 11.1957247 },
+    { "lat": 60.7177003, "lon": 11.1954087 },
+    { "lat": 60.7180394, "lon": 11.1950654 },
+    { "lat": 60.7184771, "lon": 11.1946372 },
+    { "lat": 60.7186759, "lon": 11.1944314 },
+    { "lat": 60.7188533, "lon": 11.1942545 },
+    { "lat": 60.7190196, "lon": 11.1940940 },
+    { "lat": 60.7192566, "lon": 11.1938736 },
+    { "lat": 60.7197131, "lon": 11.1934632 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "electrified": "contact_line",
+    "frequency": "16.67",
+    "gauge": "1435",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "service": "siding",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 961103988,
+  "bounds": {
+    "minlat": 60.7405113,
+    "minlon": 11.1570363,
+    "maxlat": 60.7407387,
+    "maxlon": 11.1576443
+  },
+  "geometry": [
+    { "lat": 60.7407387, "lon": 11.1570363 },
+    { "lat": 60.7405113, "lon": 11.1576443 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103989,
+  "bounds": {
+    "minlat": 60.7239727,
+    "minlon": 11.1744081,
+    "maxlat": 60.7342200,
+    "maxlon": 11.1896765
+  },
+  "geometry": [
+    { "lat": 60.7342200, "lon": 11.1744081 },
+    { "lat": 60.7339618, "lon": 11.1750262 },
+    { "lat": 60.7337099, "lon": 11.1756146 },
+    { "lat": 60.7333822, "lon": 11.1763575 },
+    { "lat": 60.7330543, "lon": 11.1770751 },
+    { "lat": 60.7327057, "lon": 11.1778048 },
+    { "lat": 60.7321753, "lon": 11.1788674 },
+    { "lat": 60.7316526, "lon": 11.1798549 },
+    { "lat": 60.7312062, "lon": 11.1806535 },
+    { "lat": 60.7308172, "lon": 11.1813312 },
+    { "lat": 60.7303897, "lon": 11.1820373 },
+    { "lat": 60.7300032, "lon": 11.1826465 },
+    { "lat": 60.7295558, "lon": 11.1833271 },
+    { "lat": 60.7292333, "lon": 11.1838050 },
+    { "lat": 60.7288592, "lon": 11.1843295 },
+    { "lat": 60.7284968, "lon": 11.1848232 },
+    { "lat": 60.7281886, "lon": 11.1852305 },
+    { "lat": 60.7277847, "lon": 11.1857435 },
+    { "lat": 60.7274634, "lon": 11.1861392 },
+    { "lat": 60.7271708, "lon": 11.1864852 },
+    { "lat": 60.7268765, "lon": 11.1868238 },
+    { "lat": 60.7265964, "lon": 11.1871377 },
+    { "lat": 60.7263135, "lon": 11.1874516 },
+    { "lat": 60.7260080, "lon": 11.1877719 },
+    { "lat": 60.7257030, "lon": 11.1880798 },
+    { "lat": 60.7254103, "lon": 11.1883655 },
+    { "lat": 60.7248931, "lon": 11.1888582 },
+    { "lat": 60.7244967, "lon": 11.1892168 },
+    { "lat": 60.7239727, "lon": 11.1896765 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103990,
+  "bounds": {
+    "minlat": 60.7768044,
+    "minlon": 11.1046666,
+    "maxlat": 60.7787454,
+    "maxlon": 11.1057116
+  },
+  "geometry": [
+    { "lat": 60.7787454, "lon": 11.1046666 },
+    { "lat": 60.7786043, "lon": 11.1047630 },
+    { "lat": 60.7784728, "lon": 11.1048488 },
+    { "lat": 60.7783066, "lon": 11.1049541 },
+    { "lat": 60.7781295, "lon": 11.1050626 },
+    { "lat": 60.7779644, "lon": 11.1051616 },
+    { "lat": 60.7778146, "lon": 11.1052444 },
+    { "lat": 60.7776262, "lon": 11.1053426 },
+    { "lat": 60.7774452, "lon": 11.1054337 },
+    { "lat": 60.7772653, "lon": 11.1055171 },
+    { "lat": 60.7770888, "lon": 11.1055955 },
+    { "lat": 60.7769111, "lon": 11.1056680 },
+    { "lat": 60.7768044, "lon": 11.1057116 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103991,
+  "bounds": {
+    "minlat": 60.7787454,
+    "minlon": 11.1028576,
+    "maxlat": 60.7808352,
+    "maxlon": 11.1046666
+  },
+  "geometry": [
+    { "lat": 60.7808352, "lon": 11.1028576 },
+    { "lat": 60.7806962, "lon": 11.1030039 },
+    { "lat": 60.7805190, "lon": 11.1031895 },
+    { "lat": 60.7802107, "lon": 11.1034954 },
+    { "lat": 60.7799272, "lon": 11.1037565 },
+    { "lat": 60.7797864, "lon": 11.1038853 },
+    { "lat": 60.7795998, "lon": 11.1040077 },
+    { "lat": 60.7793743, "lon": 11.1041916 },
+    { "lat": 60.7791828, "lon": 11.1043431 },
+    { "lat": 60.7789319, "lon": 11.1045307 },
+    { "lat": 60.7787454, "lon": 11.1046666 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103992,
+  "bounds": {
+    "minlat": 60.7714960,
+    "minlon": 11.1063803,
+    "maxlat": 60.7729119,
+    "maxlon": 11.1065026
+  },
+  "geometry": [
+    { "lat": 60.7729119, "lon": 11.1063803 },
+    { "lat": 60.7714960, "lon": 11.1065026 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103993,
+  "bounds": {
+    "minlat": 60.7729119,
+    "minlon": 11.1057116,
+    "maxlat": 60.7768044,
+    "maxlon": 11.1063803
+  },
+  "geometry": [
+    { "lat": 60.7768044, "lon": 11.1057116 },
+    { "lat": 60.7764980, "lon": 11.1058275 },
+    { "lat": 60.7762192, "lon": 11.1059162 },
+    { "lat": 60.7760150, "lon": 11.1059761 },
+    { "lat": 60.7757798, "lon": 11.1060364 },
+    { "lat": 60.7755346, "lon": 11.1060924 },
+    { "lat": 60.7752792, "lon": 11.1061382 },
+    { "lat": 60.7749963, "lon": 11.1061829 },
+    { "lat": 60.7747183, "lon": 11.1062158 },
+    { "lat": 60.7744602, "lon": 11.1062425 },
+    { "lat": 60.7737013, "lon": 11.1063124 },
+    { "lat": 60.7733744, "lon": 11.1063415 },
+    { "lat": 60.7729119, "lon": 11.1063803 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103994,
+  "bounds": {
+    "minlat": 60.7480116,
+    "minlon": 11.1065026,
+    "maxlat": 60.7714960,
+    "maxlon": 11.1375119
+  },
+  "geometry": [
+    { "lat": 60.7714960, "lon": 11.1065026 },
+    { "lat": 60.7710970, "lon": 11.1065385 },
+    { "lat": 60.7707440, "lon": 11.1065679 },
+    { "lat": 60.7704228, "lon": 11.1066014 },
+    { "lat": 60.7701695, "lon": 11.1066251 },
+    { "lat": 60.7698865, "lon": 11.1066537 },
+    { "lat": 60.7695268, "lon": 11.1066921 },
+    { "lat": 60.7691951, "lon": 11.1067390 },
+    { "lat": 60.7689249, "lon": 11.1067822 },
+    { "lat": 60.7686538, "lon": 11.1068299 },
+    { "lat": 60.7681151, "lon": 11.1069443 },
+    { "lat": 60.7678584, "lon": 11.1070052 },
+    { "lat": 60.7675766, "lon": 11.1070840 },
+    { "lat": 60.7673259, "lon": 11.1071565 },
+    { "lat": 60.7670441, "lon": 11.1072457 },
+    { "lat": 60.7667883, "lon": 11.1073347 },
+    { "lat": 60.7664937, "lon": 11.1074461 },
+    { "lat": 60.7662561, "lon": 11.1075392 },
+    { "lat": 60.7659598, "lon": 11.1076641 },
+    { "lat": 60.7656928, "lon": 11.1077885 },
+    { "lat": 60.7654819, "lon": 11.1078842 },
+    { "lat": 60.7650948, "lon": 11.1080812 },
+    { "lat": 60.7648183, "lon": 11.1082294 },
+    { "lat": 60.7645180, "lon": 11.1083986 },
+    { "lat": 60.7642618, "lon": 11.1085495 },
+    { "lat": 60.7640004, "lon": 11.1087109 },
+    { "lat": 60.7637831, "lon": 11.1088511 },
+    { "lat": 60.7634944, "lon": 11.1090453 },
+    { "lat": 60.7632533, "lon": 11.1092168 },
+    { "lat": 60.7629504, "lon": 11.1094391 },
+    { "lat": 60.7626726, "lon": 11.1096465 },
+    { "lat": 60.7623167, "lon": 11.1099303 },
+    { "lat": 60.7620354, "lon": 11.1101703 },
+    { "lat": 60.7617420, "lon": 11.1104242 },
+    { "lat": 60.7614748, "lon": 11.1106639 },
+    { "lat": 60.7612147, "lon": 11.1109044 },
+    { "lat": 60.7609162, "lon": 11.1111947 },
+    { "lat": 60.7605867, "lon": 11.1115238 },
+    { "lat": 60.7603294, "lon": 11.1117930 },
+    { "lat": 60.7600474, "lon": 11.1120920 },
+    { "lat": 60.7597777, "lon": 11.1123955 },
+    { "lat": 60.7594751, "lon": 11.1127463 },
+    { "lat": 60.7591438, "lon": 11.1131389 },
+    { "lat": 60.7588302, "lon": 11.1135256 },
+    { "lat": 60.7585786, "lon": 11.1138510 },
+    { "lat": 60.7582387, "lon": 11.1143043 },
+    { "lat": 60.7578938, "lon": 11.1147827 },
+    { "lat": 60.7575617, "lon": 11.1152567 },
+    { "lat": 60.7572898, "lon": 11.1156650 },
+    { "lat": 60.7570426, "lon": 11.1160446 },
+    { "lat": 60.7567960, "lon": 11.1164347 },
+    { "lat": 60.7565558, "lon": 11.1168259 },
+    { "lat": 60.7562916, "lon": 11.1172641 },
+    { "lat": 60.7560527, "lon": 11.1176799 },
+    { "lat": 60.7558523, "lon": 11.1180318 },
+    { "lat": 60.7556527, "lon": 11.1183950 },
+    { "lat": 60.7554628, "lon": 11.1187499 },
+    { "lat": 60.7552631, "lon": 11.1191277 },
+    { "lat": 60.7550607, "lon": 11.1195225 },
+    { "lat": 60.7548411, "lon": 11.1199579 },
+    { "lat": 60.7546401, "lon": 11.1203726 },
+    { "lat": 60.7543881, "lon": 11.1209026 },
+    { "lat": 60.7540672, "lon": 11.1216078 },
+    { "lat": 60.7539406, "lon": 11.1218917 },
+    { "lat": 60.7537983, "lon": 11.1222183 },
+    { "lat": 60.7536775, "lon": 11.1225005 },
+    { "lat": 60.7535667, "lon": 11.1227609 },
+    { "lat": 60.7534426, "lon": 11.1230629 },
+    { "lat": 60.7533100, "lon": 11.1233904 },
+    { "lat": 60.7531340, "lon": 11.1238270 },
+    { "lat": 60.7529101, "lon": 11.1243939 },
+    { "lat": 60.7527165, "lon": 11.1249008 },
+    { "lat": 60.7523423, "lon": 11.1258894 },
+    { "lat": 60.7519644, "lon": 11.1268948 },
+    { "lat": 60.7516153, "lon": 11.1278320 },
+    { "lat": 60.7512851, "lon": 11.1287249 },
+    { "lat": 60.7510279, "lon": 11.1294176 },
+    { "lat": 60.7507969, "lon": 11.1300326 },
+    { "lat": 60.7504478, "lon": 11.1309710 },
+    { "lat": 60.7480116, "lon": 11.1375119 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103995,
+  "bounds": {
+    "minlat": 60.7405308,
+    "minlon": 11.1571271,
+    "maxlat": 60.7407567,
+    "maxlon": 11.1577304
+  },
+  "geometry": [
+    { "lat": 60.7405308, "lon": 11.1577304 },
+    { "lat": 60.7407567, "lon": 11.1571271 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103996,
+  "bounds": {
+    "minlat": 60.7201169,
+    "minlon": 11.1744631,
+    "maxlat": 60.7342529,
+    "maxlon": 11.1931151
+  },
+  "geometry": [
+    { "lat": 60.7201169, "lon": 11.1931151 },
+    { "lat": 60.7219219, "lon": 11.1915602 },
+    { "lat": 60.7236123, "lon": 11.1901060 },
+    { "lat": 60.7245183, "lon": 11.1893150 },
+    { "lat": 60.7249153, "lon": 11.1889527 },
+    { "lat": 60.7254328, "lon": 11.1884631 },
+    { "lat": 60.7257225, "lon": 11.1881780 },
+    { "lat": 60.7260282, "lon": 11.1878671 },
+    { "lat": 60.7263336, "lon": 11.1875449 },
+    { "lat": 60.7266166, "lon": 11.1872383 },
+    { "lat": 60.7268979, "lon": 11.1869187 },
+    { "lat": 60.7271975, "lon": 11.1865710 },
+    { "lat": 60.7274919, "lon": 11.1862274 },
+    { "lat": 60.7278066, "lon": 11.1858357 },
+    { "lat": 60.7282162, "lon": 11.1853151 },
+    { "lat": 60.7285253, "lon": 11.1849083 },
+    { "lat": 60.7288874, "lon": 11.1844094 },
+    { "lat": 60.7292602, "lon": 11.1838825 },
+    { "lat": 60.7295832, "lon": 11.1834094 },
+    { "lat": 60.7300344, "lon": 11.1827282 },
+    { "lat": 60.7304161, "lon": 11.1821117 },
+    { "lat": 60.7308453, "lon": 11.1814043 },
+    { "lat": 60.7312383, "lon": 11.1807315 },
+    { "lat": 60.7316828, "lon": 11.1799291 },
+    { "lat": 60.7322078, "lon": 11.1789321 },
+    { "lat": 60.7327365, "lon": 11.1778731 },
+    { "lat": 60.7330869, "lon": 11.1771369 },
+    { "lat": 60.7334121, "lon": 11.1764225 },
+    { "lat": 60.7337421, "lon": 11.1756761 },
+    { "lat": 60.7339935, "lon": 11.1750878 },
+    { "lat": 60.7342529, "lon": 11.1744631 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103997,
+  "bounds": {
+    "minlat": 60.7729136,
+    "minlon": 11.1057959,
+    "maxlat": 60.7768123,
+    "maxlon": 11.1064653
+  },
+  "geometry": [
+    { "lat": 60.7729136, "lon": 11.1064653 },
+    { "lat": 60.7733762, "lon": 11.1064264 },
+    { "lat": 60.7737031, "lon": 11.1063973 },
+    { "lat": 60.7744622, "lon": 11.1063275 },
+    { "lat": 60.7747206, "lon": 11.1063007 },
+    { "lat": 60.7749991, "lon": 11.1062678 },
+    { "lat": 60.7752826, "lon": 11.1062230 },
+    { "lat": 60.7755387, "lon": 11.1061770 },
+    { "lat": 60.7757847, "lon": 11.1061209 },
+    { "lat": 60.7760206, "lon": 11.1060604 },
+    { "lat": 60.7762254, "lon": 11.1060003 },
+    { "lat": 60.7765048, "lon": 11.1059114 },
+    { "lat": 60.7768123, "lon": 11.1057959 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103998,
+  "bounds": {
+    "minlat": 60.7714978,
+    "minlon": 11.1064653,
+    "maxlat": 60.7729136,
+    "maxlon": 11.1065867
+  },
+  "geometry": [
+    { "lat": 60.7714978, "lon": 11.1065867 },
+    { "lat": 60.7729136, "lon": 11.1064653 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961103999,
+  "bounds": {
+    "minlat": 60.7787596,
+    "minlon": 11.1028734,
+    "maxlat": 60.7809113,
+    "maxlon": 11.1047479
+  },
+  "geometry": [
+    { "lat": 60.7787596, "lon": 11.1047479 },
+    { "lat": 60.7789462, "lon": 11.1046120 },
+    { "lat": 60.7791974, "lon": 11.1044241 },
+    { "lat": 60.7793900, "lon": 11.1042720 },
+    { "lat": 60.7796161, "lon": 11.1040874 },
+    { "lat": 60.7797867, "lon": 11.1039745 },
+    { "lat": 60.7799455, "lon": 11.1038369 },
+    { "lat": 60.7802284, "lon": 11.1035735 },
+    { "lat": 60.7805339, "lon": 11.1032682 },
+    { "lat": 60.7807147, "lon": 11.1030798 },
+    { "lat": 60.7809113, "lon": 11.1028734 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961104000,
+  "bounds": {
+    "minlat": 60.7768123,
+    "minlon": 11.1047479,
+    "maxlat": 60.7787596,
+    "maxlon": 11.1057959
+  },
+  "geometry": [
+    { "lat": 60.7768123, "lon": 11.1057959 },
+    { "lat": 60.7770974, "lon": 11.1056787 },
+    { "lat": 60.7772734, "lon": 11.1056020 },
+    { "lat": 60.7774541, "lon": 11.1055191 },
+    { "lat": 60.7776365, "lon": 11.1054263 },
+    { "lat": 60.7778254, "lon": 11.1053279 },
+    { "lat": 60.7779759, "lon": 11.1052448 },
+    { "lat": 60.7781415, "lon": 11.1051454 },
+    { "lat": 60.7783189, "lon": 11.1050367 },
+    { "lat": 60.7784854, "lon": 11.1049312 },
+    { "lat": 60.7786174, "lon": 11.1048451 },
+    { "lat": 60.7787596, "lon": 11.1047479 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "-1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "tunnel": "yes",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 961104001,
+  "bounds": {
+    "minlat": 60.6777497,
+    "minlon": 11.2033333,
+    "maxlat": 60.7082487,
+    "maxlon": 11.2140247
+  },
+  "geometry": [
+    { "lat": 60.6777497, "lon": 11.2140247 },
+    { "lat": 60.6787285, "lon": 11.2138973 },
+    { "lat": 60.6804457, "lon": 11.2136621 },
+    { "lat": 60.6824649, "lon": 11.2133937 },
+    { "lat": 60.6835768, "lon": 11.2132458 },
+    { "lat": 60.6853856, "lon": 11.2130094 },
+    { "lat": 60.6883980, "lon": 11.2126116 },
+    { "lat": 60.6889271, "lon": 11.2125394 },
+    { "lat": 60.6894616, "lon": 11.2124582 },
+    { "lat": 60.6901483, "lon": 11.2123463 },
+    { "lat": 60.6909142, "lon": 11.2121956 },
+    { "lat": 60.6913556, "lon": 11.2120965 },
+    { "lat": 60.6917744, "lon": 11.2119878 },
+    { "lat": 60.6923354, "lon": 11.2118265 },
+    { "lat": 60.6929862, "lon": 11.2116278 },
+    { "lat": 60.6934922, "lon": 11.2114621 },
+    { "lat": 60.6939121, "lon": 11.2113289 },
+    { "lat": 60.6946378, "lon": 11.2110908 },
+    { "lat": 60.6954494, "lon": 11.2108253 },
+    { "lat": 60.6965856, "lon": 11.2104552 },
+    { "lat": 60.6975892, "lon": 11.2101238 },
+    { "lat": 60.6988356, "lon": 11.2096999 },
+    { "lat": 60.6994432, "lon": 11.2094698 },
+    { "lat": 60.7000328, "lon": 11.2092203 },
+    { "lat": 60.7005782, "lon": 11.2089662 },
+    { "lat": 60.7011378, "lon": 11.2086950 },
+    { "lat": 60.7015802, "lon": 11.2084565 },
+    { "lat": 60.7018958, "lon": 11.2082729 },
+    { "lat": 60.7023142, "lon": 11.2080225 },
+    { "lat": 60.7025617, "lon": 11.2078737 },
+    { "lat": 60.7028725, "lon": 11.2076779 },
+    { "lat": 60.7031462, "lon": 11.2074923 },
+    { "lat": 60.7034498, "lon": 11.2072868 },
+    { "lat": 60.7037642, "lon": 11.2070641 },
+    { "lat": 60.7040809, "lon": 11.2068341 },
+    { "lat": 60.7044059, "lon": 11.2065869 },
+    { "lat": 60.7047704, "lon": 11.2063027 },
+    { "lat": 60.7050691, "lon": 11.2060606 },
+    { "lat": 60.7054324, "lon": 11.2057544 },
+    { "lat": 60.7058727, "lon": 11.2053811 },
+    { "lat": 60.7062733, "lon": 11.2050350 },
+    { "lat": 60.7066646, "lon": 11.2046972 },
+    { "lat": 60.7074274, "lon": 11.2040383 },
+    { "lat": 60.7082487, "lon": 11.2033333 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1066861894,
+  "bounds": {
+    "minlat": 60.6680944,
+    "minlon": 11.2162596,
+    "maxlat": 60.6698008,
+    "maxlon": 11.2169331
+  },
+  "geometry": [
+    { "lat": 60.6680944, "lon": 11.2169331 },
+    { "lat": 60.6687914, "lon": 11.2166575 },
+    { "lat": 60.6698008, "lon": 11.2162596 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1066861895,
+  "bounds": {
+    "minlat": 60.7816856,
+    "minlon": 11.1003646,
+    "maxlat": 60.7828617,
+    "maxlon": 11.1019624
+  },
+  "geometry": [
+    { "lat": 60.7816856, "lon": 11.1019624 },
+    { "lat": 60.7820576, "lon": 11.1014789 },
+    { "lat": 60.7828617, "lon": 11.1003646 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1066861896,
+  "bounds": {
+    "minlat": 60.6757330,
+    "minlon": 11.2140483,
+    "maxlat": 60.6799130,
+    "maxlon": 11.2144168
+  },
+  "geometry": [
+    { "lat": 60.6757330, "lon": 11.2144168 },
+    { "lat": 60.6760869, "lon": 11.2143651 },
+    { "lat": 60.6764681, "lon": 11.2143182 },
+    { "lat": 60.6768120, "lon": 11.2142806 },
+    { "lat": 60.6772158, "lon": 11.2142441 },
+    { "lat": 60.6777326, "lon": 11.2142066 },
+    { "lat": 60.6789987, "lon": 11.2141328 },
+    { "lat": 60.6793312, "lon": 11.2141093 },
+    { "lat": 60.6796119, "lon": 11.2140825 },
+    { "lat": 60.6799130, "lon": 11.2140483 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "name": "Dovrebanen",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1217054616,
+  "bounds": {
+    "minlat": 60.5557357,
+    "minlon": 11.2494799,
+    "maxlat": 60.5568150,
+    "maxlon": 11.2504464
+  },
+  "geometry": [
+    { "lat": 60.5557357, "lon": 11.2494799 },
+    { "lat": 60.5563001, "lon": 11.2499720 },
+    { "lat": 60.5568150, "lon": 11.2504464 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "railway:preferred_direction": "forward",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1217186908,
+  "bounds": {
+    "minlat": 60.5465779,
+    "minlon": 11.2460821,
+    "maxlat": 60.5471638,
+    "maxlon": 11.2461114
+  },
+  "geometry": [
+    { "lat": 60.5471638, "lon": 11.2461114 },
+    { "lat": 60.5470193, "lon": 11.2461043 },
+    { "lat": 60.5465779, "lon": 11.2460821 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:railway": "rail",
+    "electrified": "contact_line",
+    "frequency": "16.67",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "200",
+    "name": "Dovrebanen",
+    "passenger_lines": "1",
+    "railway": "construction",
+    "railway:atc": "yes",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 1217186911,
+  "bounds": {
+    "minlat": 60.5465801,
+    "minlon": 11.2461677,
+    "maxlat": 60.5480175,
+    "maxlon": 11.2462955
+  },
+  "geometry": [
+    { "lat": 60.5465801, "lon": 11.2461677 },
+    { "lat": 60.5470165, "lon": 11.2461875 },
+    { "lat": 60.5472981, "lon": 11.2462208 },
+    { "lat": 60.5477782, "lon": 11.2462664 },
+    { "lat": 60.5480175, "lon": 11.2462955 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "200",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "railway": "construction",
+    "railway:preferred_direction": "forward",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1413830732,
+  "bounds": {
+    "minlat": 60.5471638,
+    "minlon": 11.2461114,
+    "maxlat": 60.5512709,
+    "maxlon": 11.2468250
+  },
+  "geometry": [
+    { "lat": 60.5512709, "lon": 11.2468250 },
+    { "lat": 60.5502708, "lon": 11.2465259 },
+    { "lat": 60.5493669, "lon": 11.2463491 },
+    { "lat": 60.5486943, "lon": 11.2462665 },
+    { "lat": 60.5480545, "lon": 11.2462168 },
+    { "lat": 60.5471638, "lon": 11.2461114 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "200",
+    "name": "Dovrebanen",
+    "railway": "construction",
+    "railway:preferred_direction": "forward",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1430815412,
+  "bounds": {
+    "minlat": 60.5990902,
+    "minlon": 11.2556133,
+    "maxlat": 60.6068382,
+    "maxlon": 11.2623256
+  },
+  "geometry": [
+    { "lat": 60.5990902, "lon": 11.2623256 },
+    { "lat": 60.5993695, "lon": 11.2621351 },
+    { "lat": 60.5998607, "lon": 11.2617965 },
+    { "lat": 60.6002676, "lon": 11.2615145 },
+    { "lat": 60.6006271, "lon": 11.2612572 },
+    { "lat": 60.6009901, "lon": 11.2609912 },
+    { "lat": 60.6012764, "lon": 11.2607783 },
+    { "lat": 60.6015821, "lon": 11.2605435 },
+    { "lat": 60.6018833, "lon": 11.2603053 },
+    { "lat": 60.6021904, "lon": 11.2600566 },
+    { "lat": 60.6024715, "lon": 11.2598236 },
+    { "lat": 60.6028624, "lon": 11.2594886 },
+    { "lat": 60.6030582, "lon": 11.2593157 },
+    { "lat": 60.6032539, "lon": 11.2591427 },
+    { "lat": 60.6036541, "lon": 11.2587776 },
+    { "lat": 60.6040729, "lon": 11.2583818 },
+    { "lat": 60.6044453, "lon": 11.2580218 },
+    { "lat": 60.6048351, "lon": 11.2576363 },
+    { "lat": 60.6052283, "lon": 11.2572430 },
+    { "lat": 60.6068382, "lon": 11.2556133 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "4",
+    "railway": "construction",
+    "railway:track_ref": "4",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1430815413,
+  "bounds": {
+    "minlat": 60.5990902,
+    "minlon": 11.2556133,
+    "maxlat": 60.6068382,
+    "maxlon": 11.2623256
+  },
+  "geometry": [
+    { "lat": 60.5990902, "lon": 11.2623256 },
+    { "lat": 60.5994300, "lon": 11.2621490 },
+    { "lat": 60.5996666, "lon": 11.2620107 },
+    { "lat": 60.6001911, "lon": 11.2616596 },
+    { "lat": 60.6009951, "lon": 11.2610818 },
+    { "lat": 60.6018986, "lon": 11.2603854 },
+    { "lat": 60.6022024, "lon": 11.2601412 },
+    { "lat": 60.6024845, "lon": 11.2599068 },
+    { "lat": 60.6032678, "lon": 11.2592290 },
+    { "lat": 60.6040920, "lon": 11.2584616 },
+    { "lat": 60.6044659, "lon": 11.2581028 },
+    { "lat": 60.6052500, "lon": 11.2573317 },
+    { "lat": 60.6062981, "lon": 11.2562645 },
+    { "lat": 60.6065874, "lon": 11.2559391 },
+    { "lat": 60.6068382, "lon": 11.2556133 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "maxspeed": "80",
+    "name": "Dovrebanen",
+    "passenger_lines": "4",
+    "railway": "construction",
+    "railway:track_ref": "3",
+    "service": "siding"
+  }
+},
+{
+  "type": "way",
+  "id": 1430815414,
+  "bounds": {
+    "minlat": 60.5990770,
+    "minlon": 11.2555358,
+    "maxlat": 60.6068220,
+    "maxlon": 11.2622459
+  },
+  "geometry": [
+    { "lat": 60.6068220, "lon": 11.2555358 },
+    { "lat": 60.6066528, "lon": 11.2556571 },
+    { "lat": 60.6064747, "lon": 11.2558115 },
+    { "lat": 60.6062367, "lon": 11.2560261 },
+    { "lat": 60.6051887, "lon": 11.2570760 },
+    { "lat": 60.6044052, "lon": 11.2578549 },
+    { "lat": 60.6040313, "lon": 11.2582176 },
+    { "lat": 60.6032233, "lon": 11.2589778 },
+    { "lat": 60.6024346, "lon": 11.2596583 },
+    { "lat": 60.6021467, "lon": 11.2599048 },
+    { "lat": 60.6018530, "lon": 11.2601414 },
+    { "lat": 60.6009537, "lon": 11.2608249 },
+    { "lat": 60.6001558, "lon": 11.2614056 },
+    { "lat": 60.5996253, "lon": 11.2617927 },
+    { "lat": 60.5994031, "lon": 11.2619682 },
+    { "lat": 60.5990770, "lon": 11.2622459 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "maxspeed": "80",
+    "name": "Dovrebanen",
+    "passenger_lines": "4",
+    "railway": "construction",
+    "railway:track_ref": "6",
+    "service": "siding"
+  }
+},
+{
+  "type": "way",
+  "id": 1430863751,
+  "bounds": {
+    "minlat": 60.7871792,
+    "minlon": 11.0934489,
+    "maxlat": 60.7876247,
+    "maxlon": 11.0940932
+  },
+  "geometry": [
+    { "lat": 60.7876247, "lon": 11.0934489 },
+    { "lat": 60.7871792, "lon": 11.0940932 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1430863752,
+  "bounds": {
+    "minlat": 60.7871528,
+    "minlon": 11.0933698,
+    "maxlat": 60.7876067,
+    "maxlon": 11.0940275
+  },
+  "geometry": [
+    { "lat": 60.7876067, "lon": 11.0933698 },
+    { "lat": 60.7871528, "lon": 11.0940275 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1430863753,
+  "bounds": {
+    "minlat": 60.7876247,
+    "minlon": 11.0905235,
+    "maxlat": 60.7895193,
+    "maxlon": 11.0934489
+  },
+  "geometry": [
+    { "lat": 60.7876247, "lon": 11.0934489 },
+    { "lat": 60.7884978, "lon": 11.0922862 },
+    { "lat": 60.7889058, "lon": 11.0916760 },
+    { "lat": 60.7895193, "lon": 11.0905235 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1430863754,
+  "bounds": {
+    "minlat": 60.7876067,
+    "minlon": 11.0904564,
+    "maxlat": 60.7894757,
+    "maxlon": 11.0933698
+  },
+  "geometry": [
+    { "lat": 60.7876067, "lon": 11.0933698 },
+    { "lat": 60.7882192, "lon": 11.0925578 },
+    { "lat": 60.7884788, "lon": 11.0922136 },
+    { "lat": 60.7888833, "lon": 11.0916140 },
+    { "lat": 60.7894757, "lon": 11.0904564 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1430863755,
+  "bounds": {
+    "minlat": 60.7828617,
+    "minlon": 11.0940932,
+    "maxlat": 60.7871792,
+    "maxlon": 11.1003646
+  },
+  "geometry": [
+    { "lat": 60.7871792, "lon": 11.0940932 },
+    { "lat": 60.7828617, "lon": 11.1003646 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1430863756,
+  "bounds": {
+    "minlat": 60.7828372,
+    "minlon": 11.0940275,
+    "maxlat": 60.7871528,
+    "maxlon": 11.1002920
+  },
+  "geometry": [
+    { "lat": 60.7871528, "lon": 11.0940275 },
+    { "lat": 60.7828372, "lon": 11.1002920 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1443890963,
+  "bounds": {
+    "minlat": 60.6068382,
+    "minlon": 11.2522738,
+    "maxlat": 60.6101324,
+    "maxlon": 11.2556133
+  },
+  "geometry": [
+    { "lat": 60.6068382, "lon": 11.2556133 },
+    { "lat": 60.6078450, "lon": 11.2545930 },
+    { "lat": 60.6092021, "lon": 11.2532170 },
+    { "lat": 60.6101324, "lon": 11.2522738 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1443890964,
+  "bounds": {
+    "minlat": 60.5981308,
+    "minlon": 11.2623256,
+    "maxlat": 60.5990902,
+    "maxlon": 11.2629810
+  },
+  "geometry": [
+    { "lat": 60.5981308, "lon": 11.2629810 },
+    { "lat": 60.5990902, "lon": 11.2623256 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1443890965,
+  "bounds": {
+    "minlat": 60.5981178,
+    "minlon": 11.2622459,
+    "maxlat": 60.5990770,
+    "maxlon": 11.2629139
+  },
+  "geometry": [
+    { "lat": 60.5990770, "lon": 11.2622459 },
+    { "lat": 60.5981178, "lon": 11.2629139 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1443890966,
+  "bounds": {
+    "minlat": 60.5990770,
+    "minlon": 11.2555358,
+    "maxlat": 60.6068220,
+    "maxlon": 11.2622459
+  },
+  "geometry": [
+    { "lat": 60.6068220, "lon": 11.2555358 },
+    { "lat": 60.6052107, "lon": 11.2571674 },
+    { "lat": 60.6048162, "lon": 11.2575612 },
+    { "lat": 60.6044278, "lon": 11.2579475 },
+    { "lat": 60.6040557, "lon": 11.2583072 },
+    { "lat": 60.6036373, "lon": 11.2587027 },
+    { "lat": 60.6032376, "lon": 11.2590673 },
+    { "lat": 60.6028465, "lon": 11.2594129 },
+    { "lat": 60.6024561, "lon": 11.2597475 },
+    { "lat": 60.6021754, "lon": 11.2599802 },
+    { "lat": 60.6018686, "lon": 11.2602287 },
+    { "lat": 60.6015677, "lon": 11.2604666 },
+    { "lat": 60.6012624, "lon": 11.2607011 },
+    { "lat": 60.6009763, "lon": 11.2609138 },
+    { "lat": 60.6006135, "lon": 11.2611796 },
+    { "lat": 60.6002544, "lon": 11.2614367 },
+    { "lat": 60.5998477, "lon": 11.2617185 },
+    { "lat": 60.5993548, "lon": 11.2620563 },
+    { "lat": 60.5990770, "lon": 11.2622459 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "4",
+    "railway": "construction",
+    "railway:track_ref": "5",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1443890967,
+  "bounds": {
+    "minlat": 60.6101324,
+    "minlon": 11.2477660,
+    "maxlat": 60.6145775,
+    "maxlon": 11.2522738
+  },
+  "geometry": [
+    { "lat": 60.6101324, "lon": 11.2522738 },
+    { "lat": 60.6125233, "lon": 11.2498506 },
+    { "lat": 60.6145775, "lon": 11.2477660 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1443890968,
+  "bounds": {
+    "minlat": 60.6068220,
+    "minlon": 11.2476910,
+    "maxlat": 60.6145589,
+    "maxlon": 11.2555358
+  },
+  "geometry": [
+    { "lat": 60.6145589, "lon": 11.2476910 },
+    { "lat": 60.6125032, "lon": 11.2497756 },
+    { "lat": 60.6114846, "lon": 11.2508084 },
+    { "lat": 60.6101129, "lon": 11.2521994 },
+    { "lat": 60.6091835, "lon": 11.2531413 },
+    { "lat": 60.6078235, "lon": 11.2545196 },
+    { "lat": 60.6068220, "lon": 11.2555358 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1443890969,
+  "bounds": {
+    "minlat": 60.6145775,
+    "minlon": 11.2456764,
+    "maxlat": 60.6166384,
+    "maxlon": 11.2477660
+  },
+  "geometry": [
+    { "lat": 60.6145775, "lon": 11.2477660 },
+    { "lat": 60.6156204, "lon": 11.2467086 },
+    { "lat": 60.6166384, "lon": 11.2456764 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "railway:track_ref": "1",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1443890970,
+  "bounds": {
+    "minlat": 60.6145589,
+    "minlon": 11.2456016,
+    "maxlat": 60.6166196,
+    "maxlon": 11.2476910
+  },
+  "geometry": [
+    { "lat": 60.6166196, "lon": 11.2456016 },
+    { "lat": 60.6156075, "lon": 11.2466278 },
+    { "lat": 60.6154741, "lon": 11.2467630 },
+    { "lat": 60.6145589, "lon": 11.2476910 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "railway:track_ref": "2",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1446518600,
+  "bounds": {
+    "minlat": 60.7882192,
+    "minlon": 11.0903747,
+    "maxlat": 60.7894536,
+    "maxlon": 11.0925578
+  },
+  "geometry": [
+    { "lat": 60.7894536, "lon": 11.0903747 },
+    { "lat": 60.7888563, "lon": 11.0915537 },
+    { "lat": 60.7882192, "lon": 11.0925578 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "layer": "1",
+    "name": "Dovrebanen",
+    "operator": "Bane NOR",
+    "proposed": "rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.67",
+    "proposed:railway": "rail",
+    "proposed:railway:etcs": "2",
+    "proposed:voltage": "15000",
+    "railway": "proposed",
+    "service": "siding"
+  }
+},
+{
+  "type": "way",
+  "id": 1468469060,
+  "bounds": {
+    "minlat": 60.7407387,
+    "minlon": 11.1375119,
+    "maxlat": 60.7480116,
+    "maxlon": 11.1570363
+  },
+  "geometry": [
+    { "lat": 60.7480116, "lon": 11.1375119 },
+    { "lat": 60.7407387, "lon": 11.1570363 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1468469061,
+  "bounds": {
+    "minlat": 60.7407567,
+    "minlon": 11.1375606,
+    "maxlat": 60.7480453,
+    "maxlon": 11.1571271
+  },
+  "geometry": [
+    { "lat": 60.7407567, "lon": 11.1571271 },
+    { "lat": 60.7408746, "lon": 11.1568106 },
+    { "lat": 60.7480453, "lon": 11.1375606 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "2",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1570676237,
+  "bounds": {
+    "minlat": 60.7082487,
+    "minlon": 11.2007337,
+    "maxlat": 60.7112657,
+    "maxlon": 11.2033333
+  },
+  "geometry": [
+    { "lat": 60.7082487, "lon": 11.2033333 },
+    { "lat": 60.7090474, "lon": 11.2026424 },
+    { "lat": 60.7112657, "lon": 11.2007337 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 1570676238,
+  "bounds": {
+    "minlat": 60.7082330,
+    "minlon": 11.2006539,
+    "maxlat": 60.7112491,
+    "maxlon": 11.2032573
+  },
+  "geometry": [
+    { "lat": 60.7112491, "lon": 11.2006539 },
+    { "lat": 60.7090338, "lon": 11.2025688 },
+    { "lat": 60.7082330, "lon": 11.2032573 }
+  ],
+  "tags": {
+    "construction": "rail",
+    "construction:electrified": "contact_line",
+    "construction:frequency": "16.67",
+    "construction:railway": "rail",
+    "construction:railway:etcs": "2",
+    "construction:voltage": "15000",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "210",
+    "name": "Dovrebanen",
+    "passenger_lines": "3",
+    "railway": "construction",
+    "usage": "main"
+  }
+}
+
+  ]
+}

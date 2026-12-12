@@ -1,0 +1,40 @@
+{
+ "note": "Avgangstider valgt av scripts/optimize_timetable.js. Minutter etter midnatt.",
+ "expN": [
+  368,
+  691,
+  1019
+ ],
+ "expS": [
+  419,
+  741,
+  1071
+ ],
+ "ordN": [
+  "08:02",
+  "14:02",
+  "18:02"
+ ],
+ "ordS": [
+  "09:52",
+  "13:06",
+  "15:27"
+ ],
+ "islands": [],
+ "stats": {
+  "overtakes": 0,
+  "clusters": 0,
+  "meets": 25,
+  "expExpMeets": 6,
+  "expExpNotFree": 0,
+  "offKm": 0,
+  "places": [
+   "Dombås"
+  ]
+ },
+ "before": {
+  "overtakes": 3,
+  "clusters": 6,
+  "meets": 26
+ }
+}

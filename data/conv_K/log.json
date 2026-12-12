@@ -1,0 +1,51 @@
+[
+ {
+  "round": 0,
+  "v": "shield",
+  "sc": "plan",
+  "cost": 6119,
+  "best": 6119
+ },
+ {
+  "round": 0,
+  "v": "shieldD20",
+  "sc": "plan",
+  "cost": 6012,
+  "best": 6012
+ },
+ {
+  "round": 0,
+  "v": "d20long",
+  "sc": "plan",
+  "cost": 6279,
+  "best": 6279
+ },
+ {
+  "round": 1,
+  "v": "shield",
+  "sc": "plan",
+  "cost": 6355,
+  "best": 6119
+ },
+ {
+  "round": 1,
+  "v": "shieldD20",
+  "sc": "plan",
+  "cost": 6557,
+  "best": 6012
+ },
+ {
+  "round": 1,
+  "v": "d20long",
+  "sc": "plan",
+  "cost": 6711,
+  "best": 6279
+ },
+ {
+  "round": 2,
+  "v": "d20long",
+  "sc": "plan",
+  "cost": 6618,
+  "best": 6279
+ }
+]

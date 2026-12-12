@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trafikksimulator Dovrebanen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.9.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="sim.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><h1>Trafikksimulator</h1><span>Dovrebanen, en hverdag</span></div>
+  <div class="seg" id="scen" role="group" aria-label="Scenario">
+    <button type="button" data-v="today">I dag</button>
+    <button type="button" data-v="ref">Referanse</button>
+    <button type="button" data-v="plan">Planen</button>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <nav class="links"><a href="index.html">Kartsimulering</a><a href="rapport.html">Rapport</a><button type="button" id="about-btn" class="linkbtn">Om simulatoren</button></nav>
+</header>
+
+<div class="app">
+  <aside class="side" id="side">
+    <section>
+      <h2>Trafikk</h2>
+      <label class="row"><span>Godstog per retning <b id="fp-v"></b></span><input type="range" id="fp" min="0" max="7" step="1"></label>
+      <label class="row"><span>Godstogets lengde</span>
+        <select id="fl"><option value="500">500 m</option><option value="600">600 m</option><option value="650">650 m</option></select></label>
+      <p class="note">Planen har alltid lange kryssingsspor på Dombås, Fokstua og Berkåk, og forkjørsrett for ekspressen.</p>
+    </section>
+    <section>
+      <h2>Tiltak for punktlighet</h2>
+      <label class="chk"><input type="checkbox" id="dbT"><span>Dobbeltspor Melhus–Heimdal (9,7 km, ambisjonsnivå 2)</span></label>
+      <label class="chk"><input type="checkbox" id="dbMa"><span>Dobbeltspor Heimdal–Marienborg (8,6 km)</span></label>
+      <label class="chk"><input type="checkbox" id="trp"><span>Samtidig innkjøring Støren–Heimdal og lange spor på Lundamo, Hovin og Nypan</span></label>
+      <label class="chk"><input type="checkbox" id="dbH"><span>Dobbeltspor Hamar–Lillehammer (58 km, ambisjonsnivå 2)</span></label>
+      
+      <p class="note">Ruteplanen er optimert på nytt for hver kombinasjon av sporene.</p>
+    </section>
+    <section>
+      <h2>Ruteplan for regiontogene</h2>
+      <p class="note" id="rp-note"></p>
+      <div class="two">
+        <label class="row"><span>RE10 nord <b id="reN-v"></b></span><input type="range" id="reN" min="0" max="59" step="1"></label>
+        <label class="row"><span>RE10 sør <b id="reS-v"></b></span><input type="range" id="reS" min="0" max="59" step="1"></label>
+        <label class="row"><span>R70 nord <b id="regN-v"></b></span><input type="range" id="regN" min="0" max="59" step="1"></label>
+        <label class="row"><span>R70 sør <b id="regS-v"></b></span><input type="range" id="regS" min="0" max="59" step="1"></label>
+      </div>
+      <button type="button" id="rp-reset" class="btn ghost">Gjenopprett optimert ruteplan</button>
+    </section>
+    <section>
+      <h2>Hendelser</h2>
+      <div class="ev">
+        <label class="row"><span>Forsinket avgang</span><select id="ev-train"></select></label>
+        <label class="row"><span>Forsinkelse <b id="ev-min-v"></b></span><input type="range" id="ev-min" min="5" max="90" step="5" value="15"></label>
+        <button type="button" id="ev-add" class="btn">Legg til forsinkelse</button>
+      </div>
+      <div class="ev">
+        <label class="row"><span>Sperret strekning</span><select id="bl-link"></select></label>
+        <div class="two">
+          <label class="row"><span>Fra kl.</span><input type="time" id="bl-t" value="12:00"></label>
+          <label class="row"><span>Varighet <b id="bl-d-v"></b></span><input type="range" id="bl-d" min="10" max="240" step="10" value="60"></label>
+        </div>
+        <button type="button" id="bl-add" class="btn">Sperr strekningen</button>
+      </div>
+      <ul class="evlist" id="evlist"></ul>
+    </section>
+    <section>
+      <h2>Tilfeldige forsinkelser</h2>
+      <label class="row"><span>Forstyrrelser</span><select id="dist"><option value="none">Ingen (ruteplanen slik den er lagt)</option><option value="normal">Normal dag, tilfeldige forsinkelser</option><option value="good">God dag i Oslo</option><option value="bad">Dårlig dag i Oslo</option></select></label>
+      <div class="two"><button type="button" id="reroll" class="btn ghost">Ny trekning</button><button type="button" id="mc" class="btn ghost">Kjør 200 dager</button></div>
+    </section>
+  </aside>
+
+  <main class="main">
+    <div class="mapwrap">
+      <div id="map" aria-label="Kart over Dovrebanen med togene"></div>
+      <div class="player">
+        <button type="button" id="play" class="play" aria-label="Spill av">▶</button>
+        <div class="clock" id="clock">06:00</div>
+        <input type="range" id="time" min="0" max="1560" step="0.5" aria-label="Klokkeslett">
+        <div class="seg small" id="speed" role="group" aria-label="Fart">
+          <button type="button" data-v="60">60×</button><button type="button" data-v="300">300×</button><button type="button" data-v="1200">1200×</button><button type="button" data-v="3600">3600×</button>
+        </div>
+      </div>
+      <div class="legend" id="legend"></div>
+      <div class="card" id="card" hidden></div>
+    </div>
+    <div class="graphwrap">
+      <div class="ghead"><h2>Grafisk ruteplan</h2><span class="hint">Rull: zoom. Dra: flytt. Klikk: velg tog. Rød strek: persontog står.</span>
+        <label class="chk gchk"><input type="checkbox" id="frw" checked><span>Godstogenes venting</span></label>
+        <div class="seg small" id="gsec" role="group" aria-label="Strekning"><button type="button" data-v="all">Hele</button><button type="button" data-v="hl">Hamar–Lillehammer</button><button type="button" data-v="ld">Lillehammer–Dombås</button><button type="button" data-v="dt">Dombås–Trondheim</button></div>
+      </div>
+      <div class="gcan"><canvas id="graph"></canvas><canvas id="gcur"></canvas></div>
+    </div>
+  </main>
+
+  <aside class="res" id="res">
+    <h2>Resultat</h2>
+    <div id="cats"></div>
+    <h3>Fordeling over mange dager</h3>
+    <p class="note" id="mc-out"></p>
+    <h3>Ordinære fjerntog</h3>
+    <p class="note" id="pen-note"></p>
+    <div id="pen"></div>
+    <h3>Mest venting, min per dag</h3>
+    <div id="hot"></div>
+    <p class="note" id="stuck"></p>
+  </aside>
+</div>
+
+<dialog id="about">
+  <form method="dialog"><button class="close" aria-label="Lukk">×</button></form>
+  <h2>Om simulatoren</h2>
+  <p>Simulatoren regner fram alle tog på Dovrebanen gjennom en hverdag, tog for tog, slik Jernbanedirektoratet beskriver simulering i standarden for kapasitetsplanlegging: infrastruktur og ruteplan legges inn, og på enkeltsporet tilpasses kryssingene der det er mulig å krysse.</p>
+  <ul>
+    <li><b>Scenarier:</b> «I dag» er ruteplanen for tirsdag 24. november 2026 fra Entur. «Referanse» har RE10 hver time til Lillehammer og hver halvtime til Hamar, og R70 hver time til Støren og hver halvtime til Melhus (Jernbanedirektoratets gjennomføringsplan for NTP 2025–2036), dagens fem F6 og godstogene. «Planen» har det samme, men ekspressen og tre F6. Lokaltrafikken rundt Oslo er ikke med; Oslo–Hamar regnes som dobbeltspor uten andre tog.</li>
+    <li><b>Ruteplan:</b> minuttene for regiontogene, og små flyttinger av F6 og ekspressen, er valgt av et optimeringsprogram som minimerer vektet venting. Deretter konstrueres en konfliktfri ruteplan ved å kjøre simuleringen uten forstyrrelser; kryssingene blir da planlagte. Forsinkelser og punktlighet måles mot denne ruteplanen, som i en ruteplananalyse.</li>
+    <li><b>Godstog:</b> 6–7 togpar i døgnet (Heggstadmoen-studien, 2020), 75 % sendt fra Alnabru kl. 17–22 (godsstrategien). Tidspunktene er anslått. Tog på 600 m som standard.</li>
+    <li><b>Kryssingsspor:</b> lengder fra godsstrategien. Et tog som skal stå, må få plass i sporet. Et lengre tog kan bare kjøre gjennom.</li>
+    <li><b>Kjøretid:</b> fartsprofil hver 200 m fra fartsgrensene i OpenStreetMap, togets toppfart, akselerasjon, brems og stigning. Godstog er effektbegrenset i bakkene. Tog i rute kjører etter ruten, med 3 % tillegg for ekspressen og 5–8 % for de andre; forsinkede tog kjører så fort de kan.</li>
+    <li><b>Kryssing:</b> 3 minutter mellom to ankomster, som i Jernbanedirektoratets standard. Et stopp utenfor ruten koster brems og akselerasjon.</li>
+    <li><b>Togledelse:</b> tog med høyere prioritet skal ikke vente. Ekspressen har høyest prioritet, så persontog, så gods. Et tog som står i veien for et prioritert tog, kjører videre.</li>
+    <li><b>Tilfeldige forsinkelser:</b> ved start, på stasjonene og underveis, eksponentielt fordelt. Noen persontog går forsinket fra start, tog fra Oslo oftere og mer, og noen stopp tar lenger tid. Halvparten av godstogene går forsinket fra start (snitt 15 min). Verdiene er kalibrert slik at dagens ruteplan gir omtrent Bane NORs målte punktlighet for F6 og R70. Valget for Oslo endrer forsinkelsene inn og ut av Oslo.</li>
+  </ul>
+  <p class="note">Antakelser: dobbeltspor Oslo–Hamar og Marienborg–Trondheim, kryssingsmulighet på Selsbakk, vendespor på Melhus, Ler og Lundamo, og tre spor på Lillehammer, Dombås, Støren og Heimdal. Signalblokker mellom kryssingssporene er ikke med, så tog i samme retning kan ikke følge hverandre tett på enkeltsporet.</p>
+</dialog>
+
+<script src="https://unpkg.com/maplibre-gl@5.9.0/dist/maplibre-gl.js"></script>
+<script src="railsim.js"></script>
+<script src="sim.js"></script>
+</body>
+</html>

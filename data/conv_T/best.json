@@ -1,0 +1,7 @@
+{
+ "roros2|plan": "data/conv_T/roros2_plan_0.json",
+ "roros4|plan": "data/conv_T/roros4_plan_0.json",
+ "reCut15|plan": "data/conv_T/reCut15_plan_1.json",
+ "frWide|plan": "data/conv_T/frWide_plan_0.json",
+ "base|ref": "data/r_base.json"
+}

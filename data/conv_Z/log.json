@@ -1,0 +1,170 @@
+[
+ {
+  "round": 0,
+  "v": "mainRef",
+  "sc": "ref",
+  "cost": 5118,
+  "best": 5118
+ },
+ {
+  "round": 0,
+  "v": "mainPlan",
+  "sc": "plan",
+  "cost": 6089,
+  "best": 6089
+ },
+ {
+  "round": 0,
+  "v": "hmRef",
+  "sc": "ref",
+  "cost": 4356,
+  "best": 4356
+ },
+ {
+  "round": 0,
+  "v": "hmPlan",
+  "sc": "plan",
+  "cost": 4968,
+  "best": 4968
+ },
+ {
+  "round": 0,
+  "v": "maRef",
+  "sc": "ref",
+  "cost": 4581,
+  "best": 4581
+ },
+ {
+  "round": 0,
+  "v": "maPlan",
+  "sc": "plan",
+  "cost": 5401,
+  "best": 5401
+ },
+ {
+  "round": 0,
+  "v": "memaRef",
+  "sc": "ref",
+  "cost": 3940,
+  "best": 3940
+ },
+ {
+  "round": 0,
+  "v": "memaPlan",
+  "sc": "plan",
+  "cost": 4764,
+  "best": 4764
+ },
+ {
+  "round": 0,
+  "v": "cheapRef",
+  "sc": "ref",
+  "cost": 4300,
+  "best": 4300
+ },
+ {
+  "round": 0,
+  "v": "cheapPlan",
+  "sc": "plan",
+  "cost": 5265,
+  "best": 5265
+ },
+ {
+  "round": 0,
+  "v": "rorosRef",
+  "sc": "ref",
+  "cost": 4586,
+  "best": 4586
+ },
+ {
+  "round": 0,
+  "v": "rorosPlan",
+  "sc": "plan",
+  "cost": 5860,
+  "best": 5860
+ },
+ {
+  "round": 1,
+  "v": "mainRef",
+  "sc": "ref",
+  "cost": 5351,
+  "best": 5118
+ },
+ {
+  "round": 1,
+  "v": "mainPlan",
+  "sc": "plan",
+  "cost": 6370,
+  "best": 6089
+ },
+ {
+  "round": 1,
+  "v": "hmRef",
+  "sc": "ref",
+  "cost": 4428,
+  "best": 4356
+ },
+ {
+  "round": 1,
+  "v": "hmPlan",
+  "sc": "plan",
+  "cost": 5472,
+  "best": 4968
+ },
+ {
+  "round": 1,
+  "v": "maRef",
+  "sc": "ref",
+  "cost": 4841,
+  "best": 4581
+ },
+ {
+  "round": 1,
+  "v": "maPlan",
+  "sc": "plan",
+  "cost": 5387,
+  "best": 5387
+ },
+ {
+  "round": 1,
+  "v": "memaRef",
+  "sc": "ref",
+  "cost": 4010,
+  "best": 3940
+ },
+ {
+  "round": 1,
+  "v": "memaPlan",
+  "sc": "plan",
+  "cost": 4808,
+  "best": 4764
+ },
+ {
+  "round": 1,
+  "v": "cheapRef",
+  "sc": "ref",
+  "cost": 4562,
+  "best": 4300
+ },
+ {
+  "round": 1,
+  "v": "cheapPlan",
+  "sc": "plan",
+  "cost": 5561,
+  "best": 5265
+ },
+ {
+  "round": 1,
+  "v": "rorosRef",
+  "sc": "ref",
+  "cost": 4725,
+  "best": 4586
+ },
+ {
+  "round": 1,
+  "v": "rorosPlan",
+  "sc": "plan",
+  "cost": 5869,
+  "best": 5860
+ }
+]

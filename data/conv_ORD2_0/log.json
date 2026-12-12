@@ -1,0 +1,58 @@
+[
+ {
+  "round": 0,
+  "v": "ord3",
+  "sc": "plan",
+  "cost": 5545,
+  "best": 5545
+ },
+ {
+  "round": 0,
+  "v": "ord2",
+  "sc": "plan",
+  "cost": 4627,
+  "best": 4627
+ },
+ {
+  "round": 1,
+  "v": "ord3",
+  "sc": "plan",
+  "cost": 5521,
+  "best": 5521
+ },
+ {
+  "round": 1,
+  "v": "ord2",
+  "sc": "plan",
+  "cost": 4591,
+  "best": 4591
+ },
+ {
+  "round": 2,
+  "v": "ord3",
+  "sc": "plan",
+  "cost": 5370,
+  "best": 5370
+ },
+ {
+  "round": 2,
+  "v": "ord2",
+  "sc": "plan",
+  "cost": 4774,
+  "best": 4591
+ },
+ {
+  "round": 3,
+  "v": "ord3",
+  "sc": "plan",
+  "cost": 5329,
+  "best": 5329
+ },
+ {
+  "round": 3,
+  "v": "ord2",
+  "sc": "plan",
+  "cost": 4701,
+  "best": 4591
+ }
+]

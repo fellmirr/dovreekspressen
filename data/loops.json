@@ -1,0 +1,561 @@
+{
+ "source": "Jernbanedirektoratet, Godsstrategi – kapasitetsdimensjonering (notat 13.11.2025), s. 87–92. Avstand fra forrige stasjon i km, lengde på kryssingsspor i m (650 betyr «>650 m»).",
+ "sections": [
+  [
+   [
+    "Hamar",
+    0,
+    0
+   ],
+   [
+    "Jessnes",
+    6.93,
+    674
+   ],
+   [
+    "Brumunddal",
+    4.62,
+    650
+   ],
+   [
+    "Rudshøgda",
+    6.71,
+    685
+   ],
+   [
+    "Moelv",
+    7.72,
+    650
+   ],
+   [
+    "Bergsvika",
+    6.96,
+    786
+   ],
+   [
+    "Brøttum",
+    5.56,
+    715
+   ],
+   [
+    "Bergseng",
+    6.24,
+    667
+   ],
+   [
+    "Dallerud",
+    4.74,
+    650
+   ],
+   [
+    "Lillehammer",
+    4.74,
+    1021
+   ]
+  ],
+  [
+   [
+    "Lillehammer",
+    0,
+    1021
+   ],
+   [
+    "Hove",
+    3.57,
+    663
+   ],
+   [
+    "Fåberg",
+    3.93,
+    641
+   ],
+   [
+    "Øyer",
+    11.53,
+    572
+   ],
+   [
+    "Tretten",
+    11.14,
+    854
+   ],
+   [
+    "Losna",
+    9.8,
+    579
+   ],
+   [
+    "Fåvang",
+    8.04,
+    880
+   ],
+   [
+    "Ringebu",
+    10.36,
+    550
+   ],
+   [
+    "Hundorp",
+    9.9,
+    690
+   ],
+   [
+    "Fron",
+    6.81,
+    640
+   ],
+   [
+    "Vinstra",
+    7.34,
+    604
+   ],
+   [
+    "Kvam",
+    9.97,
+    721
+   ]
+  ],
+  [
+   [
+    "Kvam",
+    0,
+    721
+   ],
+   [
+    "Sjoa",
+    9.78,
+    620
+   ],
+   [
+    "Otta",
+    10.89,
+    650
+   ],
+   [
+    "Sel",
+    10.49,
+    700
+   ],
+   [
+    "Brennhaug",
+    14,
+    650
+   ],
+   [
+    "Dovre",
+    8.99,
+    650
+   ],
+   [
+    "Dombås",
+    12.22,
+    542
+   ]
+  ],
+  [
+   [
+    "Dombås",
+    0,
+    542
+   ],
+   [
+    "Fokstua",
+    18.61,
+    527
+   ],
+   [
+    "Vålåsjø",
+    10.97,
+    710
+   ],
+   [
+    "Hjerkinn",
+    9.12,
+    650
+   ],
+   [
+    "Kongsvoll",
+    11.49,
+    322
+   ],
+   [
+    "Drivstua",
+    13.89,
+    710
+   ],
+   [
+    "Oppdal",
+    22.16,
+    650
+   ],
+   [
+    "Fagerhaug",
+    12.07,
+    710
+   ],
+   [
+    "Ulsberg",
+    13.82,
+    280
+   ],
+   [
+    "Berkåk",
+    11.18,
+    569
+   ],
+   [
+    "Garli",
+    10.96,
+    780
+   ],
+   [
+    "Soknedal",
+    9.29,
+    504
+   ],
+   [
+    "Støren",
+    14.6,
+    822
+   ]
+  ],
+  [
+   [
+    "Støren",
+    0,
+    822
+   ],
+   [
+    "Hovin",
+    6.69,
+    524
+   ],
+   [
+    "Lundamo",
+    6.89,
+    550
+   ],
+   [
+    "Ler",
+    5.71,
+    675
+   ],
+   [
+    "Søberg",
+    8.28,
+    650
+   ],
+   [
+    "Melhus",
+    3.32,
+    650
+   ],
+   [
+    "Nypan",
+    5.02,
+    308
+   ],
+   [
+    "Heimdal",
+    4.3,
+    697
+   ]
+  ]
+ ],
+ "freightStrategy": [
+  "Øyer",
+  "Fokstua",
+  "Kongsvoll",
+  "Ulsberg",
+  "Berkåk",
+  "Soknedal"
+ ],
+ "plan": [
+  "Dombås",
+  "Fokstua",
+  "Berkåk"
+ ],
+ "positions": [
+  {
+   "name": "Hamar",
+   "km": 122.6,
+   "length": 0
+  },
+  {
+   "name": "Jessnes",
+   "km": 130.8,
+   "length": 674
+  },
+  {
+   "name": "Brumunddal",
+   "km": 136.3,
+   "length": 650
+  },
+  {
+   "name": "Rudshøgda",
+   "km": 143.7,
+   "length": 685
+  },
+  {
+   "name": "Moelv",
+   "km": 152.2,
+   "length": 650
+  },
+  {
+   "name": "Bergsvika",
+   "km": 159.2,
+   "length": 786
+  },
+  {
+   "name": "Brøttum",
+   "km": 164.7,
+   "length": 715
+  },
+  {
+   "name": "Bergseng",
+   "km": 170.9,
+   "length": 667
+  },
+  {
+   "name": "Dallerud",
+   "km": 175.7,
+   "length": 650
+  },
+  {
+   "name": "Lillehammer",
+   "km": 180.4,
+   "length": 1021
+  },
+  {
+   "name": "Hove",
+   "km": 184,
+   "length": 663
+  },
+  {
+   "name": "Fåberg",
+   "km": 188,
+   "length": 641
+  },
+  {
+   "name": "Øyer",
+   "km": 199.6,
+   "length": 572
+  },
+  {
+   "name": "Tretten",
+   "km": 210.8,
+   "length": 854
+  },
+  {
+   "name": "Losna",
+   "km": 220.7,
+   "length": 579
+  },
+  {
+   "name": "Fåvang",
+   "km": 228.8,
+   "length": 880
+  },
+  {
+   "name": "Ringebu",
+   "km": 239.2,
+   "length": 550
+  },
+  {
+   "name": "Hundorp",
+   "km": 249.1,
+   "length": 690
+  },
+  {
+   "name": "Fron",
+   "km": 255.9,
+   "length": 640
+  },
+  {
+   "name": "Vinstra",
+   "km": 263.3,
+   "length": 604
+  },
+  {
+   "name": "Kvam",
+   "km": 273.3,
+   "length": 721
+  },
+  {
+   "name": "Sjoa",
+   "km": 283,
+   "length": 620
+  },
+  {
+   "name": "Otta",
+   "km": 293.8,
+   "length": 650
+  },
+  {
+   "name": "Sel",
+   "km": 304.5,
+   "length": 700
+  },
+  {
+   "name": "Brennhaug",
+   "km": 318.8,
+   "length": 650
+  },
+  {
+   "name": "Dovre",
+   "km": 328,
+   "length": 650
+  },
+  {
+   "name": "Dombås",
+   "km": 340.4,
+   "length": 542
+  },
+  {
+   "name": "Fokstua",
+   "km": 359.1,
+   "length": 527
+  },
+  {
+   "name": "Vålåsjø",
+   "km": 370.1,
+   "length": 710
+  },
+  {
+   "name": "Hjerkinn",
+   "km": 379.3,
+   "length": 650
+  },
+  {
+   "name": "Kongsvoll",
+   "km": 390.7,
+   "length": 322
+  },
+  {
+   "name": "Drivstua",
+   "km": 404.5,
+   "length": 710
+  },
+  {
+   "name": "Oppdal",
+   "km": 426.5,
+   "length": 650
+  },
+  {
+   "name": "Fagerhaug",
+   "km": 438.8,
+   "length": 710
+  },
+  {
+   "name": "Ulsberg",
+   "km": 452.8,
+   "length": 280
+  },
+  {
+   "name": "Berkåk",
+   "km": 464.2,
+   "length": 569
+  },
+  {
+   "name": "Garli",
+   "km": 475,
+   "length": 780
+  },
+  {
+   "name": "Soknedal",
+   "km": 484.2,
+   "length": 504
+  },
+  {
+   "name": "Støren",
+   "km": 498.6,
+   "length": 822
+  },
+  {
+   "name": "Hovin",
+   "km": 505.8,
+   "length": 524
+  },
+  {
+   "name": "Lundamo",
+   "km": 512.6,
+   "length": 550
+  },
+  {
+   "name": "Ler",
+   "km": 518.1,
+   "length": 675
+  },
+  {
+   "name": "Søberg",
+   "km": 526.3,
+   "length": 650
+  },
+  {
+   "name": "Melhus",
+   "km": 529.6,
+   "length": 650
+  },
+  {
+   "name": "Nypan",
+   "km": 534.8,
+   "length": 308
+  },
+  {
+   "name": "Heimdal",
+   "km": 539.3,
+   "length": 697
+  }
+ ],
+ "positionsNote": "km langs ny trasé fra Oslo S, tilpasset mellom stasjoner med kjent posisjon i OpenStreetMap",
+ "simEntryToday": [
+  "Rudshøgda",
+  "Bergsvika",
+  "Hove",
+  "Fåvang",
+  "Kvam",
+  "Sel",
+  "Dombås",
+  "Garli",
+  "Støren",
+  "Ler"
+ ],
+ "simEntryTodaySource": "Bane NOR, Strekningsbeskrivelsen 2.12: Stasjoner med mulighet for innkjøring av flere tog (oppdatert 12.08.2025). Fåvang, Kvam, Sel og Garli krever ATC på begge tog; Dombås og Støren bare for deler av sporene.",
+ "planSimEntry": [
+  "Jessnes",
+  "Brumunddal",
+  "Moelv",
+  "Brøttum",
+  "Bergseng",
+  "Dallerud",
+  "Lillehammer",
+  "Fåberg",
+  "Øyer",
+  "Tretten",
+  "Losna",
+  "Ringebu",
+  "Hundorp",
+  "Fron",
+  "Vinstra",
+  "Sjoa",
+  "Otta",
+  "Brennhaug",
+  "Dovre",
+  "Fokstua",
+  "Vålåsjø",
+  "Hjerkinn",
+  "Kongsvoll",
+  "Drivstua",
+  "Oppdal",
+  "Fagerhaug",
+  "Ulsberg",
+  "Berkåk",
+  "Soknedal",
+  "Hovin",
+  "Lundamo",
+  "Søberg",
+  "Melhus",
+  "Nypan",
+  "Heimdal"
+ ]
+}

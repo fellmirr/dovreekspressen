@@ -1,0 +1,7 @@
+{
+ "yRe0|plan": "data/conv_G/yRe0_plan_0.json",
+ "yRe5|plan": "data/conv_G/yRe5_plan_0.json",
+ "yReReg0|plan": "data/conv_G/yReReg0_plan_0.json",
+ "yAll5|plan": "data/conv_G/yAll5_plan_0.json",
+ "base|ref": "data/r_base.json"
+}

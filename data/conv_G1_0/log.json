@@ -1,0 +1,499 @@
+[
+ {
+  "round": 0,
+  "v": "g_ref",
+  "sc": "ref",
+  "cost": 3380,
+  "best": 3380
+ },
+ {
+  "round": 0,
+  "v": "g_ingen",
+  "sc": "plan",
+  "cost": 3876,
+  "best": 3876
+ },
+ {
+  "round": 0,
+  "v": "g_Dombås",
+  "sc": "plan",
+  "cost": 3797,
+  "best": 3797
+ },
+ {
+  "round": 0,
+  "v": "g_Ringebu",
+  "sc": "plan",
+  "cost": 3926,
+  "best": 3926
+ },
+ {
+  "round": 0,
+  "v": "g_Losna",
+  "sc": "plan",
+  "cost": 3860,
+  "best": 3860
+ },
+ {
+  "round": 0,
+  "v": "g_Hovin",
+  "sc": "plan",
+  "cost": 3898,
+  "best": 3898
+ },
+ {
+  "round": 0,
+  "v": "g_Lundamo",
+  "sc": "plan",
+  "cost": 3856,
+  "best": 3856
+ },
+ {
+  "round": 0,
+  "v": "g_Nypan",
+  "sc": "plan",
+  "cost": 3894,
+  "best": 3894
+ },
+ {
+  "round": 0,
+  "v": "g_Selsbakk",
+  "sc": "plan",
+  "cost": 3882,
+  "best": 3882
+ },
+ {
+  "round": 0,
+  "v": "g_Fåberg-Øyer",
+  "sc": "plan",
+  "cost": 3831,
+  "best": 3831
+ },
+ {
+  "round": 0,
+  "v": "g_Øyer-Tretten",
+  "sc": "plan",
+  "cost": 3858,
+  "best": 3858
+ },
+ {
+  "round": 0,
+  "v": "g_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3813,
+  "best": 3813
+ },
+ {
+  "round": 0,
+  "v": "g_Vinstra-Kvam",
+  "sc": "plan",
+  "cost": 3946,
+  "best": 3946
+ },
+ {
+  "round": 0,
+  "v": "g_Sjoa-Otta",
+  "sc": "plan",
+  "cost": 3832,
+  "best": 3832
+ },
+ {
+  "round": 0,
+  "v": "g_Sel-Brennhaug",
+  "sc": "plan",
+  "cost": 3771,
+  "best": 3771
+ },
+ {
+  "round": 0,
+  "v": "g_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 3825,
+  "best": 3825
+ },
+ {
+  "round": 0,
+  "v": "g_Dombås-Fokstua",
+  "sc": "plan",
+  "cost": 4106,
+  "best": 4106
+ },
+ {
+  "round": 0,
+  "v": "g_Kongsvoll-Drivstua",
+  "sc": "plan",
+  "cost": 3804,
+  "best": 3804
+ },
+ {
+  "round": 0,
+  "v": "g_Fagerhaug-Ulsberg",
+  "sc": "plan",
+  "cost": 3784,
+  "best": 3784
+ },
+ {
+  "round": 0,
+  "v": "g_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 3740,
+  "best": 3740
+ },
+ {
+  "round": 1,
+  "v": "g_ref",
+  "sc": "ref",
+  "cost": 3550,
+  "best": 3380
+ },
+ {
+  "round": 1,
+  "v": "g_ingen",
+  "sc": "plan",
+  "cost": 3801,
+  "best": 3801
+ },
+ {
+  "round": 1,
+  "v": "g_Dombås",
+  "sc": "plan",
+  "cost": 3737,
+  "best": 3737
+ },
+ {
+  "round": 1,
+  "v": "g_Ringebu",
+  "sc": "plan",
+  "cost": 4204,
+  "best": 3926
+ },
+ {
+  "round": 1,
+  "v": "g_Losna",
+  "sc": "plan",
+  "cost": 3832,
+  "best": 3832
+ },
+ {
+  "round": 1,
+  "v": "g_Hovin",
+  "sc": "plan",
+  "cost": 4030,
+  "best": 3898
+ },
+ {
+  "round": 1,
+  "v": "g_Lundamo",
+  "sc": "plan",
+  "cost": 3745,
+  "best": 3745
+ },
+ {
+  "round": 1,
+  "v": "g_Nypan",
+  "sc": "plan",
+  "cost": 3925,
+  "best": 3894
+ },
+ {
+  "round": 1,
+  "v": "g_Selsbakk",
+  "sc": "plan",
+  "cost": 3897,
+  "best": 3882
+ },
+ {
+  "round": 1,
+  "v": "g_Fåberg-Øyer",
+  "sc": "plan",
+  "cost": 3677,
+  "best": 3677
+ },
+ {
+  "round": 1,
+  "v": "g_Øyer-Tretten",
+  "sc": "plan",
+  "cost": 3876,
+  "best": 3858
+ },
+ {
+  "round": 1,
+  "v": "g_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3762,
+  "best": 3762
+ },
+ {
+  "round": 1,
+  "v": "g_Vinstra-Kvam",
+  "sc": "plan",
+  "cost": 3919,
+  "best": 3919
+ },
+ {
+  "round": 1,
+  "v": "g_Sjoa-Otta",
+  "sc": "plan",
+  "cost": 3700,
+  "best": 3700
+ },
+ {
+  "round": 1,
+  "v": "g_Sel-Brennhaug",
+  "sc": "plan",
+  "cost": 3833,
+  "best": 3771
+ },
+ {
+  "round": 1,
+  "v": "g_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 3899,
+  "best": 3825
+ },
+ {
+  "round": 1,
+  "v": "g_Dombås-Fokstua",
+  "sc": "plan",
+  "cost": 3758,
+  "best": 3758
+ },
+ {
+  "round": 1,
+  "v": "g_Kongsvoll-Drivstua",
+  "sc": "plan",
+  "cost": 3906,
+  "best": 3804
+ },
+ {
+  "round": 1,
+  "v": "g_Fagerhaug-Ulsberg",
+  "sc": "plan",
+  "cost": 3791,
+  "best": 3784
+ },
+ {
+  "round": 1,
+  "v": "g_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 3736,
+  "best": 3736
+ },
+ {
+  "round": 2,
+  "v": "g_ref",
+  "sc": "ref",
+  "cost": 3492,
+  "best": 3380
+ },
+ {
+  "round": 2,
+  "v": "g_ingen",
+  "sc": "plan",
+  "cost": 3846,
+  "best": 3801
+ },
+ {
+  "round": 2,
+  "v": "g_Dombås",
+  "sc": "plan",
+  "cost": 3934,
+  "best": 3737
+ },
+ {
+  "round": 2,
+  "v": "g_Ringebu",
+  "sc": "plan",
+  "cost": 4176,
+  "best": 3926
+ },
+ {
+  "round": 2,
+  "v": "g_Losna",
+  "sc": "plan",
+  "cost": 3832,
+  "best": 3832
+ },
+ {
+  "round": 2,
+  "v": "g_Hovin",
+  "sc": "plan",
+  "cost": 4172,
+  "best": 3898
+ },
+ {
+  "round": 2,
+  "v": "g_Lundamo",
+  "sc": "plan",
+  "cost": 3971,
+  "best": 3745
+ },
+ {
+  "round": 2,
+  "v": "g_Nypan",
+  "sc": "plan",
+  "cost": 3779,
+  "best": 3779
+ },
+ {
+  "round": 2,
+  "v": "g_Selsbakk",
+  "sc": "plan",
+  "cost": 3955,
+  "best": 3882
+ },
+ {
+  "round": 2,
+  "v": "g_Fåberg-Øyer",
+  "sc": "plan",
+  "cost": 3998,
+  "best": 3677
+ },
+ {
+  "round": 2,
+  "v": "g_Øyer-Tretten",
+  "sc": "plan",
+  "cost": 3826,
+  "best": 3826
+ },
+ {
+  "round": 2,
+  "v": "g_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3704,
+  "best": 3704
+ },
+ {
+  "round": 2,
+  "v": "g_Vinstra-Kvam",
+  "sc": "plan",
+  "cost": 4208,
+  "best": 3919
+ },
+ {
+  "round": 2,
+  "v": "g_Sjoa-Otta",
+  "sc": "plan",
+  "cost": 3746,
+  "best": 3700
+ },
+ {
+  "round": 2,
+  "v": "g_Sel-Brennhaug",
+  "sc": "plan",
+  "cost": 4049,
+  "best": 3771
+ },
+ {
+  "round": 2,
+  "v": "g_Dovre-Dombås",
+  "sc": "plan",
+  "cost": 3868,
+  "best": 3825
+ },
+ {
+  "round": 2,
+  "v": "g_Dombås-Fokstua",
+  "sc": "plan",
+  "cost": 3957,
+  "best": 3758
+ },
+ {
+  "round": 2,
+  "v": "g_Kongsvoll-Drivstua",
+  "sc": "plan",
+  "cost": 4135,
+  "best": 3804
+ },
+ {
+  "round": 2,
+  "v": "g_Fagerhaug-Ulsberg",
+  "sc": "plan",
+  "cost": 3921,
+  "best": 3784
+ },
+ {
+  "round": 2,
+  "v": "g_Soknedal-Støren",
+  "sc": "plan",
+  "cost": 3875,
+  "best": 3736
+ },
+ {
+  "round": 3,
+  "v": "g_ingen",
+  "sc": "plan",
+  "cost": 3721,
+  "best": 3721
+ },
+ {
+  "round": 3,
+  "v": "g_Dombås",
+  "sc": "plan",
+  "cost": 3945,
+  "best": 3737
+ },
+ {
+  "round": 3,
+  "v": "g_Losna",
+  "sc": "plan",
+  "cost": 3914,
+  "best": 3832
+ },
+ {
+  "round": 3,
+  "v": "g_Lundamo",
+  "sc": "plan",
+  "cost": 3842,
+  "best": 3745
+ },
+ {
+  "round": 3,
+  "v": "g_Nypan",
+  "sc": "plan",
+  "cost": 3906,
+  "best": 3779
+ },
+ {
+  "round": 3,
+  "v": "g_Fåberg-Øyer",
+  "sc": "plan",
+  "cost": 3799,
+  "best": 3677
+ },
+ {
+  "round": 3,
+  "v": "g_Øyer-Tretten",
+  "sc": "plan",
+  "cost": 3940,
+  "best": 3826
+ },
+ {
+  "round": 3,
+  "v": "g_Tretten-Losna",
+  "sc": "plan",
+  "cost": 3918,
+  "best": 3704
+ },
+ {
+  "round": 3,
+  "v": "g_Vinstra-Kvam",
+  "sc": "plan",
+  "cost": 4063,
+  "best": 3919
+ },
+ {
+  "round": 3,
+  "v": "g_Sjoa-Otta",
+  "sc": "plan",
+  "cost": 3769,
+  "best": 3700
+ },
+ {
+  "round": 3,
+  "v": "g_Dombås-Fokstua",
+  "sc": "plan",
+  "cost": 3922,
+  "best": 3758
+ }
+]

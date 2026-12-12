@@ -1,0 +1,44 @@
+[
+ {
+  "round": 0,
+  "v": "f6drop5",
+  "sc": "plan",
+  "cost": 4896,
+  "best": 4896
+ },
+ {
+  "round": 0,
+  "v": "f6drop10",
+  "sc": "plan",
+  "cost": 4815,
+  "best": 4815
+ },
+ {
+  "round": 0,
+  "v": "f6buf",
+  "sc": "plan",
+  "cost": 4617,
+  "best": 4617
+ },
+ {
+  "round": 1,
+  "v": "f6drop5",
+  "sc": "plan",
+  "cost": 5382,
+  "best": 4896
+ },
+ {
+  "round": 1,
+  "v": "f6drop10",
+  "sc": "plan",
+  "cost": 5522,
+  "best": 4815
+ },
+ {
+  "round": 1,
+  "v": "f6buf",
+  "sc": "plan",
+  "cost": 5392,
+  "best": 4617
+ }
+]

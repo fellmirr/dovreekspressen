@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="nb">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vålåsjø · Løssnø på fronten</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101a26;color:#f4f7fb;font:15px system-ui,sans-serif}
+main{width:min(95vw,1920px,150vh);margin:3vh auto}
+header,nav,footer{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;margin:1rem 0}
+h1{font:normal clamp(20px,2vw,29px) Georgia,serif;margin:0}
+small{font:12px system-ui;display:block;color:#b3c5d7;letter-spacing:.09em;text-transform:uppercase;margin-top:.45rem}
+button{font:inherit;cursor:pointer;padding:.55em .95em;background:transparent;color:inherit;border:1px solid #506079;border-radius:6px}
+button[aria-pressed=true]{color:#102030;background:#f9ddb3;border-color:#f9ddb3}
+button:focus-visible{outline:2px solid #f9ddb3;outline-offset:3px}
+figure{overflow:hidden;aspect-ratio:2/1;margin:0}
+video{width:100%;display:block;transform-origin:77% 91%;pointer-events:none}
+.close video{transform:scale(2.8)}
+footer{color:#b3c5d7;font-size:14px}
+</style>
+<main>
+<header><h1>Vålåsjø · Løssnø på fronten<small>Type 73A &nbsp; / &nbsp; 10 samples &nbsp; / &nbsp; 60 bilder/s</small></h1>
+<nav aria-label="Utsnitt"><button id="full" aria-pressed="false">Hele scenen</button><button id="zoom" aria-pressed="true">Nærbilde</button></nav></header>
+<figure class="close"><video autoplay loop muted playsinline src="Type73-10spp.mp4"></video></figure>
+<footer><span>Se under sideluken og langs overkanten av plogen.</span>
+<nav aria-label="Avspillingsfart"><button id="slow" aria-pressed="false">¼ fart</button><button id="normal" aria-pressed="true">Normal fart</button></nav></footer>
+</main>
+<script>
+const video=document.querySelector('video')
+function pair(a,b,apply){
+ const first=document.getElementById(a),second=document.getElementById(b)
+ for(const button of [first,second])button.onclick=()=>{
+   first.setAttribute('aria-pressed',button===first)
+   second.setAttribute('aria-pressed',button===second)
+   apply(button===second)
+ }
+}
+pair('full','zoom',close=>document.querySelector('figure').classList.toggle('close',close))
+pair('slow','normal',normal=>video.playbackRate=normal?1:.25)
+</script></html>

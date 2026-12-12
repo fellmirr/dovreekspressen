@@ -1,0 +1,58 @@
+[
+ {
+  "round": 0,
+  "v": "dHB",
+  "sc": "plan",
+  "cost": 5869,
+  "best": 5869
+ },
+ {
+  "round": 0,
+  "v": "dMB",
+  "sc": "plan",
+  "cost": 5778,
+  "best": 5778
+ },
+ {
+  "round": 0,
+  "v": "dHM",
+  "sc": "plan",
+  "cost": 5558,
+  "best": 5558
+ },
+ {
+  "round": 0,
+  "v": "dBMsi",
+  "sc": "plan",
+  "cost": 5414,
+  "best": 5414
+ },
+ {
+  "round": 1,
+  "v": "dHB",
+  "sc": "plan",
+  "cost": 6359,
+  "best": 5869
+ },
+ {
+  "round": 1,
+  "v": "dMB",
+  "sc": "plan",
+  "cost": 5990,
+  "best": 5778
+ },
+ {
+  "round": 1,
+  "v": "dHM",
+  "sc": "plan",
+  "cost": 5646,
+  "best": 5558
+ },
+ {
+  "round": 1,
+  "v": "dBMsi",
+  "sc": "plan",
+  "cost": 5649,
+  "best": 5414
+ }
+]
