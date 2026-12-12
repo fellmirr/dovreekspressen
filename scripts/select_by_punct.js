@@ -1,6 +1,5 @@
 // Velger ruteplan etter samlet tid per reisende (planlagt ekstra kjøretid + vektet forsinkelse, scripts/delay_metric.js) blant
 // kandidatfilene fra optimeringsrundene. Bruk: const sel = require('./select_by_punct'); await sel([{ key, sc, files: [...] }], N) -> { key: { file, ... } }
-// Målingen går i Rust-motoren (scripts/rs_measure.js), med samme tall som JavaScript-målingen. Samme mål som eval_experiment.js.
 // Utvalget bruker egne frø (RM.SELECT_SEED0 = 20000 og utover), ikke de samme dagene som sluttmålingene (9000 og utover).
 const fs = require('fs');
 const RM = require('./rs_measure');

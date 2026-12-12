@@ -12,7 +12,7 @@ const SPEC = aget('--spec'), TAG = aget('--tag');
 // --fast (eller CONV_FAST=1): raskere søk. Hver runde er én lokal søking (ikke seks kalde omstarter) med racing (--race, felles frø, parvis
 // forkasting etter 4/8 dager). Runde 0 starter fra beste kjente ruteplan; senere runder er iterert lokalt søk fra beste hittil (forstyrret).
 // Fra andre runde i hver lokal søking prøves regionminuttene bare innenfor ±REG_WIN (6) av dagens.
-// Antall runder: FAST_MAX (standard 4), stopper etter STALE (2) runder uten bedring. Uten --fast: som før.
+// Antall runder: FAST_MAX (standard 4), stopper etter STALE (2) runder uten bedring. Uten --fast brukes maksantallet fra hver variant.
 const FAST = argv.includes('--fast') || !!process.env.CONV_FAST, RACE_Z = process.env.RACE_Z || '1.5', FAST_MAX = +(process.env.FAST_MAX || 4);
 if (!SPEC || !TAG) throw new Error('Angi --spec og --tag for ruteplanene.');
 const CONV = path.join(ROOT, 'data/conv_' + TAG); fs.mkdirSync(CONV, { recursive: true });
@@ -35,7 +35,7 @@ function optimize(v, sc, round, extra) {
   else if (VARIANTS[v].start) args.push('--start', VARIANTS[v].start);
   // Målet i optimeringen følger sluttmålingen (OBJ_PAX, standard på): hvert togslag vektes med reisende om bord
   // (site/data/pax_weights.json, delt på 100), forsinkelse veier 3 ganger planlagt reisetid, og godstogene veier som 17 000 kr per
-  // togtime mot 300 kr per persontime, delt på 3 for forsinkelse (57 / 3 / 100 = 0,19). OBJ_PAX=0 gir de gamle standardvektene.
+  // togtime mot 300 kr per persontime, delt på 3 for forsinkelse (57 / 3 / 100 = 0,19). OBJ_PAX=0 bruker motorens standardvekter.
   const env = Object.assign({ RAILSIM_WFREIGHT: '0.1' }, process.env);
   if (OBJ_PAX) {
     const oi = args.indexOf('--opts') + 1, o = JSON.parse(args[oi]);

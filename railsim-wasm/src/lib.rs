@@ -1,9 +1,8 @@
-//! railsim-rs som WebAssembly for nettleseren. Tynt lag over lib.rs: ingen egen simuleringslogikk.
+//! WebAssembly-grensesnitt til trafikksimulatoren i railsim-rs.
 //!
-//! Grensesnittet er enkle C-funksjoner uten wasm-bindgen. Inn går JSON-strenger som JavaScript skriver i minnet
-//! (rs_alloc/rs_free), ut går JSON i en felles utbuffer (rs_out_ptr/rs_out_len). Datasettet og konstruerte ruteplaner
-//! holdes i modulen og omtales med et heltall (handle), så de ikke sendes over for hver simulering.
-//! Adapteren site/railsim_wasm.js gjør dette om til samme RailSim-API som site/railsim.js.
+//! site/railsim_wasm.js skriver JSON til modulens minne med rs_alloc og frigjør plassen med rs_free.
+//! Funksjoner som skriver JSON, returnerer antall byte i utbufferen ved rs_out_ptr.
+//! Datasett og ruteplaner blir liggende i modulen og gjenbrukes via heltallsreferanser.
 use railsim::*;
 use serde_json::{Map, Value, json};
 use std::cell::RefCell;
@@ -27,12 +26,9 @@ fn put<T>(v: &RefCell<Vec<Option<T>>>, x: T) -> u32 {
     if let Some(i) = v.iter().position(|e| e.is_none()) { v[i] = Some(x); return i as u32; }
     v.push(Some(x)); (v.len() - 1) as u32
 }
-fn num(x: f64) -> Value { serde_json::Number::from_f64(x).map(Value::Number).unwrap_or(Value::Null) }
-fn onum(x: Option<f64>) -> Value { x.map_or(Value::Null, num) }
-fn arr(v: &[f64]) -> Value { Value::Array(v.iter().map(|&x| num(x)).collect()) }
 
 // ---------------------------------------------------------------- minne og feil
-/// Setter en panic-hook som tar vare på feilmeldingen; modulen stopper (panic = abort), og JavaScript leser meldingen med rs_err_*.
+/// Tar vare på feilmeldingen slik at adapteren kan hente den med rs_err før modulen startes på nytt.
 #[unsafe(no_mangle)]
 pub extern "C" fn rs_init() { std::panic::set_hook(Box::new(|p| { let m = p.to_string(); ERR.with(|e| *e.borrow_mut() = m); })); }
 #[unsafe(no_mangle)]
@@ -43,8 +39,6 @@ pub extern "C" fn rs_alloc(n: usize) -> *mut u8 { let mut v = Vec::<u8>::with_ca
 pub unsafe extern "C" fn rs_free(p: *mut u8, n: usize) { drop(unsafe { Vec::from_raw_parts(p, 0, n.max(1)) }); }
 #[unsafe(no_mangle)]
 pub extern "C" fn rs_out_ptr() -> *const u8 { OUT.with(|o| o.borrow().as_ptr()) }
-#[unsafe(no_mangle)]
-pub extern "C" fn rs_out_len() -> u32 { OUT.with(|o| o.borrow().len() as u32) }
 /// Siste feilmelding legges i utbufferen
 #[unsafe(no_mangle)]
 pub extern "C" fn rs_err() -> u32 { let m = ERR.with(|e| e.borrow().clone()); set_out(m) }
@@ -57,25 +51,12 @@ pub extern "C" fn rs_free_data(h: u32) { DATA.with(|v| if let Some(x) = v.borrow
 #[unsafe(no_mangle)]
 pub extern "C" fn rs_free_tt(h: u32) { TT.with(|v| if let Some(x) = v.borrow_mut().get_mut(h as usize) { *x = None; }); }
 
-/// Konstruerer ruteplanen for valgene (samme som RailSim.construct) og gir en handle til den
+/// Konstruerer en ruteplan og returnerer indeksen i modulens tabell.
 #[unsafe(no_mangle)]
 pub extern "C" fn rs_construct(dh: u32, p: *const u8, n: usize) -> u32 {
     let d = data(dh); let o = Opt::from_json(&parse(p, n));
     let t = construct(&d, &o);
     TT.with(|v| put(v, Arc::new(t)))
-}
-#[unsafe(no_mangle)]
-pub extern "C" fn rs_tt_gap(h: u32) -> f64 { tt(h).gap }
-/// Ruteplanen som JSON i samme form som i JavaScript-motoren: { id: { stops: { node: [arr, dep] }, pass, planned, refArr, refPass } }
-#[unsafe(no_mangle)]
-pub extern "C" fn rs_tt_json(h: u32) -> u32 {
-    let t = tt(h); let mut m = Map::new();
-    for (id, e) in &t.map {
-        let stops: Map<String, Value> = e.stops.iter().map(|(k, x)| (k.clone(), json!([num(x.0), num(x.1)]))).collect();
-        m.insert(id.clone(), json!({ "stops": stops, "pass": arr(&e.pass), "planned": arr(&e.planned), "refArr": onum(e.ref_arr), "refPass": arr(&e.pass) }));
-    }
-    m.insert("__gap".into(), num(t.gap));
-    set_out(Value::Object(m).to_string())
 }
 
 // ---------------------------------------------------------------- materiell, forstyrrelser og infrastruktur
@@ -132,7 +113,7 @@ pub extern "C" fn rs_build_infra(dh: u32, p: *const u8, n: usize) -> u32 {
 
 // ---------------------------------------------------------------- simulering
 fn state(s: St) -> &'static str { match s { St::Pending => "pending", St::Wait => "wait", St::Run => "run", St::Done => "done" } }
-/// Grunnen til at et tog venter, med samme tekst som i JavaScript-motoren
+/// Beskriver hvorfor toget venter.
 fn why(j: &mut J, w: &Why, i: &Infra, trains: &[Train]) {
     match w {
         Why::None => { j.s("null"); }
@@ -144,13 +125,11 @@ fn why(j: &mut J, w: &Why, i: &Infra, trains: &[Train]) {
     }
 }
 
-/// Én simulert dag (samme som RailSim.simulate fulgt av summarize). tth: ruteplan fra rs_construct pluss én, eller 0.
-/// flags & 1: ta også med mellomregninger (kjøretider, planlagte tider osv.), brukt i sammenligningen med JavaScript-motoren.
+/// Simulerer én dag. tth er ruteplanens indeks pluss én, eller 0 for kjøring uten konstruert ruteplan.
 #[unsafe(no_mangle)]
-pub extern "C" fn rs_simulate(dh: u32, p: *const u8, n: usize, tth: u32, flags: u32) -> u32 {
+pub extern "C" fn rs_simulate(dh: u32, p: *const u8, n: usize, tth: u32) -> u32 {
     let d = data(dh); let mut o = Opt::from_json(&parse(p, n));
     if tth > 0 { o.timetable = Some(tt(tth - 1)); }
-    let full = flags & 1 != 0;
     let i = build_infra(&d, &o);
     let trs = build_trains(&d, &i, &o);
     let mut s = simulate_with(&i, trs, &o);
@@ -177,14 +156,8 @@ pub extern "C" fn rs_simulate(dh: u32, p: *const u8, n: usize, tth: u32, flags: 
             j.s(",\"arrRef\":").f(a);
             if let Some(e) = tts.as_ref().and_then(|x| x.map.get(&tr.id)) { j.s(",\"refPass\":").fa(&e.pass); }
         }
-        // som summarize i JavaScript: tog som kom fram, og tog som satt fast (uendelig forsinkelse), får arrDelay og waitMin
         if dy.st == St::Done { j.s(",\"arrDelay\":").f(dy.arr_delay).s(",\"waitMin\":").f(dy.wait_min); }
         else if s.stuck.contains(&t) { j.s(",\"arrDelayInf\":true,\"waitMin\":0"); }
-        if full {
-            j.s(",\"rngKey\":").q(&tr.rng_key).s(",\"plannedArr\":").fa(&tr.planned_arr).s(",\"run\":").fa(&tr.run).s(",\"legF\":").fa(&tr.leg_f).s(",\"loss\":").fa(&tr.loss).s(",\"vAt\":").fa(&tr.v_at)
-                .s(",\"entryDelay\":").f(dy.entry_delay).s(",\"delay\":").f(dy.delay).s(",\"linkExtra\":").fa(&dy.link_extra).s(",\"k\":").i(dy.k as i64).s(",\"stopped\":").b(dy.stopped).s(",\"waitWhy\":");
-            why(&mut j, &dy.wait_why, &i, trains);
-        }
         j.s("}");
     }
     j.s("],\"stuck\":[");

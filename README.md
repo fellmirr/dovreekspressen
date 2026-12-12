@@ -42,6 +42,8 @@ python3 scripts/build_report.py
 
 ## Bygg og test simulatoren
 
+[Rust-motoren](railsim-rs/src/lib.rs) bygger infrastrukturen og ruteplanene og simulerer trafikken. [Kommandolinjeverktøyet](railsim-rs/src/main.rs) bruker motoren direkte til optimering og analyse. I nettleseren kjører samme motor som [WebAssembly](railsim-wasm/src/lib.rs). [JavaScript-adapteren](site/railsim_wasm.js) laster modulen og gjør resultatene tilgjengelige for visningen.
+
 Bruk en Rust-verktøykjede som støtter 2024-utgaven. Testen sammenligner Rust-motoren og WebAssembly-modulen med lagrede ankomsttider i 37 tilfeller.
 
 ```sh

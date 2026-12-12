@@ -1,7 +1,6 @@
-//! Trafikksimulator for Dovrebanen i Rust. Samme modell og regler som site/railsim.js (se kommentarene der);
-//! denne versjonen brukes til optimering og mange simuleringer. Resultatene skal være like som i JavaScript-motoren:
-//! samme tilfeldige tall (mulberry32 per tog), samme rekkefølge på hendelser og samme togledelse.
-//! Ikke oversatt: useOrder/reorderThr (rekkefølge fra ruteplanen), som ikke brukes i noen analyse.
+//! Trafikksimulator for Dovrebanen. Kommandolinjeverktøyet og WebAssembly-modulen bruker denne motoren.
+//! Motoren bygger infrastrukturen og togene, konstruerer ruteplaner og simulerer trafikken hendelse for hendelse.
+//! Hvert tog har sin egen strøm av tilfeldige tall. Ved likt tidspunkt avgjør løpenummeret hvilken hendelse som behandles først.
 use serde_json::Value;
 use std::cell::RefCell;
 use std::collections::{BinaryHeap, HashMap, VecDeque};
@@ -48,7 +47,7 @@ pub fn ty(c: Cat) -> Ty {
         Cat::Freight => Ty { len: 600.0, vmax: 100.0, acc: 0.2, brk: 0.35, tilt: 0, prio: 1, sup: 0.08, punct: 6.0, power: 5400.0, mass: 1200.0 },
     }
 }
-/// Nøkkel og navn på materiellet som i TYPES i site/railsim.js (til visning; nf: nye fjerntog på F6 og nattoget)
+/// Materiellnøkkel for visning. `nf` angir nytt materiell på F6 og nattoget.
 pub fn ty_key(c: Cat, nf: bool) -> &'static str { match (c, nf) { (Cat::F6, true) => "f6new", (Cat::Night, true) => "nightnew", _ => c.name() } }
 pub fn ty_label(key: &str) -> &'static str {
     match key {
@@ -103,7 +102,7 @@ const CLEAR: f64 = 0.3;
 const TILT_A: f64 = 0.12;
 fn tilt_w(v: f64) -> f64 { if v <= 50.0 { 0.0 } else if v < 75.0 { (v - 50.0) / 25.0 } else if v <= 110.0 { 1.0 } else if v < 160.0 { 1.0 - 0.7 * (v - 110.0) / 50.0 } else if v < 200.0 { 0.3 * (200.0 - v) / 40.0 } else { 0.0 } }
 
-// mulberry32, som i JavaScript
+// Mulberry32
 #[derive(Clone)]
 pub struct Rng(u32);
 impl Rng {
@@ -118,9 +117,9 @@ impl Rng {
     pub fn expo(&mut self, mean: f64) -> f64 { -(1.0 - self.next()).ln() * mean }
 }
 fn hash_id(s: &str) -> u32 { let mut h: u32 = 2166136261; for c in s.encode_utf16() { h ^= c as u32; h = h.wrapping_mul(16777619); } h }
-// JavaScripts ToInt32/>>>0 av et flyttall
+// Fjern desimalene og behold de nederste 32 bitene.
 fn to_u32(x: f64) -> u32 { let t = x.trunc(); let m = t.rem_euclid(4294967296.0); m as u32 }
-fn jsround(x: f64) -> f64 { let f = x.floor(); if x - f >= 0.5 { f + 1.0 } else { f } }   // som Math.round
+fn round_half_up(x: f64) -> f64 { let f = x.floor(); if x - f >= 0.5 { f + 1.0 } else { f } }
 
 // ---------------------------------------------------------------- data
 #[derive(Clone, Debug)]
@@ -171,10 +170,10 @@ pub struct Opt {
 fn strs(v: &Value) -> Vec<String> { v.as_array().map(|a| a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect()).unwrap_or_default() }
 fn fmap(v: &Value) -> HashMap<String, f64> { v.as_object().map(|o| o.iter().filter_map(|(k, x)| x.as_f64().map(|f| (k.clone(), f))).collect()).unwrap_or_default() }
 impl Opt {
-    /// Leser valg i samme form som JavaScript-motoren (scenario, freightPairs, reg, shift, dbl, extend, simEntry, ...)
+    /// Leser simuleringsvalg fra JSON. Manglende felt får standardverdier.
     pub fn from_json(v: &Value) -> Opt {
         let mut o = Opt { scenario: v["scenario"].as_str().unwrap_or("plan").into(), priority: v["priority"].as_bool() != Some(false), extra: v["extra"].as_bool() != Some(false), f6new: v["f6new"].as_bool() != Some(false), seed: v["seed"].as_f64().unwrap_or(1.0), ..Default::default() };
-        // som i JavaScript: 0 betyr «ikke satt» for disse valgene
+        // For feltene som bruker nz, gir tallet 0 samme standardverdi som et utelatt felt.
         let nz = |x: Option<f64>| x.filter(|v| *v != 0.0);
         o.freight_pairs = of(&v["freightPairs"]); o.freight_len = nz(of(&v["freightLen"])); o.plan_loops = v["planLoops"].as_bool().unwrap_or(false); o.plan_sim_entry = v["planSimEntry"].as_bool() == Some(true); o.f6_drop = of(&v["f6Drop"]); o.exp_yield = fmap(&v["expYield"]); o.exp_shield = v["expShield"].as_bool().unwrap_or(false); o.roros_freight = v["rorosFreight"].as_f64().unwrap_or(0.0); o.re_cut_near = v["reCutNear"].as_f64().unwrap_or(0.0); o.freight_trd = of(&v["freightTrd"]); o.r60_slot = v["r60Slot"].as_bool().unwrap_or(false); o.loop_len = nz(of(&v["loopLen"]));
         o.ertms = v["ertms"].as_bool().unwrap_or(false); o.ertms_link_f = v["ertmsLinkF"].as_f64().unwrap_or(ERTMS_LINK_F); o.ertms_oslo_f = v["ertmsOsloF"].as_f64().unwrap_or(ERTMS_OSLO_F); o.ertms_headway = v["ertmsHeadway"].as_f64().unwrap_or(ERTMS_HEADWAY); o.extend = strs(&v["extend"]); o.new_loops = strs(&v["newLoops"]); o.new_loop_len = nz(of(&v["newLoopLen"])); o.add_track = strs(&v["addTrack"]); o.plan_loops_at = strs(&v["planLoopsAt"]); o.keep_f6 = strs(&v["keepF6"]); o.prio_f6 = v["prioF6"].as_bool().unwrap_or(false); o.real_tracks = v["realTracks"].as_bool() != Some(false); o.sim_entry = strs(&v["simEntry"]);
@@ -239,7 +238,7 @@ pub fn build_infra(d: &Data, opt: &Opt) -> Infra {
 
 // ---------------------------------------------------------------- fartsprofil
 pub struct Prof { pub t: Vec<f64>, pub v: Vec<f64>, pub km0: f64, pub m: usize, pub dx: f64 }
-impl Prof { fn at(&self, km: f64) -> usize { let kk = jsround((km - self.km0).abs() / self.dx); (kk.max(0.0) as usize).min(self.m - 1) } }
+impl Prof { fn at(&self, km: f64) -> usize { let kk = round_half_up((km - self.km0).abs() / self.dx); (kk.max(0.0) as usize).min(self.m - 1) } }
 thread_local! { static PROF_CACHE: RefCell<FastMap<(u8, u64, u64, Vec<u64>), Rc<Prof>>> = RefCell::new(FastMap::default()); }
 // nøkkelen tar med datasettets lengde, oppløsning og en sjekksum av fartene, så ulike datasett ikke blandes
 // nøkkel for profilbufferet: alle farter og all stigning i datasettet, så ulike datasett eller infrastrukturvalg aldri blandes
@@ -256,14 +255,14 @@ fn profile(i: &Infra, sig: u64, cat: Cat, nf: bool, km_from: f64, km_to: f64, st
 }
 fn profile0(i: &Infra, t_: Ty, km_from: f64, km_to: f64, stops: &[f64]) -> Prof {
     let dx = i.dx; let dir: i64 = if km_to > km_from { 1 } else { -1 };
-    let i0 = jsround(km_from / dx) as i64; let i1 = jsround(km_to / dx) as i64; let m = ((i1 - i0).abs() + 1) as usize;
+    let i0 = round_half_up(km_from / dx) as i64; let i1 = round_half_up(km_to / dx) as i64; let m = ((i1 - i0).abs() + 1) as usize;
     let mut lim = vec![0.0f64; m]; let mut g = vec![0.0f64; m]; let mut stop = vec![false; m]; let mut v = vec![0.0f64; m]; let mut t = vec![0.0f64; m];
     for k in 0..m {
         let ii = ((i0 + dir * k as i64).max(0) as usize).min(i.n - 1); let q = i.speeds[ii]; let mut vl = q[0];
         if t_.tilt == 1 { vl = q[0].max(q[1]); } else if t_.tilt == 2 { vl = q[1].max(q[0] * (1.0 + TILT_A * tilt_w(q[0]))); }
         lim[k] = vl.min(t_.vmax) / 3.6; g[k] = i.grade[ii] * dir as f64;
     }
-    for km in stops { let k = jsround((km - km_from).abs() / dx) as i64; if k > 0 && (k as usize) < m - 1 { stop[k as usize] = true; } }
+    for km in stops { let k = round_half_up((km - km_from).abs() / dx) as i64; if k > 0 && (k as usize) < m - 1 { stop[k as usize] = true; } }
     let dd = dx * 1000.0;
     v[0] = 0.0;
     for k in 1..m {
@@ -299,7 +298,7 @@ pub struct Train {
     /// addDwell), før en konstruert ruteplan overstyrer. turn_to: fast vending til dette toget (ekspressens omløp, exp_turns)
     pub arr_pub: Option<f64>, pub dep_pub: f64, pub turn_to: Option<usize>,
 }
-fn fmt_t0(t0: f64) -> String { format!("{:02}:{:02}", ((t0 / 60.0).floor() as i64).rem_euclid(24), jsround(t0 % 60.0) as i64) }
+fn fmt_t0(t0: f64) -> String { format!("{:02}:{:02}", ((t0 / 60.0).floor() as i64).rem_euclid(24), round_half_up(t0 % 60.0) as i64) }
 fn js(x: Option<f64>) -> f64 { x.unwrap_or(0.0) }
 
 pub fn build_trains(d: &Data, i: &Infra, opt: &Opt) -> Vec<Train> { build_trains_base(d, i, opt).0 }
@@ -431,7 +430,7 @@ pub fn build_trains_base(d: &Data, i: &Infra, opt: &Opt) -> (Vec<Train>, Vec<Vec
                 if calls[ix].rel_arr.is_some() && sup_o.is_none() { calls[ix].arr = Some(c0 + calls[ix].rel_arr.unwrap()); calls[ix].dep = Some(c0 + calls[ix].rel_dep.unwrap()); continue; }
                 let kk = prof.at(i.nodes[calls[ix].node].km); let kp = prof.at(i.nodes[calls[ix - 1].node].km);
                 tc += (prof.t[kk] - prof.t[kp]) * (1.0 + sup_o.unwrap_or(t_.sup));
-                let a = jsround(tc * 2.0) / 2.0; calls[ix].arr = Some(a); calls[ix].dep = Some(a + calls[ix].dwell.unwrap_or(0.0)); tc = calls[ix].dep.unwrap();
+                let a = round_half_up(tc * 2.0) / 2.0; calls[ix].arr = Some(a); calls[ix].dep = Some(a + calls[ix].dwell.unwrap_or(0.0)); tc = calls[ix].dep.unwrap();
             }
         }
         let mut leg_f = vec![0.0; seq.len()]; let mut prev_k = 0usize; let mut prev_dep = calls[0].dep;
@@ -533,7 +532,7 @@ pub struct Dyn {
 enum Ev { Start, Ready, Retry, Arrive, Free(usize), FreeLink(usize) }
 struct E { t: f64, s: u64, ev: Ev, tr: usize }
 impl E { #[inline(always)] fn before(&self, o: &E) -> bool { self.t < o.t || (self.t == o.t && self.s < o.s) } }
-// for BinaryHeap (største først): omvendt rekkefølge etter (t, løpenummer), som i den opprinnelige motoren
+// BinaryHeap tar største element først. Snu sorteringen for å behandle tidligste hendelse først.
 impl PartialEq for E { fn eq(&self, o: &Self) -> bool { self.t == o.t && self.s == o.s } }
 impl Eq for E {}
 impl PartialOrd for E { fn partial_cmp(&self, o: &Self) -> Option<std::cmp::Ordering> { Some(self.cmp(o)) } }
@@ -583,9 +582,8 @@ pub fn simulate_with(i: &Infra, trains: impl Into<std::sync::Arc<Vec<Train>>>, o
         for (id, dl) in &opt.events { if id == &tr.id { d0 += dl; } }
         Dyn { k: 0, st: St::Pending, log: Vec::with_capacity(tr.seq.len() + 2), waits: vec![], delay: d0, stopped: false, wait_start: None, wait_why: Why::None, chain: vec![], ci: 0, entry_delay: d0, link_extra: le, rng, woke: None, poll: None, arr: None, arr_delay: 0.0, wait_min: 0.0, next_turn: tr.next_turn, prev_turn: tr.prev_turn }
     }).collect();
-    // Kandidater til forkjørsrett: tog med prio > 1 som kan passere sjekken «venter ikke på tog som starter om mer enn 90 min»
-    // og ikke er ferdige. Listen er alltid en overmengde av togene den opprinnelige løkken over alle tog ville vurdert,
-    // holdes sortert etter indeks (samme rekkefølge), og løkken gjør de samme sjekkene, så resultatet er det samme.
+    // Vurder uferdige tog med prioritet over 1 i indeksrekkefølge.
+    // Tog som ennå ikke har startet, kan få forkjørsrett fra 90 minutter før avgang.
     let sprio: Vec<i32> = trains.iter().map(|t| t.prio).collect();
     let start_t: Vec<f64> = (0..nt).map(|t| trains[t].dep0 + dy[t].entry_delay).collect();
     let mut by_start: Vec<usize> = (0..nt).filter(|&t| sprio[t] > 1).collect();
@@ -802,7 +800,7 @@ pub fn simulate_with(i: &Infra, trains: impl Into<std::sync::Arc<Vec<Train>>>, o
 
 pub fn simulate(d: &Data, opt: &Opt) -> SimResult { let i = build_infra(d, opt); let tr = build_trains(d, &i, opt); simulate_with(&i, tr, opt) }
 
-/// Fyller arr_delay og wait_min, som summarize i JavaScript. Tog som aldri kom fram, får uendelig forsinkelse.
+/// Beregner ankomstforsinkelse og samlet ventetid i minutter. Fastlåste tog får uendelig forsinkelse.
 pub fn summarize(s: &mut SimResult) {
     for t in 0..s.trains.len() {
         let tr = &s.trains[t]; let d = &mut s.dy[t];

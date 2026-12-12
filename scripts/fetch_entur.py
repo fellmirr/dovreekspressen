@@ -1,7 +1,7 @@
 import json, urllib.request, sys
 URL='https://api.entur.io/journey-planner/v3/graphql'
 def q(query, var):
-    req=urllib.request.Request(URL, data=json.dumps({'query':query,'variables':var}).encode(), headers={'Content-Type':'application/json','ET-Client-Name':'signatur20-sim'})
+    req=urllib.request.Request(URL, data=json.dumps({'query':query,'variables':var}).encode(), headers={'Content-Type':'application/json','ET-Client-Name':'dovreekspressen-sim'})
     return json.load(urllib.request.urlopen(req, timeout=60))
 DAY=sys.argv[1]
 STOPS={'Hamar':'NSR:StopPlace:60045','Lillehammer':'NSR:StopPlace:420','Otta':'NSR:StopPlace:4','Dombås':'NSR:StopPlace:58816','Støren':'NSR:StopPlace:60077','Heimdal':'NSR:StopPlace:60640'}

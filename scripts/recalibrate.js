@@ -1,6 +1,6 @@
 // Kalibrerer de tilfeldige forsinkelsene på nytt mot Bane NORs punktlighet: F6 77,8 % og R70 84,8 % (R70 alene, ikke R60/R71).
-// Dagens ruteplan med godstogene optimert (site/data/sim_tuned_today.json) simuleres med den konstruerte ruteplanen, som før,
-// men forsinkelsen måles mot publisert ankomst (Enturs planlagte ankomst, togets egen ankomst i sim-dataene), som Bane NOR gjør.
+// Dagens ruteplan med godstogene optimert (site/data/sim_tuned_today.json) simuleres med den konstruerte ruteplanen.
+// Forsinkelsen måles mot publisert ankomst (Enturs planlagte ankomst, togets egen ankomst i sim-dataene), som Bane NOR gjør.
 // Skalerer sannsynlighetene (a) og størrelsene (b) i dagens DELAY over et rutenett og skriver beste verdier inn i
 // railsim-rs/src/lib.rs (bygg så motoren og site/railsim.wasm på nytt). RE10 er ikke med i målet (Asker–Oslo mangler i simuleringen).
 // Simuleringen går i Rust (railsim calib): samme frø (501 og utover) i alle punkter i rutenettet, så sammenligningen er stabil.

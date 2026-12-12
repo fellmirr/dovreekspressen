@@ -1,4 +1,4 @@
-// Tilfellene som Rust-motoren og wasm-modulen sammenlignes med JavaScript-motoren på (verify_rust.js, verify_wasm.js).
+// Felles testtilfeller for kommandolinjeverktøyet og WebAssembly-modulen i scripts/verify_rust.js.
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
 // fast kopi av ruteplanen fasiten (data/verify_golden.json) ble laget med, så testen ikke endres når site/data/sim_tuned.json lages på nytt

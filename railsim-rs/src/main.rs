@@ -1,5 +1,5 @@
 //! Kommandolinje for Rust-motoren (kjøres fra railsim-rs/).
-//!   railsim check <cases.json>            testtilfeller; ankomsttider for sammenligning med JavaScript (scripts/verify_rust.js)
+//!   railsim check <cases.json>            ankomsttider og antall fastlåste tog for scripts/verify_rust.js
 //!   railsim optimize --scenario ref|plan --out F [--opts JSON] [--freight] [--robust] [--stops] [--cold] [--seeds 16]
 //!                                         parallelt på alle kjerner
 //!   railsim results [--n 500]             skriver ../data/sim_results.json
@@ -8,6 +8,8 @@
 //!   railsim calib --opts JSON --out F [--n 80] [--seed0 500] [--a 0.6,0.7,...] [--b ...]
 //!                                         andel i rute per linje mot publisert ankomst for et rutenett av skalerte
 //!                                         forsinkelser (scripts/recalibrate.js)
+//!   railsim sweep --spec F --out F [--n 500]    optimerer og måler hvert sporoppsett
+//!   railsim distgrid --in F --out F [--n 200]   lager fordelinger til nettleseren
 //!   railsim bench                         tidsmåling
 use railsim::*;
 use rayon::prelude::*;
@@ -97,7 +99,7 @@ fn cost_b(d: &Data, i: &Infra, o: &Opt, robust: bool, stops: bool, seeds: usize,
 }
 /// Racing (--race Z): kandidaten simuleres i trinn (4, 8, 16 frø) med de samme frøene som den beste kjente (felles tilfeldige tall).
 /// Etter hvert trinn sammenlignes kostnaden per frø parvis med den beste; er kandidaten sikkert dårligere (snittforskjell − Z·standardfeil > 0),
-/// forkastes den uten flere dager. Uten --race: som før (cost_b).
+/// forkastes den uten flere dager. Uten --race vurderes alle frøene med cost_b.
 static RACE_Z: std::sync::OnceLock<f64> = std::sync::OnceLock::new();
 static RACE_K0: std::sync::OnceLock<usize> = std::sync::OnceLock::new();
 static REG_WIN: std::sync::OnceLock<i64> = std::sync::OnceLock::new();
@@ -381,7 +383,7 @@ fn run_json(r: &Run) -> Value {
     let cats: serde_json::Map<String, Value> = r.cats.iter().map(|(k, v)| (k.to_string(), json!({ "punct": v.0, "delay": v.1 }))).collect();
     json!({ "pax": r.pax, "gap": r.gap, "stuck": r.stuck, "cats": cats, "expTime": r.exp_time, "f6Time": r.f6_time, "hot": r.hot.iter().map(|h| json!([h.0, h.1.round()])).collect::<Vec<_>>() })
 }
-// 95 % konfidensintervall for forskjellen (parvise dager, bootstrap), samme generator som i JavaScript
+// 95 % konfidensintervall for forskjellen mellom parvise dager (bootstrap)
 fn ci(a: &Run, b: &Run) -> Value {
     let dd: Vec<f64> = a.daily.iter().zip(&b.daily).map(|(x, y)| y - x).collect(); let n = dd.len(); let mean = dd.iter().sum::<f64>() / n as f64;
     let mut seed: f64 = 7.0; let mut bs = vec![];
@@ -423,7 +425,7 @@ fn distgrid(d: &Data, args: &[String]) {
     std::fs::write(&out, serde_json::to_string(&res).unwrap()).unwrap();
     println!("distgrid: {} oppsett × {} dager på {:.1} s", res.len(), n, t0.elapsed().as_secs_f64());
 }
-/// Måling over mange dager med forsinkelsesmålet i scripts/delay_metric.js (samme som JavaScript-målingen i skriptene).
+/// Måler forsinkelse over flere dager. scripts/delay_metric.js beregner nøkkeltall fra resultatene.
 /// Inn: [{ id, opts }] der opts er valgene som til S.construct/S.simulate (scenario, timetable-felt som shift/reg osv.).
 /// Ut per oppsett: akkumulatoren fra delay_metric.acc (w, d, j, ok, s, hist, days), godstogenes forsinkelse og planlagt kjøretid per tog.
 fn measure(d: &Data, args: &[String]) {

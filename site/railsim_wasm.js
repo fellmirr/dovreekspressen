@@ -1,20 +1,19 @@
-/* RailSim over WebAssembly: samme API som den tidligere JavaScript-motoren, men simuleringen gjøres av Rust-motoren (railsim-rs),
- * kompilert til railsim.wasm (scripts/build_wasm.sh). Denne fila er bare et tynt lag: den sender valgene som JSON
- * til modulen og bygger resultatet om til de samme objektene som JavaScript-motoren gir (tog, logg, ventinger, infrastruktur).
+/* RailSim kobler nettleseren og Node til Rust-motoren via site/railsim.wasm.
+ * Adapteren sender simuleringsvalg som JSON og knytter tog, stopp og hendelser til infrastrukturen.
  *
  *  - Nettleseren: <script src="railsim_wasm.js"> gir window.RailSim. Modulen lastes med fetch; vent på RailSim.ready
  *    før første kall.
  *  - Node: require('./railsim_wasm.js') laster railsim.wasm fra samme mappe synkront og er klar med en gang.
  *
  * Datasettet (sim.json) sendes til modulen én gang per objekt. En konstruert ruteplan ligger i modulen; construct gir et
- * lite objekt som peker på den, og som sendes tilbake som opt.timetable, akkurat som med JavaScript-motoren.
+ * lite objekt som sendes tilbake som opt.timetable.
  * position() er ren geometri på loggen og regnes her.
  */
 (function (root) {
   'use strict';
   var mod = null, ex = null, gen = 0, dataH = new WeakMap();
   var enc = new TextEncoder(), dec = new TextDecoder();
-  var api = { engine: 'wasm', TX: 3, TYPES: null, DELAY: null, ready: null };
+  var api = { TYPES: null, DELAY: null, ready: null };
 
   // ---------------------------------------------------------------- modulen
   function setup(instance) {
@@ -24,7 +23,6 @@
     api.TYPES = t.TYPES; api.DELAY = t.DELAY;
     return api;
   }
-  function init(bytesOrModule) { mod = bytesOrModule instanceof WebAssembly.Module ? bytesOrModule : new WebAssembly.Module(bytesOrModule); return setup(new WebAssembly.Instance(mod, {})); }
   function need() { if (!ex) throw new Error('RailSim (wasm) er ikke lastet ennå: vent på RailSim.ready'); }
   function out(n) { return dec.decode(new Uint8Array(ex.memory.buffer, ex.rs_out_ptr(), n)); }
   // kjør f med strengen s i modulens minne; ved feil i Rust (panic) hentes meldingen og modulen startes på nytt
@@ -40,10 +38,17 @@
       throw new Error('RailSim (wasm): ' + (msg || e.message));
     }
   }
+  var freeData = typeof FinalizationRegistry === 'function' ? new FinalizationRegistry(function (x) {
+    if (x.gen === gen) ex.rs_free_data(x.h);
+  }) : null;
   function dataHandle(D) {
     need();
     var h = dataH.get(D);
-    if (h === undefined) { h = withStr(JSON.stringify(D), function (p, n) { return ex.rs_load_data(p, n); }); dataH.set(D, h); }
+    if (h === undefined) {
+      h = withStr(JSON.stringify(D), function (p, n) { return ex.rs_load_data(p, n); });
+      dataH.set(D, h);
+      if (freeData) freeData.register(D, { h: h, gen: gen });
+    }
     return h;
   }
   // valgene som JSON, uten ruteplanen (den sendes som handle)
@@ -54,7 +59,7 @@
   function construct(D, opt) {
     var dh = dataHandle(D), js = optJson(opt || {});
     var h = withStr(js, function (p, n) { return ex.rs_construct(dh, p, n); });
-    var tt = { __gap: ex.rs_tt_gap(h) };
+    var tt = {};
     Object.defineProperty(tt, '__wasm', { value: { h: h, gen: gen, D: D, opt: js }, enumerable: false });
     if (freeTt) freeTt.register(tt, { h: h, gen: gen });
     return tt;
@@ -66,11 +71,10 @@
     if (w.gen !== gen) {   // modulen er startet på nytt: konstruer ruteplanen igjen med de samme valgene
       var dh = dataHandle(w.D);
       w.h = withStr(w.opt, function (p, n) { return ex.rs_construct(dh, p, n); }); w.gen = gen;
+      if (freeTt) freeTt.register(tt, { h: w.h, gen: gen });
     }
     return w.h + 1;
   }
-  // ruteplanen i samme form som i JavaScript-motoren (stops, pass, planned, refArr, refPass), til sammenligning
-  function timetableJSON(tt) { var h = ttHandle(tt) - 1; return h < 0 ? null : JSON.parse(out(ex.rs_tt_json(h))); }
 
   // ---------------------------------------------------------------- infrastruktur
   function mkInfra(x, D) {
@@ -96,11 +100,10 @@
   }
 
   // ---------------------------------------------------------------- simulering
-  // extra.internals: ta også med mellomregninger (plannedArr, run, legF, loss, vAt, delay ...), til sammenligning med JavaScript-motoren
-  function simulate(D, opt, extra) {
+  function simulate(D, opt) {
     opt = opt || {};
-    var dh = dataHandle(D), th = ttHandle(opt.timetable), full = extra && extra.internals ? 1 : 0;
-    var r = JSON.parse(withStr(optJson(opt), function (p, n) { return out(ex.rs_simulate(dh, p, n, th, full)); }));
+    var dh = dataHandle(D), th = ttHandle(opt.timetable);
+    var r = JSON.parse(withStr(optJson(opt), function (p, n) { return out(ex.rs_simulate(dh, p, n, th)); }));
     var I = mkInfra(r.infra, D), byId = {}, sum = [];
     var trains = r.trains.map(function (x, idx) {
       var calls = x.calls.map(function (c) {
@@ -117,7 +120,6 @@
       t.plannedMin = x.plannedMin; if (x.arrPub !== null) t.arrPub = x.arrPub;   // grunnrutetid og publisert ankomst
       if (x.arrRef !== undefined) t.arrRef = x.arrRef;
       if (x.refPass !== undefined) t.refPass = x.refPass;
-      if (full) ['rngKey', 'plannedArr', 'run', 'legF', 'loss', 'vAt', 'entryDelay', 'delay', 'linkExtra', 'k', 'stopped', 'waitWhy'].forEach(function (k) { t[k] = x[k] === null ? undefined : x[k]; });
       sum.push({ ad: x.arrDelayInf ? Infinity : x.arrDelay, wm: x.waitMin, pe: x.plannedEnd, nt: x.nextTurn, pt: x.prevTurn });
       byId[t.id] = t;
       return t;
@@ -130,7 +132,7 @@
   }
 
   // ---------------------------------------------------------------- nøkkeltall
-  // Tallene (arrDelay, waitMin) er regnet av summarize i Rust; her legges de på togene og samles per togslag som før.
+  // Tallene (arrDelay, waitMin) er regnet av summarize i Rust; her legges de på togene og samles per togslag.
   function summarize(S) {
     var cats = {}, sum = S.__sum;
     if (!sum) throw new Error('RailSim (wasm): summarize trenger et resultat fra RailSim.simulate');
@@ -150,7 +152,7 @@
     return cats;
   }
 
-  // Posisjon (km, retning) for et tog på et tidspunkt, fra loggen (samme som før)
+  // Posisjon (km, retning) for et tog på et tidspunkt, fra loggen
   function position(t, time) {
     if (!t.log.length) return null;
     var L = t.log, first = L[0].arr;
@@ -165,11 +167,12 @@
     return { km: L[L.length - 1].km, moving: false };
   }
 
-  api.init = init; api.buildInfra = buildInfra; api.construct = construct; api.simulate = simulate; api.summarize = summarize; api.position = position; api.timetableJSON = timetableJSON;
+  api.buildInfra = buildInfra; api.construct = construct; api.simulate = simulate; api.summarize = summarize; api.position = position;
 
   if (typeof module !== 'undefined' && module.exports) {
     var fs = require('fs'), path = require('path');
-    init(fs.readFileSync(path.join(__dirname, 'railsim.wasm')));
+    mod = new WebAssembly.Module(fs.readFileSync(path.join(__dirname, 'railsim.wasm')));
+    setup(new WebAssembly.Instance(mod, {}));
     api.ready = Promise.resolve(api);
     module.exports = api;
   } else {

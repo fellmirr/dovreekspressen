@@ -9,7 +9,7 @@ TC="${RUSTUP_HOME:-$HOME/.rustup}/toolchains/${TOOLCHAIN:-stable}-$(uname -m | s
 [[ -x "$TC/cargo" ]] || TC="$(dirname "$(rustup which --toolchain "${TOOLCHAIN:-stable}" cargo)")"
 # --remap-path-prefix: lokale stier (hjemmemappe, prosjektmappe) havner ikke i feilmeldingene i den publiserte fila
 ROOT="$PWD"; CARGO_DIR="${CARGO_HOME:-$HOME/.cargo}"
-(cd railsim-wasm && RUSTFLAGS="--remap-path-prefix=$ROOT=signatur20 --remap-path-prefix=$CARGO_DIR=cargo" RUSTC="$TC/rustc" "$TC/cargo" build --target wasm32-unknown-unknown --release -j "${JOBS:-3}")
+(cd railsim-wasm && RUSTFLAGS="--remap-path-prefix=$ROOT=dovreekspressen --remap-path-prefix=$CARGO_DIR=cargo" RUSTC="$TC/rustc" "$TC/cargo" build --locked --target wasm32-unknown-unknown --release -j "${JOBS:-3}")
 cp railsim-wasm/target/wasm32-unknown-unknown/release/railsim_wasm.wasm site/railsim.wasm
 # valgfritt: wasm-opt (binaryen) gjør fila litt mindre
 if command -v wasm-opt >/dev/null; then wasm-opt -O3 site/railsim.wasm -o site/railsim.wasm; fi

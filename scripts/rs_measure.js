@@ -1,12 +1,11 @@
-// Måling over mange dager i Rust-motoren (railsim measure), med samme mål som scripts/delay_metric.js.
-// Gir bitlike tall som JavaScript-målingen (sjekket mot S.simulate + delay_metric.addDay), men mange ganger raskere og parallelt.
+// Kjører railsim measure og beregner nøkkeltall for hvert scenario med scripts/delay_metric.js.
 // Bruk: const RM = require('./rs_measure'); const r = RM.measure([{ id, sc, t, extra }], { n: 500 });
 //   t: ruteplanfila for scenarioet (som JSON.parse(fs.readFileSync(f))[sc]), extra: valg som legges oppå.
 //   r[id] = { F: delay_metric.finish(acc), acc, hours (persontimer forsinkelse per dag), freight (snitt min per godstog),
 //             lines (per linje: w, d, ok vektet; n turer; hist i hele minutter, antall turer; okPub/nPub: turer i rute mot publisert
 //             ankomst, uvektet), sched (planlagt kjøretid per tog), gap, stuck (fastlåste tog i alt), stuckDays (per dag),
 //             ttMissing (tog som mangler i den konstruerte ruteplanen), shortTurns ([inn, ut, min] ekspressvendinger under 20 min) }
-// Frø: seed0 + 1 ... seed0 + n. Standard 9000 brukes til sluttmålingene (sim_weighted, explore_*, eval). Utvalget av ruteplan
+// Frø: seed0 + 1 ... seed0 + n. Standard 9000 brukes til sluttmålingene (sim_weighted, explore_*). Utvalget av ruteplan
 // (select_by_punct.js) bruker en egen serie (SELECT_SEED0 = 20000), så valget og sluttmålingen ikke bruker de samme dagene.
 // Optimeringen i Rust bruker frø 301–316 (--seeds 16), kalibreringen 501 og utover, distgrid 1000–1199.
 const fs = require('fs'), path = require('path'), os = require('os'), cp = require('child_process');

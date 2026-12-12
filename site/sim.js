@@ -125,7 +125,7 @@
       ? 'Samtidig innkjøring er lagt oppå ruteplanen for dobbeltsporet Heimdal–Marienborg. Det finnes ingen egen optimert ruteplan for denne kombinasjonen.'
       : 'Ruteplanen er optimert på nytt for hver kombinasjon av sporene.';
   }
-  Promise.all(['data/sim.json', 'data/sim_tuned.json', 'data/sim_tuned_hm.json', 'data/sim_tuned_best.json', 'data/sim_tuned_cheap.json', 'data/sim_tuned_ma.json', 'data/sim_tuned_mema.json', 'data/pax_weights.json', 'data/sim_dist.json', 'data/sim_tuned_today.json'].concat(HLN.map(function (k) { return 'data/sim_tuned_hl_' + k + '.json'; })).map(function (u) { return fetch(u).then(function (r) { return r.json(); }); }).concat(RailSim.ready || [])).then(function (x) {   // RailSim.ready: wasm-motoren er lastet
+  Promise.all(['data/sim.json', 'data/sim_tuned.json', 'data/sim_tuned_hm.json', 'data/sim_tuned_best.json', 'data/sim_tuned_cheap.json', 'data/sim_tuned_ma.json', 'data/sim_tuned_mema.json', 'data/pax_weights.json', 'data/sim_dist.json', 'data/sim_tuned_today.json'].concat(HLN.map(function (k) { return 'data/sim_tuned_hl_' + k + '.json'; })).map(function (u) { return fetch(u).then(function (r) { return r.json(); }); }).concat(RailSim.ready)).then(function (x) {   // RailSim.ready: wasm-motoren er lastet
     var d = x[0]; D = d; TUNED_SETS = { base: x[1], hm: x[2], best: x[3], cheap: x[4], ma: x[5], mema: x[6] }; PW = x[7]; DIST = x[8]; TODAY = x[9].today; HLN.forEach(function (k, i) { TUNED_SETS['hl_' + k] = x[10 + i]; }); pickTuned();
     lineKm = D.line.map(function (p) { return p[2]; });
     initControls(); run(); initGraph(); loop(); initMap();

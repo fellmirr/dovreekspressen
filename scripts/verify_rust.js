@@ -1,5 +1,5 @@
 // Regresjonstest for simuleringsmotoren (railsim-rs). Sjekker to ting på tilfellene i scripts/verify_cases.js:
-//  1) Rust-motoren gir samme ankomsttider som fasiten i data/verify_golden.json (laget med den tidligere JavaScript-motoren).
+//  1) Rust-motoren gir samme ankomsttider og antall fastlåste tog som i data/verify_golden.json.
 //  2) WebAssembly-utgaven (site/railsim.wasm, brukt av simulatoren i nettleseren) gir det samme som Rust-motoren.
 // Endres motoren med vilje, oppdateres fasiten med: node scripts/verify_rust.js --update (sjekk avvikene først).
 // Avslutter med kode 1 ved avvik. Med --update skrives fasiten fra Rust-motoren; da gir bare avvik mellom Rust og wasm kode 1.

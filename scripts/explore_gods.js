@@ -30,7 +30,7 @@ const vid = L => 'g_' + (L.join('_').replace(/–/g, '-') || 'ingen');
 const spec = { g_ref: { opts: optsFor([]), max: 1, sc: ['ref'] } };
 sets.forEach(L => { spec[vid(L)] = { opts: Object.assign(optsFor(L), PLAN_X, { expTime: ET }), max: 1, sc: ['plan'] }; });
 const specF = path.join(ROOT, 'data/experiments/spec_G' + STEP + '.json'); fs.writeFileSync(specF, JSON.stringify(spec, null, 1));
-function measure(sc, t) {   // i Rust-motoren (scripts/rs_measure.js), samme tall som JavaScript-målingen
+function measure(sc, t) {
   const r = RM.measure([{ id: 'm', sc, t }], { n: NDAYS }).m;
   return { sched: r.sched, F: r.F, mean: r.F.mean, J: r.F.J, hours: r.hours, freight: r.freight };
 }

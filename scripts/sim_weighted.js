@@ -26,7 +26,6 @@ const jobs = [
   { key: 'cheapRef', f: 'site/data/sim_tuned_cheap.json', sc: 'ref', label: 'Samtidig innkjøring Støren–Heimdal, lange spor Lundamo, Hovin, Nypan' },
   { key: 'cheapPlan', f: 'site/data/sim_tuned_cheap.json', sc: 'plan', label: 'Samtidig innkjøring Støren–Heimdal, lange spor Lundamo, Hovin, Nypan' },
 ].map(j => Object.assign(j, { f: path.isAbsolute(j.f) ? j.f : path.join(ROOT, j.f), N }));
-// målingen går i Rust-motoren (scripts/rs_measure.js), med samme tall som JavaScript-målingen
 const RM = require('./rs_measure'), res = {};
 const R = RM.measure(jobs.map(j => {
   const t = JSON.parse(fs.readFileSync(j.f));
