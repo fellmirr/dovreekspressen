@@ -1,5 +1,0 @@
-{
- "keepO10": { "opts": { "keepF6": ["F6 Oslo S 10:02", "F6 Oslo S 14:02", "F6 Oslo S 18:02", "F6 Trondheim S 09:52", "F6 Trondheim S 13:06", "F6 Trondheim S 15:27"] }, "max": 2, "sc": ["plan"] },
- "keepO16": { "opts": { "keepF6": ["F6 Oslo S 08:02", "F6 Oslo S 14:02", "F6 Oslo S 16:02", "F6 Trondheim S 09:52", "F6 Trondheim S 13:06", "F6 Trondheim S 15:27"] }, "max": 2, "sc": ["plan"] },
- "keepT08": { "opts": { "keepF6": ["F6 Oslo S 08:02", "F6 Oslo S 14:02", "F6 Oslo S 18:02", "F6 Trondheim S 08:17", "F6 Trondheim S 09:52", "F6 Trondheim S 15:27"] }, "max": 2, "sc": ["plan"] }
-}

@@ -5,7 +5,7 @@ const ROOT = path.join(__dirname, '..');
 const T = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/verify_tuned.json')));
 const TR = ['Støren', 'Hovin', 'Lundamo', 'Ler', 'Søberg', 'Melhus', 'Nypan', 'Heimdal', 'Selsbakk'];
 const base = (sc, x) => Object.assign({ scenario: sc, planLoops: sc === 'plan', freightPairs: 7, freightLen: 600, priority: true }, sc === 'today' ? {} : { reg: T[sc].reg, shift: T[sc].shift }, x || {});
-const cases = module.exports = [
+module.exports = [
   ['i dag', base('today'), false], ['ref', base('ref'), false], ['plan', base('plan'), false],
   ['plan konstruert', base('plan'), true], ['ref konstruert', base('ref'), true],
   ['plan konstruert, tilfeldig frø 3', base('plan', { random: {}, seed: 3 }), true],

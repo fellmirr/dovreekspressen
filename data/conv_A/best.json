@@ -1,7 +1,0 @@
-{
- "prioF6|ref": "data/conv_A/prioF6_ref_1.json",
- "prioF6|plan": "data/conv_A/prioF6_plan_0.json",
- "wider|ref": "data/conv_A/wider_ref_0.json",
- "wider|plan": "data/conv_A/wider_plan_0.json",
- "base|ref": "data/r_base.json"
-}

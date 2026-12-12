@@ -1,6 +1,0 @@
-{
- "dHB": { "opts": { "prioDrop": 20, "dbl": [["Hamar", "Brumunddal"]] }, "max": 2, "sc": ["plan"] },
- "dMB": { "opts": { "prioDrop": 20, "dbl": [["Moelv", "Brøttum"]] }, "max": 2, "sc": ["plan"] },
- "dHM": { "opts": { "prioDrop": 20, "dbl": [["Hamar", "Moelv"]] }, "max": 2, "sc": ["plan"] },
- "dBMsi": { "opts": { "prioDrop": 20, "moveRE": true, "dbl": [["Brumunddal", "Moelv"]], "simEntry": ["Jessnes", "Brøttum", "Bergseng", "Dallerud"] }, "max": 2, "sc": ["plan"] }
-}

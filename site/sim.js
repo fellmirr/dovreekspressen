@@ -6,7 +6,7 @@
   var ck = function (t) { return t.cat === 'reg' && t.line === 'R60' ? 'r60' : t.cat; };
   var NAME = { exp: 'Ekspress', f6: 'Fjerntog F6', night: 'Nattog F6', re: 'Regiontog RE10', reg: 'Trøndelag R60/R70', freight: 'Godstog' };
   var LEG = { reg: 'Trønderbanen R70', r60: 'Rørosbanen R60' };   // navn i forklaringen
-  var ORDER = ['exp', 'f6', 'night', 're', 'reg', 'freight'], LORDER = ['exp', 'f6', 'night', 're', 'reg', 'r60', 'freight'];
+  var LORDER = ['exp', 'f6', 'night', 're', 'reg', 'r60', 'freight'];
   var $ = function (id) { return document.getElementById(id); };
   var clk = function (m) { m = ((m % 1440) + 1440) % 1440; return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(Math.floor(m % 60)).padStart(2, '0'); };
   var dur = function (m) { var h = Math.floor(m / 60), mm = Math.round(m % 60); if (mm === 60) { h++; mm = 0; } return h ? h + ' t ' + mm + ' min' : mm + ' min'; };
@@ -246,7 +246,6 @@
 
   function renderResults() {
     var os = otherScen(st.scenario), a = catStats(sim), b = other ? catStats(other) : {}, lab = os ? SCN[os] : '';
-    var delta = function (v, unit) { return Math.abs(v) < 0.1 ? '' : ' <span class="' + (v > 0 ? 'd-up' : 'd-down') + '">(' + (v > 0 ? '+' : '') + nf(v, 1) + (unit || '') + ' mot ' + lab + ')</span>'; };
     // tabell: én rad per linje; endring mot det andre scenarioet i små tall under verdien
     // alle linjer og alle småtall vises alltid (tomme når de ikke finnes), så høyden er den samme mellom valgene
     var dd = function (v, unit) { return Math.abs(v) < 0.1 || !isFinite(v) ? '<span class="dd">&nbsp;</span>' : '<span class="dd ' + (v > 0 ? 'd-up' : 'd-down') + '">' + (v > 0 ? '+' : '−') + nf(Math.abs(v), 1) + (unit || '') + '</span>'; };
@@ -323,7 +322,7 @@
       if (i < N) { setTimeout(step, 0); return; }
       btn.disabled = false;
       var A = acc[pair[0]], B = acc[pair[1]];
-      var DAY = { normal: 'normal dag', good: 'god dag', bad: 'dårlig dag' }[st.oslo], pa = A.pax, pb = B.pax;
+      var DAY = { normal: 'normal dag', good: 'god dag', bad: 'dårlig dag' }[st.oslo];
       var da = A.__d, db = B.__d; MC_KEY = KEY0; $('mc-out').classList.toggle('stale', mcKey() !== KEY0);
       $('mc-out').innerHTML = '<div class="mcbody"><b>' + N + ' dager med tilfeldige forsinkelser, ' + DAY + ' i Oslo.</b> ' + SCN[pair[0]] + ' → ' + SCN[pair[1]] + ':<br>' +
         '<b>Forsinkelse per reisende: ' + nf(da.d / da.w, 2) + ' → ' + nf(db.d / db.w, 2) + ' min</b>. Vektet, der store forsinkelser teller ekstra: ' + nf(da.j / da.w, 2) + ' → ' + nf(db.j / db.w, 2) + '.<br>' +
@@ -540,7 +539,7 @@
     // stasjoner og kryssingsspor
     var big = ['Oslo S', 'Hamar', 'Lillehammer', 'Otta', 'Dombås', 'Hjerkinn', 'Oppdal', 'Støren', 'Heimdal', 'Trondheim S'];
     var span = Math.abs(r[1] - r[0]), taken = [], labelFree = function (y) { return taken.every(function (q) { return Math.abs(q - y) > 12; }); };
-    g.textAlign = 'right'; var lastY = -99;
+    g.textAlign = 'right';
     I.res.slice().sort(function (a, b) { return (big.indexOf(b.name) >= 0) - (big.indexOf(a.name) >= 0); }).forEach(function (n) {
       if (n.km < Math.min(r[0], r[1]) - 0.01 || n.km > Math.max(r[0], r[1]) + 0.01) return;
       var y = gy(n.km), isBig = big.indexOf(n.name) >= 0, showName = isBig || span < 260;

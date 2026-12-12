@@ -1,7 +1,0 @@
-{
- "f6drop5|plan": "data/conv_f6/f6drop5_plan_0.json",
- "f6drop10|plan": "data/conv_f6/f6drop10_plan_0.json",
- "f6buf|plan": "data/conv_f6/f6buf_plan_0.json",
- "base|ref": "data/r_base.json",
- "base|plan": "data/r_base.json"
-}

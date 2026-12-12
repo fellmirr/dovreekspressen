@@ -6,7 +6,7 @@ const fs = require('fs'), path = require('path'); const ROOT = path.join(__dirna
 const M = require(ROOT + '/site/model.js'), RM = require('./rs_measure');
 const DAYS = 300, VOT = M.MARKET.vot, F = 3;
 const pv = g => { let f = 0, d = 1; for (let y = 1; y <= 75; y++) { d /= (y <= 40 ? 1.04 : 1.03); f += d * Math.pow(1 + g, y); } return f; };
-const R0 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/r_base.json')));
+const R0 = JSON.parse(fs.readFileSync(path.join(ROOT, 'site/data/sim_tuned.json')));
 const KEEP2 = ['F6 Oslo S 08:02', 'F6 Oslo S 18:02', 'F6 Trondheim S 09:52', 'F6 Trondheim S 15:27'];
 const cands = [];
 fs.readdirSync(path.join(ROOT, 'data')).filter(d => /^conv_(ORD2|MIX|YLD|WARM)/.test(d)).forEach(d => {

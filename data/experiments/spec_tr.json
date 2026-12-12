@@ -1,4 +1,0 @@
-{
- "tr1": { "opts": { "planSimEntry": false, "optWide": true, "regExtra": false }, "max": 3 },
- "tr1s2": { "opts": { "planSimEntry": false, "optWide": true, "regExtra": false, "storenEvery": 2 }, "max": 3 }
-}

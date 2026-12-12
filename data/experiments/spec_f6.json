@@ -1,5 +1,0 @@
-{
- "f6drop5": { "opts": { "f6Drop": 5 }, "max": 2, "sc": ["plan"] },
- "f6drop10": { "opts": { "f6Drop": 10 }, "max": 2, "sc": ["plan"] },
- "f6buf": { "opts": { "addDwell": { "f6": { "Lillehammer": 2, "Dombås": 3, "Støren": 2 } } }, "max": 2, "sc": ["plan"] }
-}

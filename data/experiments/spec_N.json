@@ -1,4 +1,0 @@
-{
- "reBuf": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 2 },
- "reBufPlan": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 2, "sc": ["plan"] }
-}

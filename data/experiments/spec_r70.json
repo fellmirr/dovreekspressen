@@ -1,4 +1,0 @@
-{
- "r70": { "opts": { "planSimEntry": false, "optWide": true, "prioR70": true }, "max": 4 },
- "r70takt": { "opts": { "planSimEntry": false, "optWide": true, "prioR70": true, "expTakt": true }, "max": 4, "sc": ["plan"] }
-}

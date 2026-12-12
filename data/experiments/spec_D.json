@@ -1,5 +1,0 @@
-{
- "drop15": { "opts": { "prioDrop": 15 }, "max": 2, "sc": ["plan"] },
- "drop20": { "opts": { "prioDrop": 20 }, "max": 2, "sc": ["plan"] },
- "bufHamar": { "opts": { "addDwell": { "exp": { "Hamar": 3 } } }, "max": 2, "sc": ["plan"] }
-}

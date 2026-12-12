@@ -1,6 +1,0 @@
-{
- "tr1|ref": "data/conv_tr/tr1_ref_0.json",
- "tr1|plan": "data/conv_tr/tr1_plan_0.json",
- "tr1s2|ref": "data/conv_tr/tr1s2_ref_2.json",
- "tr1s2|plan": "data/conv_tr/tr1s2_plan_0.json"
-}

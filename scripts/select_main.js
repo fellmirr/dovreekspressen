@@ -1,19 +1,18 @@
-// Velger hovedruteplanen for planen blant kandidatene fra optimeringen (data/conv_R9 mainPlan, og data/conv_YLD_* med samme regel),
+// Velger hovedruteplanen for planen blant kandidatene fra optimeringen (data/conv_R9 og data/conv_R10 mainPlan, og data/conv_YLD_* med samme regel),
 // etter samme sum som hovedtallet (scripts/npv_sum.js), målt på egne frø
-// (SELECT_SEED0, 300 dager), så valget ikke bruker de samme dagene som sluttmålingene. Skriver planen i data/r_base.json
-// og site/data/sim_tuned.json. Kjør etter scripts/assemble_R9.js: node scripts/select_main.js
+// (SELECT_SEED0, 300 dager), så valget ikke bruker de samme dagene som sluttmålingene. Skriver planen i site/data/sim_tuned.json.
+// Kjør etter scripts/assemble_R10.js: node scripts/select_main.js
 const fs = require('fs'), path = require('path'); const ROOT = path.join(__dirname, '..');
 const M = require(ROOT + '/site/model.js'), RM = require('./rs_measure');
-const DAYS = 300, VOT = M.MARKET.vot, F = 3, N = 300;
-const pv = g => { let f = 0, d = 1; for (let y = 1; y <= 75; y++) { d /= (y <= 40 ? 1.04 : 1.03); f += d * Math.pow(1 + g, y); } return f; };
-const RB = path.join(ROOT, 'data/r_base.json'), R0 = JSON.parse(fs.readFileSync(RB)), RULE = JSON.stringify(R0.plan.opts.expYield);
+const F = 3, N = 300;
+const RB = path.join(ROOT, 'site/data/sim_tuned.json'), R0 = JSON.parse(fs.readFileSync(RB)), RULE = JSON.stringify(R0.plan.opts.expYield);
 const cands = [];
 const add = (dir, re) => { const D = path.join(ROOT, 'data', dir); if (!fs.existsSync(D)) return; fs.readdirSync(D).filter(f => re.test(f)).forEach(f => {
   const t = JSON.parse(fs.readFileSync(path.join(D, f))).plan; if (t && t.opts && t.opts.keepF6 && JSON.stringify(t.opts.expYield) === RULE && Math.abs(t.opts.expTime - 323.4) < 0.05 && !t.opts.exp4) cands.push({ id: dir + '/' + f, t }); }); };
 add('conv_R9', /^mainPlan_plan_\d+\.json$/); add('conv_R10', /^mainPlan_plan_\d+\.json$/); fs.readdirSync(path.join(ROOT, 'data')).filter(d => /^conv_YLD_/.test(d)).forEach(d => add(d, /_plan_\d+\.json$/));
 // Planlagt kjøretid for regiontogene (RE10, R70, R60): endringen i personminutter per dag, vektet med reisende per tog
-// (data/pax_weights.json, kategori). Brukes av utforskningsskriptene. Hovedtallet bruker scripts/npv_sum.js (med nattogene).
-const PW = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/pax_weights.json'))), CATW = { RE10: PW.cat.re, R70: PW.cat.R70, R60: PW.cat.R60 };
+// (site/data/pax_weights.json, kategori). Brukes av utforskningsskriptene. Hovedtallet bruker scripts/npv_sum.js (med nattogene).
+const PW = JSON.parse(fs.readFileSync(path.join(ROOT, 'site/data/pax_weights.json'))), CATW = { RE10: PW.cat.re, R70: PW.cat.R70, R60: PW.cat.R60 };
 const regPH = (a, b) => { let s = 0; const tot = m => { const o = {}; for (const id in m.sched) { const k = id.split(' ')[0]; if (CATW[k]) o[k] = (o[k] || 0) + m.sched[id]; } return o; }; const A = tot(a), B = tot(b); for (const k in CATW) s += ((B[k] || 0) - (A[k] || 0)) * CATW[k]; return s / 60; };
 module.exports = { regPH };
 if (require.main !== module) return;
@@ -34,5 +33,5 @@ const rows = cands.map(c => {
 }).sort((a, b) => b.sum - a.sum);
 rows.slice(0, 5).forEach(r => console.log(r.c.id.padEnd(34), 'Δt/dag', r.dHours.toFixed(0), 'region planlagt t/dag', r.rph.toFixed(0), 'sum', r.sum.toFixed(2), JSON.stringify(Object.fromEntries(Object.entries(r.parts).map(([k, v]) => [k, +v.toFixed(3)])))));
 R0.plan = rows[0].c.t; R0.planSource = rows[0].c.id; R0.regPlannedHours = rows[0].rph;   // brukes i rapportens hovedtall
-fs.writeFileSync(RB, JSON.stringify(R0, null, 1)); fs.copyFileSync(RB, path.join(ROOT, 'site/data/sim_tuned.json'));
+fs.writeFileSync(RB, JSON.stringify(R0, null, 1));
 console.log('valgt', rows[0].c.id, 'av', cands.length);

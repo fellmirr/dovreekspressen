@@ -1,5 +1,0 @@
-{
- "shield": { "opts": { "expShield": true }, "max": 2, "sc": ["plan"] },
- "shieldD20": { "opts": { "expShield": true, "prioDrop": 20 }, "max": 2, "sc": ["plan"] },
- "d20long": { "opts": { "prioDrop": 20 }, "max": 4, "sc": ["plan"] }
-}

@@ -1,7 +1,0 @@
-{
- "base|plan": "data/conv_EXR0/base_plan_0.json",
- "noLoops|plan": "data/conv_EXR0/noLoops_plan_2.json",
- "meet0|plan": "data/conv_EXR0/meet0_plan_2.json",
- "meet0_noLoops|plan": "data/conv_EXR0/meet0_noLoops_plan_1.json",
- "meet3_noLoops|plan": "data/conv_EXR0/meet3_noLoops_plan_0.json"
-}

@@ -1,8 +1,8 @@
 //! Kommandolinje for Rust-motoren (kjøres fra railsim-rs/).
 //!   railsim check <cases.json>            testtilfeller; ankomsttider for sammenligning med JavaScript (scripts/verify_rust.js)
 //!   railsim optimize --scenario ref|plan --out F [--opts JSON] [--freight] [--robust] [--stops] [--cold] [--seeds 16]
-//!                                         samme søk som scripts/optimize_regional.js, parallelt på alle kjerner
-//!   railsim results [--n 500]             samme som scripts/sim_results.js; skriver ../data/sim_results.json
+//!                                         parallelt på alle kjerner
+//!   railsim results [--n 500]             skriver ../data/sim_results.json
 //!   railsim measure --in F --out F [--n 500] [--seed0 9000]
 //!                                         måling over mange dager (scripts/rs_measure.js)
 //!   railsim calib --opts JSON --out F [--n 80] [--seed0 500] [--a 0.6,0.7,...] [--b ...]
@@ -143,7 +143,7 @@ fn memo_key(o: &Opt) -> Vec<(bool, String, u64)> {
 }
 fn same_map(a: &HashMap<String, f64>, b: &HashMap<String, f64>) -> bool { a.len() == b.len() && a.iter().all(|(k, v)| b.get(k).map_or(false, |x| x.to_bits() == v.to_bits())) }
 
-/// Robust søk etter minutter for regiontogene og flytting av F6, nattog, ekspress og gods (samme som optimize_regional.js)
+/// Robust søk etter minutter for regiontogene og flytting av F6, nattog, ekspress og gods
 /// Flere oppstarter: optimer fra startpunktet og fra tilfeldige minutter, behold den med lavest kostnad.
 /// Søket finner lokale optimum; ulike startpunkter kan gi 1–2 prosentpoeng forskjell i punktlighet.
 fn tune(d: &Data, sc: &str, extra: &Value, freight: bool, robust: bool, stops: bool, seeds: usize, start: Option<&Value>, quiet: bool, restarts: usize, rseed: u32) -> (HashMap<String, f64>, HashMap<String, f64>, f64) {
@@ -393,7 +393,7 @@ fn ci(a: &Run, b: &Run) -> Value {
 fn distgrid(d: &Data, args: &[String]) {
     let inp: Value = serde_json::from_str(&std::fs::read_to_string(arg(args, "--in").expect("--in")).unwrap()).unwrap();
     let out = arg(args, "--out").expect("--out"); let n: usize = arg(args, "--n").map(|x| x.parse().unwrap()).unwrap_or(200);
-    let pw: Value = serde_json::from_str(&std::fs::read_to_string("../data/pax_weights.json").unwrap()).unwrap();
+    let pw: Value = serde_json::from_str(&std::fs::read_to_string("../site/data/pax_weights.json").unwrap()).unwrap();
     let t0 = Instant::now();
     let res: Vec<Value> = inp.as_array().unwrap().par_iter().map(|c| {
         let o = Opt::from_json(&c["opts"]); let sc = o.scenario.clone();
@@ -430,7 +430,7 @@ fn measure(d: &Data, args: &[String]) {
     let inp: Value = serde_json::from_str(&std::fs::read_to_string(arg(args, "--in").expect("--in")).unwrap()).unwrap();
     let out = arg(args, "--out").expect("--out"); let n: usize = arg(args, "--n").map(|x| x.parse().unwrap()).unwrap_or(500);
     let seed0: f64 = arg(args, "--seed0").map(|x| x.parse().unwrap()).unwrap_or(9000.0);
-    let pw: Value = serde_json::from_str(&std::fs::read_to_string("../data/pax_weights.json").unwrap()).unwrap();
+    let pw: Value = serde_json::from_str(&std::fs::read_to_string("../site/data/pax_weights.json").unwrap()).unwrap();
     const MAXD: usize = 120;
     let t0 = Instant::now();
     let res: Vec<Value> = inp.as_array().unwrap().par_iter().map(|c| {

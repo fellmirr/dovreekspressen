@@ -30,8 +30,6 @@ const pathOf = (dep, tt) => { const p = []; tt.forEach(r => { p.push([dep + r[1]
 const SINGLE = [STK['Hamar'] + 1, STK['Heimdal'] - 1];
 // Kryssingsspor [K: Jernbanedirektoratets godsstrategi]. To ekspresser kan ikke vente på hverandre, så møtet må skje ved et spor.
 const LOOPS_N = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/loops.json'))).positions;
-const LOOPS = LOOPS_N.map(l => l.km);
-const loopDist = km => Math.min(...LOOPS.map(k => Math.abs(k - km)));
 // Møter mellom to ekspresser kan skje gratis på dobbeltsporet sør for Hamar og der begge står på Lillehammer eller Dombås.
 // Ellers trengs en «flygende» kryssing: en bit dobbeltspor (ISL_LEN km) der togene passerer i fart.
 const argv = k => { const a = process.argv.find(x => x.startsWith('--' + k + '=')); return a ? +a.split('=')[1] : null; };

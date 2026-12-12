@@ -145,7 +145,6 @@ const START = 2033, NEW_YEAR = START + 20;
 // Krengesystemet: fornyelse per sett og ekstra vedlikehold i året, og hva det koster i nåverdi
 const PER_SET = (0.080 + M.MARKET.tiltOverhaul + 0.018) * 1000, TILT_OVH = M.MARKET.tiltOverhaul * 1000, TILT_MAINT = M.MARKET.tiltMaint;
 const tiltCost = (() => { const o = M.MARKET.tiltOverhaul, m = M.MARKET.tiltMaint; M.MARKET.tiltOverhaul = 0; M.MARKET.tiltMaint = 0; const v = M.run(plan).economics.npv; M.MARKET.tiltOverhaul = o; M.MARKET.tiltMaint = m; return v - E.npv; })();
-const T73_POOL = 14;
 const lifeNpv = L => npvP(run(s => { s.fleetLife = L; }).e);   // type 73A i drift, desember 2022 (norsk Wikipedia)
 // Nullpunkt: hvor treg ekspressen kan bli før modellens netto nåverdi, uten punktlighet, går i null (bare reisetiden endres)
 const BREAK_T = (() => { let lo = T.total, hi = T.total + 90; for (let i = 0; i < 30; i++) { const m = (lo + hi) / 2, s = M.clone(plan); s.ttOverride = m; if (M.run(s).economics.npv > 0) lo = m; else hi = m; } return lo; })();
@@ -207,11 +206,11 @@ const ND2 = M.nDouble(plan), SEATS1 = M.MARKET.seatsPerSet, SEATS2 = 2 * M.MARKE
 // Plassene i en full ekspress fordeles med pris (standard) eller tilfeldig (følsomhet)
 const RATION_PRICE = plan.rationing === 'price';
 const E_RATION_ALT = (() => { const s = M.clone(plan); s.rationing = RATION_PRICE ? 'random' : 'price'; return M.run(s).economics; })();
-// Resultater fra trafikksimulatoren (scripts/sim_results.js)
+// Resultater fra trafikksimulatoren (railsim results)
 const SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sim_results.json')));
 // Punktlighet vektet etter reisende (scripts/sim_weighted.js): hovedmålet for punktlighet
 const SW = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sim_weighted.json'))).rows;
-const PWT = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/pax_weights.json')));
+const PWT = JSON.parse(fs.readFileSync(path.join(ROOT, 'site/data/pax_weights.json')));
 // Forsøk i trafikksimulatoren, snitt over gjentakelsene: ekstra kryssingsspor utover godsstrategien (scripts/explore_gods.js)
 // og hvor tungt forsinkelse veier (scripts/explore_weight.js). Sum = netto nåverdi + forsinkelse for de reisende + godstogenes forsinkelse
 // + lengre planlagt kjøretid for regiontogene (regPV; 0 når forsøksfila mangler feltet).
@@ -244,26 +243,24 @@ const xw = avgBy(XW.rows, r => r.F + '|' + r.id);
 // reisende, godstogenes forsinkelse og planlagte kjøretid, og driftskostnaden for persontogenes planlagte kjøretid.
 // Endringene er planen mot referansen i hovedsimuleringen (data/sim_weighted.json, 500 dager). Jernbanedirektoratets veileder
 // bruker 2,5 i regneeksempelet (tabell 6-2); de gjeldende vektene står i SAGA og bygger på TØI-rapport 1762/2020.
-const PWJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/pax_weights.json')));
 const PW = 3;                                                                             // forsinkelse veier 3 ganger vanlig reisetid
 const PW_SENS = [2.5, 5, 8];                                                              // følsomhet: veilederens eksempel, 5 og 8
 if (!SW.ref.sched || !SW.plan.sched) throw new Error('mangler sched i data/sim_weighted.json; kjør scripts/sim_weighted.js');
 const paxHours = r => Object.values(r.lines).reduce((a, x) => a + x.pax * x.mean, 0) / 60;   // persontimer forsinkelse per dag, alle persontog
 const D_PAX_HOURS = paxHours(SW.plan) - paxHours(SW.ref);                                 // timer per dag ut over referansen
 const D_FREIGHT = SW.plan.freight - SW.ref.freight;                                       // min per godstog ut over referansen
-const PLANNED = NS.plannedHours(SW.ref, SW.plan, PWJ);                                    // planlagt kjøretid: persontimer og togtimer per dag
+const PLANNED = NS.plannedHours(SW.ref, SW.plan, PWT);                                    // planlagt kjøretid: persontimer og togtimer per dag
 const REG_HOURS = PLANNED.regHours, FREIGHT_SCHED_H = PLANNED.freightTrainHours;
 const SIM_D = { paxLines: NS.paxLines(SW.ref.lines, SW.plan.lines), freightDelay: D_FREIGHT, planned: PLANNED };
 const npvS = (e, F = PW) => NS.sum(e, SIM_D, F);
 const npvP = (e, F = PW) => npvS(e, F).total;
 const bcrP = (e, F = PW) => npvP(e, F) * 1000 / e.budgetPV;
 const PARTS = npvS(E).parts, PAX_DELAY_PV = F => npvS(E, F).parts.paxDelay;
-const REG_PV = PARTS.planned, FREIGHT_DELAY_PV = PARTS.freight;
+const FREIGHT_DELAY_PV = PARTS.freight;
 const DELAY_PV = F => npvS(E, F).total - E.npv - E.waitPV;                                 // alt simuleringen måler, i nåverdi
 const NPV = npvP(E), BCR = bcrP(E);
 const SAVES = E.budgetPV <= 0;                                                            // planen sparer staten penger i nåverdi; da gir «per budsjettkrone» ikke mening
 const fBcr = e => e.budgetPV <= 0 ? 'staten sparer' : sg(bcrP(e), 2);                                                       // hovedtallet
-const NPV_PARTS = [['Modellens netto nåverdi', E.npv], ['Ventekostnaden i modellen, lagt tilbake (simuleringen måler den)', E.waitPV], ['Forsinkelse for de reisende', PARTS.paxDelay], ['Lengre ruteplan for regiontogenes og nattogenes reisende', PARTS.planned], ['Godstogenes forsinkelse og ruteplan', PARTS.freight], ['Drift av persontogenes lengre ruteplan', PARTS.trainOps]];
 // Vekten der netto nåverdi med punktlighet går i null (lineært i vekten)
 const PW_ZERO = npvP(E, 0) / (-PAX_DELAY_PV(1));
 // Tiltakskostnad per tonn CO₂ med punktlighet: netto kostnad uten CO₂-gevinsten, delt på sparte tonn (som co2Cost i modellen)
@@ -306,28 +303,17 @@ const LOOP_CLEAR = (G_GAIN !== null && G_GAIN > NOISE) || (W_LOOP_GAIN !== null 
 const LOOP_BEST = G_GAIN !== null && G_GAIN > NOISE ? GL[0] : W_LOOP;
 // Kort konklusjon om ekstra spor, brukt flere steder i teksten
 const LOOP_SHORT = LOOP_CLEAR ? `Ekstra spor på ${LOOP_BEST.loops.join(' og ')} gir tydelig høyere sum i simuleringen` : 'Ekstra spor for ekspressen gir ikke tydelig høyere sum når kostnaden er med';
-// Sammendraget: punktligheten som pris, med hovedtallet
-const W_POINT = (() => {
-  let t = `${D_PAX_HOURS > 0 ? 'Andre tog blir oftere forsinket. ' : ''}Med forsinkelsen verdsatt er netto nåverdi ${sg(NPV, 1)} mrd. kr. Uten den er den ${sg(E.npv, 1)} mrd. kr.`;
-  if (NPV < 0 && PW_ZERO > 0) t += ` Den blir positiv hvis forsinkelse veier mindre enn rundt ${nf(PW_ZERO, 1)} ganger vanlig reisetid.`;
-  else if (NPV > 0 && PW_ZERO > 0 && D_PAX_HOURS > 0) t += ` Den går i null hvis forsinkelse veier rundt ${nf(PW_ZERO, 1)} ganger vanlig reisetid.`;
-  return t;
-})();
 const SHORT_SENS = { 'Følsomhet i': 'hvor sterkt folk reagerer på et raskere tog', 'Driftskostnad høy': 'driftskostnaden', 'Ingen verdi': 'verdien av komforten', 'Pris Oslo–Trondheim': 'billettprisen', 'Investering 80': 'investeringen', 'Uten reisepolicy': 'reisepolicyen', 'Sparing per': 'sparingen per ordinær avgang', 'F6 sju': 'hvor mye F6 taper', 'Type 73': 'hvor lenge type 73 varer', 'Analyseperiode': 'analyseperioden', 'Ingen sparte': 'togene staten slipper å kjøpe', 'Rutetillegg 8': 'rutetillegget', 'Komfortgevinst 5': 'en halvert komfortgevinst' };
 const sensShort = x => SHORT_SENS[x.l.split(' ').slice(0, 2).join(' ')] || x.l.toLowerCase();
 const andList = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' og ' + a[a.length - 1] : a.join('');
 
 // Etterspørsel: hvor nye togreisende kommer fra (hele korridoren)
 const nt = E.ntm;
-const dTrain = nt.tot.train - nt.ref.train, dAir = nt.ref.air - nt.tot.air, dCar = nt.ref.car - nt.tot.car, dBus = nt.ref.bus - nt.tot.bus;
-const generated = dTrain - dAir - dCar - dBus;
 const endShare = o => { const t = o.car + o.train + o.bus + o.air; return { car: o.car / t, train: o.train / t, bus: o.bus / t, air: o.air / t, tot: t }; };
 const sh0 = endShare(nt.endRef), sh1 = endShare(nt.end);
 
 // Nåverdi brutt ned
-const f = E.pvFactor, B = E.benefits;
-const pvBenefit = Object.values(E.pvB).reduce((a, v) => a + v, 0);
-const budgetPV = E.budgetPV;   // fra model.js: nåverdi for statsbudsjettet
+const B = E.benefits;
 const taxCost = E.taxCost;
 
 // Følsomhet (tornado)
@@ -921,7 +907,6 @@ const speedData = p => p.pts.filter((q, i) => i % 3 === 0).map(q => [+q.km.toFix
 const routeLine = R => R.points.filter((q, i) => i % 3 === 0 || i === R.points.length - 1).map(q => [q[0], q[1], q[2]]);
 const physToday = profToday.legs.reduce((a, l) => a + l.tsim, 0), physPlan = profPlan.legs.reduce((a, l) => a + l.tsim, 0);
 const dwellToday = TT_TODAY.slice(1, -1).reduce((a, r) => a + r[2] - r[1], 0);
-const tiltKm = Math.round(ROUTE.speeds.filter(q => q[2] > q[1]).length * 0.2);
 const physNoTilt = speedProfile(ROUTE, false, TT_PLAN).legs.reduce((a, l) => a + l.tsim, 0);
 
 
@@ -1151,14 +1136,9 @@ function loopSection() {
 
 function simSection() {
   const R = SR, P = v => v === undefined || v === null ? '–' : pc(v), C = (o, k) => o && o.cats[k] ? o.cats[k].punct : null;
-  const pp = v => (v >= 0 ? '+' : MINUS) + nf(Math.abs(v * 100), 1);
-  const m = R.main, rows = [['Ekspress', 'exp'], ['F6', 'f6'], ['RE10 Hamar–Lillehammer', 're'], ['R60/R70 Trondheim–Støren', 'reg']];
-  const tab = (cols, head, extra) => `<div class="tw"><table><thead><tr><th>Andel tog i rute</th>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>` +
-    rows.map(([l, k]) => `<tr><td>${l}</td>${cols.map(o => `<td>${P(C(o, k))}</td>`).join('')}</tr>`).join('') +
-    `<tr><td><b>Persontog samlet</b></td>${cols.map(o => `<td><b>${P(o.pax)}</b></td>`).join('')}</tr>` +
-    `<tr><td>Godstog</td>${cols.map(o => `<td>${P(C(o, 'freight'))}</td>`).join('')}</tr>` + (extra || '') + '</tbody></table></div><p class="cap">I rute: under fire minutter forsinket ved ankomst for regiontog, under seks minutter for fjerntog og godstog.</p>';
+  const m = R.main;
   const tid = v => v ? tt(v) : '–';
-  const tr = R.trond, os = R.oslo, hot = m.plan.hot.filter(h => h[1] > 0).slice(0, 4);
+  const os = R.oslo, hot = m.plan.hot.filter(h => h[1] > 0).slice(0, 4);
   // dobbeltspor nord for Hamar: hvor langt de tar igjen referansen
   const dbl = k => { const v = SW[k].dJ.mean; return SW[k].label + (v < -0.05 ? ` gjør planen bedre enn referansen (${sm(v)})` : v <= 0.05 ? ' tar omtrent igjen referansen' : ` minsker tapet til ${sm(v)}`); };
   // hvor mye ruteplanen for godstogene er flyttet mellom referansen og planen (konstruert ruteplan, base-sett)
@@ -1350,7 +1330,6 @@ function figTiltTrack(m) {
 }
 
 // ------------------------------------------------------------------ tabeller
-const tbl = (head, rows, cls = '') => `<div class="tw"><table class="${cls}"><thead><tr>${head.map((h, i) => `<th${i && /^[r]/.test(cls) ? '' : ''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>').join('')}</tbody></table></div>`;
 
 const tt1 = figTimetable();
 const rutetabell = (() => {
@@ -1445,7 +1424,6 @@ const assHtml = ASS_GROUPS.map(([g, names]) => `<h3>${g}</h3><div class="ass">` 
   `<div class="ai"><div class="an"><span class="st st-${a[3].replace('/', '')}">${a[3]}</span> ${a[0]}</div><div class="ab"><div class="av">${a[1].charAt(0).toUpperCase() + a[1].slice(1)}</div><div class="ag">${a[2]}</div></div></div>`).join('') + '</div>').join('');
 
 // ------------------------------------------------------------------ tekst
-const pS = nt.end.train / (nt.end.train + nt.end.air);
 const kLo = sensK.find(s => s.k === 1.0).e, kHi = sensK.find(s => s.k === 1.5).e, k03 = sensK.find(s => s.k === 0.3).e;
 
 let html = `<title>Dovreekspressen</title>
@@ -2394,11 +2372,12 @@ document.querySelectorAll('.xtoggle').forEach(function (g) {
 `;
 
 // Innholdsliste fra overskriftene: inline etter sammendraget og fast i venstre marg på brede skjermer
-const tocItems = []; let tocPart = null;
+const tocItems = [];
 html.replace(/<div class="part" id="(del\d)"><span>(.*?)<\/span>(.*?)<\/div>|<h2 id="([a-z]+)">(.*?)<\/h2>/g, (m, pid, pn, pt, hid, ht) => { if (pid) tocItems.push({ part: pt, id: pid }); else tocItems.push({ id: hid, t: ht.replace(/<[^>]+>/g, '') }); return m; });
 const tocGroups = []; tocItems.forEach(it => { if (it.part || !tocGroups.length) tocGroups.push({ part: it.part || '', items: [] }); if (!it.part) tocGroups[tocGroups.length - 1].items.push(it); });
 const tocHtml = cls => `<nav class="${cls}" aria-label="Innhold">${tocGroups.map(g => `<div class="tg">${g.part ? `<div class="tp">${g.part}</div>` : ''}<ol>${g.items.map(it => `<li><a href="#${it.id}">${it.t}</a></li>`).join('')}</ol></div>`).join('')}</nav>`;
 html = html.replace('<!--TOC-->', tocHtml('toc') + tocHtml('sidetoc'));
+fs.mkdirSync(path.join(ROOT, 'report'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'report/rapport.body.html'), html.replace(/(mrd\.|mill\.) kr/g, '$1\u00a0kr').replace(/([A-Za-zæøåÆØÅ])–([A-ZÆØÅ])/g, '$1\u2060–\u2060$2').replace(/(\d) %/g, '$1\u00a0%').replace(/(\d) (km\/t|mrd\.|mill\.|min\b|minutter\b|km\b|kr\b|m\b|tonn\b|år\b|t\b)/g, '$1\u00a0$2'));
 console.log('skrev report/rapport.body.html', html.length, 'tegn');
 if (process.env.DEBUG_LEGS) [['planen', profPlan], ['i dag', profToday]].forEach(([n, p]) => console.log(n, p.legs.map(l => `${l.from}–${l.to}: fysikk ${l.tsim.toFixed(1)}, rute ${l.tplan.toFixed(1)}`).join(' | ')));

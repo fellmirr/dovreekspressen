@@ -24,12 +24,12 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory site
 
 | Del | Filer |
 | --- | --- |
-| Rapport, tekst, figurer og kilder | [scripts/make_report.js](scripts/make_report.js), [scripts/build_report.py](scripts/build_report.py) og [report/](report/) |
+| Rapport, tekst, figurer og kilder | [scripts/make_report.js](scripts/make_report.js) og [scripts/build_report.py](scripts/build_report.py) |
 | Regnemodell og transportanalyse | [site/model.js](site/model.js) og [site/ntm.js](site/ntm.js) |
 | Simulator i nettleseren | [site/sim.html](site/sim.html), [site/sim.js](site/sim.js) og [site/sim.css](site/sim.css) |
 | Simuleringsmotor og WebAssembly | [railsim-rs/](railsim-rs/), [railsim-wasm/](railsim-wasm/) og [site/railsim_wasm.js](site/railsim_wasm.js) |
 | Grunnlagsdata, forsøk og resultater | [data/](data/), [beleggsdata](data/belegg/README.md) og [site/data/](site/data/) |
-| Modell, terreng, lys og snø | [Blender-filen](scripts/dovre/Type73.blend), [Python og C++](scripts/dovre/) og [lokal prøvevisning](preview/los-sno/) |
+| Modell, terreng, lys og snø | [Blender-filen](scripts/dovre/Type73.blend) og [Python og C++](scripts/dovre/) |
 
 ## Bygg rapporten
 
@@ -57,7 +57,17 @@ zsh scripts/build_wasm.sh
 node scripts/verify_rust.js
 ```
 
-[Historiske forsøk](data/experiments/) inneholder skript som kan overskrive tidligere resultater. Bruk en egen arbeidskopi til slike kjøringer. [Kartarkivet](archive_kart/) og [tidligere simulatorkode](archive_pre_wasm/) dokumenterer eldre versjoner.
+## Beregn resultatene på nytt
+
+Kjør dette i en egen arbeidskopi etter at du har bygd Rust-motoren. Skriptet overskriver ruteplaner, modellparametere, simuleringsresultater og rapporten.
+
+```sh
+zsh scripts/recalculate.sh
+```
+
+Skriptet velger referansen og planen fra lagrede ruteforslag i `data/conv_*`. Det simulerer 500 dager for rapporten og 200 dager for fordelingene i nettleseren. Begge bruker [samme passasjertall](site/data/pax_weights.json).
+
+[Supplerende analyser](data/experiments/) av kryssingsspor, forsinkelser og rutetillegg er lagret separat. Se `scripts/explore_gods.js`, `scripts/explore_weight.js` og `scripts/explore_f6slack.js` for å gjenta dem. [Utvalget av F6-avganger](scripts/select_ord2.js) bruker også tidligere ruteforslag.
 
 ## Lisens
 

@@ -1,9 +1,0 @@
-{
- "best1|plan": "data/conv_I/best1_plan_0.json",
- "best2|plan": "data/conv_I/best2_plan_0.json",
- "best0|plan": "data/conv_I/best0_plan_0.json",
- "base|ref": "data/r_base.json",
- "best0|ref": "data/conv_E/moveRE_ref_0.json",
- "best1|ref": "data/conv_E/moveRE_ref_0.json",
- "best2|ref": "data/conv_E/moveRE_ref_0.json"
-}

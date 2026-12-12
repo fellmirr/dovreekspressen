@@ -1,4 +1,0 @@
-{
- "d20": { "opts": { "prioDrop": 20 }, "max": 3, "sc": ["plan"] },
- "reH2": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 3, "sc": ["plan"] }
-}

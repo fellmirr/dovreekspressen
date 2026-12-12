@@ -1,4 +1,4 @@
-// Forsinkelse per reisende: hovedmålet for punktlighet. Hver tur teller med antall reisende om bord (data/pax_weights.json).
+// Forsinkelse per reisende: hovedmålet for punktlighet. Hver tur teller med antall reisende om bord (site/data/pax_weights.json).
 // Vektet forsinkelse d + d²/60 per reisende straffer store forsinkelser: 10 min teller 12, 30 min 45, 60 min 120 [A].
 // Valg av ruteplan bruker T = planlagt ekstra kjøretid (utover togets egen rutetid) + vektet forsinkelse per reisende.
 // I tillegg: snittforsinkelse, persentiler, andel over 15 min, Bane NORs andel i rute (mindre tall) og en overskridelseskurve.

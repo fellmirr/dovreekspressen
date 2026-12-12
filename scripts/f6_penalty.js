@@ -2,13 +2,13 @@
 // beholdte ordinære F6-dagavgangene i hovedruteplanen, planen minus referansen. Nattogene er ikke med.
 // Verdien kan være negativ hvis F6 blir raskere med planen; da gir den en gevinst i modellen.
 // Planlagt kjøretid (sched) avhenger ikke av de tilfeldige forstyrrelsene, så få dager holder.
-// Kjør: node scripts/f6_penalty.js [--dry] [--days N] [--file data/r_base.json] [--model site/model.js] [--out data/experiments/f6_penalty.json]
+// Kjør: node scripts/f6_penalty.js [--dry] [--days N] [--file site/data/sim_tuned.json] [--model site/model.js] [--out data/experiments/f6_penalty.json]
 //   --dry: skriv bare ut, ikke endre filene. Uten --dry skrives ordPenalty i model.js og detaljene per avgang i --out (brukes av rapporten).
 const fs = require('fs'), path = require('path'); const ROOT = path.join(__dirname, '..');
 const RM = require('./rs_measure');
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const DRY = process.argv.includes('--dry'), DAYS = +arg('--days', 3);
-const FILE = path.resolve(ROOT, arg('--file', 'data/r_base.json')), MODEL = path.resolve(ROOT, arg('--model', 'site/model.js'));
+const FILE = path.resolve(ROOT, arg('--file', 'site/data/sim_tuned.json')), MODEL = path.resolve(ROOT, arg('--model', 'site/model.js'));
 const OUT = path.resolve(ROOT, arg('--out', 'data/experiments/f6_penalty.json'));
 const NIGHT = ['F6 Oslo S 22:50', 'F6 Trondheim S 23:17'];
 const R0 = JSON.parse(fs.readFileSync(FILE));

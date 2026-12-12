@@ -1,4 +1,0 @@
-{
- "ilsRef": { "opts": {}, "max": 5, "sc": ["ref"] },
- "ilsPlan": { "opts": { "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 5, "sc": ["plan"] }
-}

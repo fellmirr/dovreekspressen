@@ -14,3 +14,9 @@ __pycache__/
 *.out
 *.bak*
 *.done
+/report/rapport.body.html
+/data/conv_*/*_ils*.json
+/data/conv_*/log.json
+/data/conv_*/select.json
+/data/conv_*/work.json
+/data/experiments/select_ord2.json

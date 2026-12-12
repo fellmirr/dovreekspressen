@@ -14,11 +14,11 @@ const M = require(path.join(__dirname, '../site/model.js'));
 const VOT = M.MARKET.vot, FREIGHT_HOUR = 17000, FREIGHT_TRAINS = 14;
 const OP_HOUR = 5000;   // kr per togtime for persontog: mannskap og den tidsavhengige delen av materiellet [A]; full kostnad for F6 er rundt 12 000
 const DAYS = { exp: 365, f6: 365, night: 365, re: 300, R70: 300, R60: 300 };
-const REG = ['RE10', 'R70', 'R60'], NIGHT = ['F6 Oslo S 22:50', 'F6 Trondheim S 23:17'];
+const NIGHT = ['F6 Oslo S 22:50', 'F6 Trondheim S 23:17'];
 // nåverdifaktor for H år, 4 % i 40 år og 3 % etter, med vekst g
 const pvF = (g, H) => { let f = 0, d = 1; for (let y = 1; y <= H; y++) { d /= (y <= 40 ? 1.04 : 1.03); f += d * Math.pow(1 + g, y); } return f; };
 
-// Planlagt kjøretid per tog, endring fra a til b: persontimer per dag (vektet med reisende, data/pax_weights.json) og togtimer per dag.
+// Planlagt kjøretid per tog, endring fra a til b: persontimer per dag (vektet med reisende, site/data/pax_weights.json) og togtimer per dag.
 // Regiontogene vektes per kategori; nattogene med sine egne tall. F6-dagavgangene er i modellen (ordPenalty), ekspressen finnes bare i planen.
 function plannedHours(a, b, PW) {
   const W = { RE10: PW.cat.re, R70: PW.cat.R70, R60: PW.cat.R60 };

@@ -62,7 +62,7 @@
     doubleDeps: 1,         // antall avganger per retning med doble sett (morgen og kveld), når double er av
     slack: 4,             // % rutetillegg: Bane NORs ruteplankontor bruker minst 4 % grunntillegg [K: Jernbanedirektoratet 2017, standard for kapasitetsplanlegging, s. 176]; 8 % er følsomhet
     meetAllow: 0,         // min til møter med andre tog lagt inn i ruteplanen. 0 gir høyest sum også når forsinkelse veier tungt [M, simulering 25.11.2026, scripts/explore_weight.js]
-    ordPenalty: -1.5,    // min endring i ruteplanen for ordinære F6 med planen, negativ = raskere [M, scripts/f6_penalty.js 9.12.2026, data/r_base.json: snitt −1,5 for de 4 beholdte dagavgangene, −6,1 til 0,0 min]
+    ordPenalty: -1.5,    // min endring i ruteplanen for ordinære F6 med planen, negativ = raskere [M, scripts/f6_penalty.js 9.12.2026, site/data/sim_tuned.json: snitt −1,5 for de 4 beholdte dagavgangene, −6,1 til 0,0 min]
     simExpAdj: 3.15,     // min: ekspressens planlagte kjøretid i den simulerte ruteplanen (326,6) minus modellens rutetid [M, scripts/f6_penalty.js 9.12.2026]
     refTime: 394,         // min: F6 i referansen, Jernbanedirektoratets referanse for fjerntogstrategien (6 t 34 min) [K]; erstatter simRefAdj når satt
     simRefAdj: 11.83,    // min: snittet av planlagt kjøretid for de 10 F6-dagavgangene i den simulerte referansen (404,7) minus modellens referansetid [M, scripts/f6_penalty.js 9.12.2026]
@@ -154,10 +154,7 @@
   }
 
   var STOPKEYS = ['stopHamar', 'stopLillehammer', 'stopDombas', 'stopStoren'];
-  // andel reisende til/fra hvert stopp, målt mot endepunktsreisende [A]
-  var STOPSHARE = { stopHamar: 0.10, stopLillehammer: 0.09, stopDombas: 0.05, stopStoren: 0.03 };
   function nStopsOn(s) { return STOPKEYS.filter(function (k) { return s[k]; }).length; }
-  function midShare(s) { return STOPKEYS.reduce(function (a, k) { return a + (s[k] ? STOPSHARE[k] : 0); }, 0); }
 
   // Hvor minuttene kommer fra: slår på tiltakene ett for ett fra dagens situasjon.
   function waterfall(s) {

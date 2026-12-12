@@ -17,7 +17,7 @@ Disse tre bearbeidingene er **unntatt fra MIT**. Tillatelse til publisering og v
 - `site/img/dombas.jpg` er en akvarell etter [Jan-Tore Egges fotografi](https://commons.wikimedia.org/wiki/File:Tunneler_nord_for_Domb%C3%A5s_stasjon.jpg). Bearbeidingen deles under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - `site/img/hjerkinn.jpg` er en akvarell etter [Morten Jensens fotografi](https://commons.wikimedia.org/wiki/File:Hjerkinn_2009_(9050540644).jpg). Krediter fotografen og oppgi at bildet er bearbeidet, i samsvar med [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 - `site/img/kontorvogn.jpg` er delt under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
-- Filene med navn som begynner med `vaalasjoe` og filmen i `preview/` er laget for prosjektet. Se [animasjonens dokumentasjon](scripts/dovre/README.md) for referansebilder, terreng og sportrasé.
+- Filene med navn som begynner med `vaalasjoe` er laget for prosjektet. Se [animasjonens dokumentasjon](scripts/dovre/README.md) for referansebilder, terreng og sportrasé.
 
 ## Data
 

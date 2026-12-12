@@ -1,4 +1,0 @@
-{
- "real": { "opts": { "planSimEntry": false, "optWide": true, "realTracks": true }, "max": 3 },
- "realpair": { "opts": { "planSimEntry": false, "optWide": true, "realTracks": true, "pairSearch": true }, "max": 3, "sc": ["plan"] }
-}

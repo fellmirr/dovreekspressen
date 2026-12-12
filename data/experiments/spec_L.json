@@ -1,4 +1,0 @@
-{
- "sup45": { "opts": { "prioDrop": 20, "sup": { "exp": 0.045 } }, "max": 2, "sc": ["plan"] },
- "bufH5": { "opts": { "prioDrop": 20, "addDwell": { "exp": { "Hamar": 5 } } }, "max": 2, "sc": ["plan"] }
-}

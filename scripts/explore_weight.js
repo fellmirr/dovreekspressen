@@ -21,7 +21,7 @@ const V = [];
 const vid = v => 'w_m' + String(v.meet).replace('.', '_') + '_' + (v.loops.join('_').replace(/–/g, '-') || 'ingen');
 const label = v => `møtetid ${String(v.meet).replace('.', ',')}, ${v.loops.length ? v.loops.join(' + ') : 'ingen ekstra spor'}`;
 const optsFor = v => ({ extend: GODS, newLoops: GODS_NEW.concat(v.loops), planLoops: false });
-// hovedoppsettet for planen: beholdte F6-avganger og ingen venting på RE10 (data/r_base.json plan.opts)
+// hovedoppsettet for planen: beholdte F6-avganger og ingen venting på RE10 (site/data/sim_tuned.json plan.opts)
 const KEEP_F6 = ['F6 Oslo S 08:02', 'F6 Oslo S 18:02', 'F6 Trondheim S 09:52', 'F6 Trondheim S 15:27'], PLAN_X = { keepF6: KEEP_F6, expYield: { re: 0 } };
 // netto nåverdi og passasjerdelen av ventekostnaden (mrd. kr); modellen tar 1–6 spor, så 0 spor regnes lineært fra 1 og 2
 function npvFor(n, expT, f6d, meet) {

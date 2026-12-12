@@ -1,7 +1,0 @@
-{
- "dRM|plan": "data/conv_H/dRM_plan_1.json",
- "dBM|plan": "data/conv_H/dBM_plan_0.json",
- "dHL|plan": "data/conv_H/dHL_plan_1.json",
- "dST|plan": "data/conv_H/dST_plan_0.json",
- "base|ref": "data/r_base.json"
-}

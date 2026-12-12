@@ -1,6 +1,6 @@
 // Mer luft i ruteplanen for de ordinære F6-avgangene i planen: rutetillegg (sup) 5 % (standard), 8 %, 11 % og 14 %.
-// Hovedoppsettet ellers (data/r_base.json plan.opts: godsstrategien i begge, to ordinære F6 per retning (keepF6), ekspressen
-// holder ikke igjen RE10 når den er forsinket (expYield re 0)). Referansen er den vanlige (data/r_base.json).
+// Hovedoppsettet ellers (site/data/sim_tuned.json plan.opts: godsstrategien i begge, to ordinære F6 per retning (keepF6), ekspressen
+// holder ikke igjen RE10 når den er forsinket (expYield re 0)). Referansen er den vanlige (site/data/sim_tuned.json).
 // Hver variant optimeres to ganger; måles over 500 dager. Sum = netto nåverdi (F6-straffen = målt lengre ruteplan for de
 // beholdte F6-avgangene) − forsinkelse for de reisende (3 × tidsverdi) − godstogenes forsinkelse (17 000 kr per togtime)
 // − lengre planlagt kjøretid for regiontogene (persontimer, vanlig tidsverdi, select_main.js regPH)
@@ -10,7 +10,7 @@ const fs = require('fs'), path = require('path'), cp = require('child_process');
 const M = require(ROOT + '/site/model.js'), RM = require('./rs_measure'), DM = require('./delay_metric'), { regPH } = require('./select_main.js');
 const DAYS = 300, VOT = M.MARKET.vot, NDAYS = 500, REPS = +(process.argv[2] || 2), F = 3;
 const pv = g => { let f = 0, d = 1; for (let y = 1; y <= 75; y++) { d /= (y <= 40 ? 1.04 : 1.03); f += d * Math.pow(1 + g, y); } return f; };
-const R0 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/r_base.json')));
+const R0 = JSON.parse(fs.readFileSync(path.join(ROOT, 'site/data/sim_tuned.json')));
 const base = Object.assign({}, R0.plan.opts); delete base.perturb; delete base.perturbSmall;
 const SUP = [5, 8, 11, 14];
 const vid = p => 'f6sup' + p;

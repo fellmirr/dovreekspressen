@@ -1,6 +1,0 @@
-{
- "d20moveRE": { "opts": { "prioDrop": 20, "moveRE": true }, "max": 2, "sc": ["plan"] },
- "d20moveREsi": { "opts": { "prioDrop": 20, "moveRE": true, "simEntry": ["Jessnes", "Brumunddal", "Moelv", "Brøttum", "Bergseng", "Dallerud"] }, "max": 2, "sc": ["plan"] },
- "drop10": { "opts": { "prioDrop": 10 }, "max": 2, "sc": ["plan"] },
- "drop30": { "opts": { "prioDrop": 30 }, "max": 2, "sc": ["plan"] }
-}

@@ -1,4 +1,0 @@
-{
- "heiRef": { "opts": { "addTrack": ["Heimdal"] }, "max": 2, "sc": ["ref"] },
- "heiPlan": { "opts": { "addTrack": ["Heimdal"], "prioDrop": 20, "addDwell": { "re": { "Hamar": 2 } } }, "max": 2, "sc": ["plan"] }
-}

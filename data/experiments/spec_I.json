@@ -1,5 +1,0 @@
-{
- "best1": { "opts": { "prioDrop": 20, "moveRE": true, "simEntry": ["Jessnes", "Brumunddal", "Moelv", "Brøttum", "Bergseng", "Dallerud"], "expYield": { "re": 5, "reg": 5, "f6": 5, "night": 5 } }, "max": 3, "sc": ["plan"] },
- "best2": { "opts": { "prioDrop": 25, "moveRE": true, "simEntry": ["Jessnes", "Brumunddal", "Moelv", "Brøttum", "Bergseng", "Dallerud"] }, "max": 3, "sc": ["plan"] },
- "best0": { "opts": { "prioDrop": 20, "moveRE": true }, "max": 3, "sc": ["plan"] }
-}

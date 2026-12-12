@@ -10,8 +10,8 @@
 // vanlig tidsverdi, select_main.js regPH). F6-endringen (bare de beholdte F6-avgangene) brukes med fortegn.
 // Skriver data/experiments/explore_gods_<steg>.json. Et nytt spor er regnet å koste det samme som en forlengelse [A].
 const fs = require('fs'), path = require('path'), cp = require('child_process'); const ROOT = path.join(__dirname, '..');
-const M = require(ROOT + '/site/model.js'), S = require(ROOT + '/site/railsim_wasm.js'), D = JSON.parse(fs.readFileSync(ROOT + '/site/data/sim.json'));
-const RM = require('./rs_measure'), DM = require('./delay_metric'), PW = JSON.parse(fs.readFileSync(ROOT + '/data/pax_weights.json')), pw = DM.weightFn(PW);
+const M = require(ROOT + '/site/model.js');
+const RM = require('./rs_measure'), DM = require('./delay_metric');
 const { regPH } = require('./select_main.js');
 const DELAY_FACTOR = 3, DAYS = 300, VOT = M.MARKET.vot, NDAYS = 500, FREIGHT_HOUR = 17000, FREIGHT_TRAINS = 14;
 const STEP = process.argv[2] || '1', REPS = +(process.argv[3] || 2);
@@ -23,7 +23,7 @@ const EXT = ['Dombås', 'Ringebu', 'Losna', 'Hovin', 'Lundamo', 'Nypan', 'Selsba
 const NEW = ['Fåberg–Øyer', 'Øyer–Tretten', 'Tretten–Losna', 'Vinstra–Kvam', 'Sjoa–Otta', 'Sel–Brennhaug', 'Dovre–Dombås', 'Dombås–Fokstua', 'Kongsvoll–Drivstua', 'Fagerhaug–Ulsberg', 'Soknedal–Støren'];
 const CAND = EXT.concat(NEW);
 const optsFor = L => ({ extend: GODS.concat(L.filter(x => EXT.includes(x))), newLoops: GODS_NEW.concat(L.filter(x => NEW.includes(x))), planLoops: false });
-// hovedoppsettet for planen: beholdte F6-avganger og ingen venting på RE10 (data/r_base.json plan.opts)
+// hovedoppsettet for planen: beholdte F6-avganger og ingen venting på RE10 (site/data/sim_tuned.json plan.opts)
 const KEEP_F6 = ['F6 Oslo S 08:02', 'F6 Oslo S 18:02', 'F6 Trondheim S 09:52', 'F6 Trondheim S 15:27'], PLAN_X = { keepF6: KEEP_F6, expYield: { re: 0 } };
 const sets = STEP === '1' ? [[]].concat(CAND.map(c => [c])) : [[]].concat(JSON.parse(process.argv[4]));
 const vid = L => 'g_' + (L.join('_').replace(/–/g, '-') || 'ingen');

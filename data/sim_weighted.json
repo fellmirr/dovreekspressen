@@ -1,6 +1,6 @@
 {
  "N": 500,
- "note": "Generert av scripts/sim_weighted.js. Forsinkelse per reisende ved ankomst (min), vektet etter reisende om bord (data/pax_weights.json). J er vektet forsinkelse d + d²/60. exceed[m] er andel reisende forsinket minst m min. Forskjeller er mot referansen (eller egen referanse for Trønderbane-variantene), parvise dager, 95 % intervall.",
+ "note": "Generert av scripts/sim_weighted.js. Forsinkelse per reisende ved ankomst (min), vektet etter reisende om bord (site/data/pax_weights.json). J er vektet forsinkelse d + d²/60. exceed[m] er andel reisende forsinket minst m min. Forskjeller er mot referansen (eller egen referanse for Trønderbane-variantene), parvise dager, 95 % intervall.",
  "rows": {
   "today": {
    "label": "I dag",

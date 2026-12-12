@@ -404,7 +404,7 @@ pub fn build_trains_base(d: &Data, i: &Infra, opt: &Opt) -> (Vec<Train>, Vec<Vec
     let tt = opt.timetable.clone(); let sig = speed_sig(i);
     let mut trains: Vec<Train> = list.iter().map(|src| {
         let nf = (src.cat == Cat::F6 || src.cat == Cat::Night) && future && opt.f6new;   // F6 og nattoget kjører nye fjerntog i 2033
-        let t_ = if nf { ty_new_f6() } else { ty(src.cat) }; let mut len = if src.cat == Cat::Freight { opt.freight_len.unwrap_or(t_.len) } else { t_.len };
+        let t_ = if nf { ty_new_f6() } else { ty(src.cat) }; let len = if src.cat == Cat::Freight { opt.freight_len.unwrap_or(t_.len) } else { t_.len };
         // nye fjerntog: åtte vogner, 220 m, på alle F6 og nattog (ty_new_f6) [K: Norske tog, nye fjerntog; Global Railway Review 2023]
         let mut calls: Vec<Call> = src.calls.iter().map(|c| Call { node: i.by_name[&c.node], arr: c.arr, dep: c.dep, dwell: c.dwell, rel_arr: c.rel_arr, rel_dep: c.rel_dep }).collect();
         let o = calls[0].node; let dn = calls.last().unwrap().node; let (okm, dkm) = (i.nodes[o].km, i.nodes[dn].km);

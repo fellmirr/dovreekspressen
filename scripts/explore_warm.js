@@ -1,12 +1,12 @@
 // Lengre optimering med varmstart: alle varianter starter fra den beste ruteplanen funnet så langt (ekspressen slipper RE10
-// når den er over 3 min forsinket, data/conv_YLD_0), og referansen fra hovedresultatet (data/r_base.json). Flere runder (FAST_MAX 8).
+// når den er over 3 min forsinket, data/conv_YLD_0), og referansen fra hovedresultatet (site/data/sim_tuned.json). Flere runder (FAST_MAX 8).
 // Oppsett: to ordinære F6-dagavganger per retning, ett dobbelt ekspressett morgen og kveld (bare i økonomimodellen).
 // Varianter: uten regel, og regelen ved 3 og 6 min. Sum som i scripts/explore_mix.js. Kjør: node scripts/explore_warm.js
 const fs = require('fs'), path = require('path'), cp = require('child_process'); const ROOT = path.join(__dirname, '..');
-const M = require(ROOT + '/site/model.js'), RM = require('./rs_measure'), DM = require('./delay_metric');
+const M = require(ROOT + '/site/model.js'), RM = require('./rs_measure');
 const DAYS = 300, VOT = M.MARKET.vot, NDAYS = 500, F = 3;
 const pv = g => { let f = 0, d = 1; for (let y = 1; y <= 75; y++) { d /= (y <= 40 ? 1.04 : 1.03); f += d * Math.pow(1 + g, y); } return f; };
-const R0 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/r_base.json')));
+const R0 = JSON.parse(fs.readFileSync(path.join(ROOT, 'site/data/sim_tuned.json')));
 const base = Object.assign({}, R0.plan.opts); delete base.perturb; delete base.perturbSmall;
 const KEEP2 = ['F6 Oslo S 08:02', 'F6 Oslo S 18:02', 'F6 Trondheim S 09:52', 'F6 Trondheim S 15:27'];
 const EXD = path.join(ROOT, 'data/experiments'); const bY = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/conv_YLD_0/best.json')));
